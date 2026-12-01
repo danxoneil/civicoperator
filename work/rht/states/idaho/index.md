@@ -52,7 +52,7 @@ Federal award data
 
 Tracker dispatches
 
-36 dated briefs
+37 dated briefs
 
 ## How Idaho defines rural
 
@@ -110,9 +110,11 @@ Track opportunities on the [Idaho RHTP funding-opportunities page](https://healt
 
 [Idaho DHW Rural Health Transformation Program →](https://healthandwelfare.idaho.gov/providers/rural-health-transformation-program-grant/about-rural-health-transformation-program-grant)
 
-## Activity log · 36 dated briefs
+## Activity log · 37 dated briefs
 
 Chronology of official activity compiled from automated monitoring of state sources, with personal review and verification. Links to primary documents and related [Tracker analysis](https://www.ruralhealthtransformation.life/).
+
+2026-11-30[Idaho tells its Legislative Oversight Committee in Year 1 in Review and Looking Ahead that RHTP can’t reimburse H0920’s $900,000 for 15 GME seats](https://www.ruralhealthtransformation.life/p/new-hampshires-foundation-for-healthy#%C2%A7idaho-tells-its-legislative-oversight-committee-in-year-1-in-review-and-looking-ahead-that-rhtp-can-t-reimburse-h0920-s-900-000-for-15-gme-seats)
 
 2026-11-20[Idaho tells its Rural Health Transformation Committee in Year 1 Recap and Preparing for Year 2 that the $3.3 million Year 2 cut comes out of Healthcare Infrastructure Support](https://www.ruralhealthtransformation.life/p/wisconsin-names-epic-for-its-29-million#%C2%A7idaho-tells-its-rural-health-transformation-committee-in-year-1-recap-and-preparing-for-year-2-that-the-3-3-million-year-2-cut-comes-out-of-healthcare-infrastructure-support)
 
@@ -195,7 +197,7 @@ Chronology of official activity compiled from automated monitoring of state sour
 [Methodology & sources →](/work/rht/states/methodology)
 [Newsletter analysis →](https://www.ruralhealthtransformation.life/)
 
-Independent reference profile compiled and maintained by **Civic Operator LLC** from primary sources (CMS, Idaho .gov program and procurement pages, the Governor's newsroom) and the Rural Health Transformation Grant Tracker. Official-source data and dispatch links refresh nightly; profiles are regenerated weekly from the latest reporting and changes reviewed before publication. Last reviewed 2026-11-30. · [Methodology & sources](/work/rht/states/methodology) · [All states](/work/rht/states)
+Independent reference profile compiled and maintained by **Civic Operator LLC** from primary sources (CMS, Idaho .gov program and procurement pages, the Governor's newsroom) and the Rural Health Transformation Grant Tracker. Official-source data and dispatch links refresh nightly; profiles are regenerated weekly from the latest reporting and changes reviewed before publication. Last reviewed 2026-12-01. · [Methodology & sources](/work/rht/states/methodology) · [All states](/work/rht/states)
 
 ---
 Source: https://www.civicoperator.com/work/rht/states/idaho/
