@@ -50,7 +50,7 @@ Federal award data
 
 Tracker dispatches
 
-47 dated briefs
+48 dated briefs
 
 ## What West Virginia committed to measure
 
@@ -108,9 +108,11 @@ Track opportunities on the [WV RHTP hub](https://health.wv.gov/rural-health-tran
 
 [Join the WV RHTP listserv →](https://health.wv.gov/rhtp-listserv)
 
-## Activity log · 47 dated briefs
+## Activity log · 48 dated briefs
 
 Chronology of official activity compiled from automated monitoring of state sources, with personal review and verification. Links to primary documents and related [Tracker analysis](https://www.ruralhealthtransformation.life/).
+
+2026-11-30[West Virginia‘s eighth Released Awards edition adds four West Virginia School of Osteopathic Medicine awards, 77 awards and $117.1 million](https://www.ruralhealthtransformation.life/p/new-hampshires-foundation-for-healthy#%C2%A7west-virginia-s-eighth-released-awards-edition-adds-four-west-virginia-school-of-osteopathic-medicine-awards-77-awards-and-117-1-million)
 
 2026-11-24[West Virginia‘s seventh Released Awards edition adds Boone Memorial Hospital and Telostrand Laboratory, 73 awards and $111.7 million](https://www.ruralhealthtransformation.life/p/virginias-dars-opens-the-rhtp-medicare#%C2%A7west-virginia-s-seventh-released-awards-edition-adds-boone-memorial-hospital-and-telostrand-laboratory-73-awards-and-111-7-million)
 
@@ -215,7 +217,7 @@ Chronology of official activity compiled from automated monitoring of state sour
 [Methodology & sources →](/work/rht/states/methodology)
 [Newsletter analysis →](https://www.ruralhealthtransformation.life/)
 
-Independent reference profile compiled and maintained by **Civic Operator LLC** from primary sources (CMS, West Virginia .gov program and procurement pages, the Governor's newsroom) and the Rural Health Transformation Grant Tracker. Official-source data and dispatch links refresh nightly; profiles are regenerated weekly from the latest reporting and changes reviewed before publication. Last reviewed 2026-11-30. · [Methodology & sources](/work/rht/states/methodology) · [All states](/work/rht/states)
+Independent reference profile compiled and maintained by **Civic Operator LLC** from primary sources (CMS, West Virginia .gov program and procurement pages, the Governor's newsroom) and the Rural Health Transformation Grant Tracker. Official-source data and dispatch links refresh nightly; profiles are regenerated weekly from the latest reporting and changes reviewed before publication. Last reviewed 2026-12-01. · [Methodology & sources](/work/rht/states/methodology) · [All states](/work/rht/states)
 
 ---
 Source: https://www.civicoperator.com/work/rht/states/west-virginia/

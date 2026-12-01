@@ -46,7 +46,7 @@ Federal award data
 
 Tracker dispatches
 
-39 dated briefs
+40 dated briefs
 
 ## What Utah committed to measure
 
@@ -97,9 +97,11 @@ Eligibility runs on two tracks. **Direct-to-state contracts** go out as competit
 
 Track opportunities on the [Utah RHTP hub](https://dhhs.utah.gov/ruralhealth/) and the [funding-opportunities portal](https://dhhs.utah.gov/ruralhealth/funding-opportunities/), and join the RHTP contact list for new-opportunity alerts by emailing [ruralht@utah.gov](mailto:ruralht@utah.gov).
 
-## Activity log · 39 dated briefs
+## Activity log · 40 dated briefs
 
 Chronology of official activity compiled from automated monitoring of state sources, with personal review and verification. Links to primary documents and related [Tracker analysis](https://www.ruralhealthtransformation.life/).
+
+2026-11-30[Utah opens RISE 2.2: Rural Clinical Preceptor Stipend Program for Year 2 and adds pharmacists, due December 16](https://www.ruralhealthtransformation.life/p/new-hampshires-foundation-for-healthy#%C2%A7utah-opens-rise-2-2-rural-clinical-preceptor-stipend-program-for-year-2-and-adds-pharmacists-due-december-16)
 
 2026-11-12[Utah lets vendors apply directly to the SPRINT-UETN Consortium Application, $20.9 million, due November 20](https://www.ruralhealthtransformation.life/p/arkansass-baxter-health-opens-three#%C2%A7utah-lets-vendors-apply-directly-to-the-sprint-uetn-consortium-application-20-9-million-due-november-20)
 
@@ -188,7 +190,7 @@ Chronology of official activity compiled from automated monitoring of state sour
 [Methodology & sources →](/work/rht/states/methodology)
 [Newsletter analysis →](https://www.ruralhealthtransformation.life/)
 
-Independent reference profile compiled and maintained by **Civic Operator LLC** from primary sources (CMS, Utah .gov program and procurement pages, the Governor's newsroom) and the Rural Health Transformation Grant Tracker. Official-source data and dispatch links refresh nightly; profiles are regenerated weekly from the latest reporting and changes reviewed before publication. Last reviewed 2026-11-30. · [Methodology & sources](/work/rht/states/methodology) · [All states](/work/rht/states)
+Independent reference profile compiled and maintained by **Civic Operator LLC** from primary sources (CMS, Utah .gov program and procurement pages, the Governor's newsroom) and the Rural Health Transformation Grant Tracker. Official-source data and dispatch links refresh nightly; profiles are regenerated weekly from the latest reporting and changes reviewed before publication. Last reviewed 2026-12-01. · [Methodology & sources](/work/rht/states/methodology) · [All states](/work/rht/states)
 
 ---
 Source: https://www.civicoperator.com/work/rht/states/utah/
