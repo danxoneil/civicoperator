@@ -50,7 +50,7 @@ Federal award data
 
 Tracker dispatches
 
-20 dated briefs
+21 dated briefs
 
 ## Questions & answers
 
@@ -88,9 +88,11 @@ Eligibility runs on two tracks. **Direct-to-state contracts** go out as competit
 
 Register for an IAMOnline account and GMS access ahead of postings, watch the [ESBD funding portal](https://www.txsmartbuy.gov/esbd?page=1&keyword=rural%20health%20transformation) and the [Rural Texas Strong hub](https://pfd.hhs.texas.gov/rural-health-transformation-program), subscribe to [HHSC updates](https://public.govdelivery.com/accounts/TXHHSC/subscriber/new?topic_id=TXHHSC_1016), and direct questions to [RuralTexasStrong@hhs.texas.gov](mailto:RuralTexasStrong@hhs.texas.gov).
 
-## Activity log · 20 dated briefs
+## Activity log · 21 dated briefs
 
 Chronology of official activity compiled from automated monitoring of state sources, with personal review and verification. Links to primary documents and related [Tracker analysis](https://www.ruralhealthtransformation.life/).
+
+2026-12-01[Texas adds 13 contracts and $11,693,289.92 to its Rural Texas Strong grant awardees counters overnight](https://www.ruralhealthtransformation.life/p/virginia-deep-dive-the-rht-rfa-navigator#%C2%A7texas-adds-13-contracts-and-11-693-289-92-to-its-rural-texas-strong-grant-awardees-counters-overnight)
 
 2026-11-30[Texas puts its Rural Texas Strong Year 1 counts back to 105, 150 and 124 contracts, a day after lowering them](https://www.ruralhealthtransformation.life/p/new-hampshires-foundation-for-healthy#%C2%A7texas-puts-its-rural-texas-strong-year-1-counts-back-to-105-150-and-124-contracts-a-day-after-lowering-them)
 

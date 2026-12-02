@@ -1358,7 +1358,7 @@ $212.9M · 16 dispatches · Defined rural county list](/work/rht/states/kentucky
 
 $208.4M · 19 dispatches · Uses its own rural definition](/work/rht/states/louisiana/)[Maine
 
-$190.0M · 21 dispatches · Defined rural county list](/work/rht/states/maine/)[Maryland
+$190.0M · 22 dispatches · Defined rural county list](/work/rht/states/maine/)[Maryland
 
 $168.2M · 22 dispatches · Uses its own rural definition](/work/rht/states/maryland/)[Massachusetts
 
@@ -1406,13 +1406,13 @@ $189.5M · 17 dispatches · Federal HRSA rural default](/work/rht/states/south-d
 
 $206.9M · 24 dispatches · Federal HRSA rural default](/work/rht/states/tennessee/)[Texas
 
-$281.3M · 20 dispatches · Defined rural county list](/work/rht/states/texas/)[Utah
+$281.3M · 21 dispatches · Defined rural county list](/work/rht/states/texas/)[Utah
 
 $195.7M · 40 dispatches · Uses its own rural definition](/work/rht/states/utah/)[Vermont
 
 $195.1M · 26 dispatches · Federal HRSA rural default](/work/rht/states/vermont/)[Virginia
 
-$189.5M · 19 dispatches · Defined rural county list](/work/rht/states/virginia/)[Washington
+$189.5M · 20 dispatches · Defined rural county list](/work/rht/states/virginia/)[Washington
 
 $181.3M · 26 dispatches · Federal HRSA rural default](/work/rht/states/washington/)[West Virginia
 
@@ -1420,7 +1420,7 @@ $199.5M · 48 dispatches · Federal HRSA rural default](/work/rht/states/west-vi
 
 $203.7M · 11 dispatches · Uses its own rural definition](/work/rht/states/wisconsin/)[Wyoming
 
-$205.0M · 8 dispatches · Federal HRSA rural default](/work/rht/states/wyoming/)
+$205.0M · 9 dispatches · Federal HRSA rural default](/work/rht/states/wyoming/)
 
 Maintained by **Civic Operator LLC**. Official-source data and dispatch links refresh nightly; profiles are regenerated weekly and reviewed before publication. Last reviewed 2026-12-02. · [Methodology & sources](/work/rht/states/methodology) · [Quarterly reports](/work/rht/quarterly/)
 
@@ -4500,7 +4500,7 @@ Federal award data
 
 Tracker dispatches
 
-21 dated briefs
+22 dated briefs
 
 ## What Maine committed to measure
 
@@ -4550,9 +4550,11 @@ Track opportunities through the program hub and MCD Global Health's RHTP page.
 
 [Maine RHTP application portal (MCD Global Health) →](https://www.mcd.org/focus-areas/maine-rural-health-transformation-program)
 
-## Activity log · 21 dated briefs
+## Activity log · 22 dated briefs
 
 Chronology of official activity compiled from automated monitoring of state sources, with personal review and verification. Links to primary documents and related [Tracker analysis](https://www.ruralhealthtransformation.life/).
+
+2026-12-01[Maine sets its next Rural Health Transformation Advisory Committee meeting for tomorrow, December 2, noon to 12:30](https://www.ruralhealthtransformation.life/p/virginia-deep-dive-the-rht-rfa-navigator#%C2%A7maine-sets-its-next-rural-health-transformation-advisory-committee-meeting-for-tomorrow-december-2-noon-to-12-30)
 
 2026-11-10[Maine opens the RHTP Community Health Worker (CHW) Initiative Request for Applications, $110,000 per award, due November 30](https://www.ruralhealthtransformation.life/p/cms-announces-10-billion-in-second#%C2%A7maine-opens-the-rhtp-community-health-worker-chw-initiative-request-for-applications-110-000-per-award-due-november-30)
 
@@ -8792,7 +8794,7 @@ Federal award data
 
 Tracker dispatches
 
-20 dated briefs
+21 dated briefs
 
 ## Questions & answers
 
@@ -8830,9 +8832,11 @@ Eligibility runs on two tracks. **Direct-to-state contracts** go out as competit
 
 Register for an IAMOnline account and GMS access ahead of postings, watch the [ESBD funding portal](https://www.txsmartbuy.gov/esbd?page=1&keyword=rural%20health%20transformation) and the [Rural Texas Strong hub](https://pfd.hhs.texas.gov/rural-health-transformation-program), subscribe to [HHSC updates](https://public.govdelivery.com/accounts/TXHHSC/subscriber/new?topic_id=TXHHSC_1016), and direct questions to [RuralTexasStrong@hhs.texas.gov](mailto:RuralTexasStrong@hhs.texas.gov).
 
-## Activity log · 20 dated briefs
+## Activity log · 21 dated briefs
 
 Chronology of official activity compiled from automated monitoring of state sources, with personal review and verification. Links to primary documents and related [Tracker analysis](https://www.ruralhealthtransformation.life/).
+
+2026-12-01[Texas adds 13 contracts and $11,693,289.92 to its Rural Texas Strong grant awardees counters overnight](https://www.ruralhealthtransformation.life/p/virginia-deep-dive-the-rht-rfa-navigator#%C2%A7texas-adds-13-contracts-and-11-693-289-92-to-its-rural-texas-strong-grant-awardees-counters-overnight)
 
 2026-11-30[Texas puts its Rural Texas Strong Year 1 counts back to 105, 150 and 124 contracts, a day after lowering them](https://www.ruralhealthtransformation.life/p/new-hampshires-foundation-for-healthy#%C2%A7texas-puts-its-rural-texas-strong-year-1-counts-back-to-105-150-and-124-contracts-a-day-after-lowering-them)
 
@@ -9323,7 +9327,7 @@ Federal award data
 
 Tracker dispatches
 
-19 dated briefs
+20 dated briefs
 
 ## What Virginia committed to measure
 
@@ -9372,9 +9376,11 @@ Eligibility runs on two tracks. **Direct-to-state contracts and partner agreemen
 
 Track opportunities on the [VA Rural Vitality hub](https://www.ruralhealthtransformationva.virginia.gov/) and the DMAS [Rural Health Transformation page](https://dmas.virginia.gov/data-reporting/programs-services/rural-health-transformation/), and direct questions to [ruralhealth@vdh.virginia.gov](mailto:ruralhealth@vdh.virginia.gov).
 
-## Activity log · 19 dated briefs
+## Activity log · 20 dated briefs
 
 Chronology of official activity compiled from automated monitoring of state sources, with personal review and verification. Links to primary documents and related [Tracker analysis](https://www.ruralhealthtransformation.life/).
+
+2026-12-01[Virginia deep dive: the RHT RFA Navigator, the Year 2 award and the Mobile and Hybrid Care rollout](https://www.ruralhealthtransformation.life/p/virginia-deep-dive-the-rht-rfa-navigator#%C2%A7virginia-deep-dive-the-rht-rfa-navigator-the-year-2-award-and-the-mobile-and-hybrid-care-rollout)
 
 2026-11-24[Virginia‘s DARS opens the RHTP-Medicare-Medicaid Plan Education and Enrollment Assistance Solution RFP, proposals due December 21](https://www.ruralhealthtransformation.life/p/virginias-dars-opens-the-rhtp-medicare#%C2%A7virginia-s-dars-opens-the-rhtp-medicare-medicaid-plan-education-and-enrollment-assistance-solution-rfp-proposals-due-december-21)
 
@@ -10061,7 +10067,7 @@ Federal award data
 
 Tracker dispatches
 
-8 dated briefs
+9 dated briefs
 
 ## Questions & answers
 
@@ -10105,9 +10111,11 @@ Eligibility runs on two tracks. **Subgrants/subawards** flow to rural providers 
 
 [Wyoming RHTP hub →](https://health.wyo.gov/admin/rural-health-transformation-program/) [RFA application portal →](https://wyrhtp.submittable.com/submit)
 
-## Activity log · 8 dated briefs
+## Activity log · 9 dated briefs
 
 Chronology of official activity compiled from automated monitoring of state sources, with personal review and verification. Links to primary documents and related [Tracker analysis](https://www.ruralhealthtransformation.life/).
+
+2026-12-01[Wyoming opens three OB/L&D Requests for Applications on its WY RHTP Submittable portal, due January 15, and states its Year 2 award as $207,231,930.98](https://www.ruralhealthtransformation.life/p/virginia-deep-dive-the-rht-rfa-navigator#%C2%A7wyoming-opens-three-ob-l-and-d-requests-for-applications-on-its-wy-rhtp-submittable-portal-due-january-15-and-states-its-year-2-award-as-207-231-930-98)
 
 2026-11-13[Wyoming reopens 1.2. EMS Regionalization through July 1, 2027](https://www.ruralhealthtransformation.life/p/virginia-opens-rural-health-innovation#%C2%A7wyoming-reopens-1-2-ems-regionalization-through-july-1-2027)
 

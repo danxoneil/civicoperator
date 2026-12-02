@@ -46,7 +46,7 @@ Federal award data
 
 Tracker dispatches
 
-21 dated briefs
+22 dated briefs
 
 ## What Maine committed to measure
 
@@ -96,9 +96,11 @@ Track opportunities through the program hub and MCD Global Health's RHTP page.
 
 [Maine RHTP application portal (MCD Global Health) →](https://www.mcd.org/focus-areas/maine-rural-health-transformation-program)
 
-## Activity log · 21 dated briefs
+## Activity log · 22 dated briefs
 
 Chronology of official activity compiled from automated monitoring of state sources, with personal review and verification. Links to primary documents and related [Tracker analysis](https://www.ruralhealthtransformation.life/).
+
+2026-12-01[Maine sets its next Rural Health Transformation Advisory Committee meeting for tomorrow, December 2, noon to 12:30](https://www.ruralhealthtransformation.life/p/virginia-deep-dive-the-rht-rfa-navigator#%C2%A7maine-sets-its-next-rural-health-transformation-advisory-committee-meeting-for-tomorrow-december-2-noon-to-12-30)
 
 2026-11-10[Maine opens the RHTP Community Health Worker (CHW) Initiative Request for Applications, $110,000 per award, due November 30](https://www.ruralhealthtransformation.life/p/cms-announces-10-billion-in-second#%C2%A7maine-opens-the-rhtp-community-health-worker-chw-initiative-request-for-applications-110-000-per-award-due-november-30)
 
