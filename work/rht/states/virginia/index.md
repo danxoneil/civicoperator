@@ -52,7 +52,7 @@ Federal award data
 
 Tracker dispatches
 
-19 dated briefs
+20 dated briefs
 
 ## What Virginia committed to measure
 
@@ -101,9 +101,11 @@ Eligibility runs on two tracks. **Direct-to-state contracts and partner agreemen
 
 Track opportunities on the [VA Rural Vitality hub](https://www.ruralhealthtransformationva.virginia.gov/) and the DMAS [Rural Health Transformation page](https://dmas.virginia.gov/data-reporting/programs-services/rural-health-transformation/), and direct questions to [ruralhealth@vdh.virginia.gov](mailto:ruralhealth@vdh.virginia.gov).
 
-## Activity log · 19 dated briefs
+## Activity log · 20 dated briefs
 
 Chronology of official activity compiled from automated monitoring of state sources, with personal review and verification. Links to primary documents and related [Tracker analysis](https://www.ruralhealthtransformation.life/).
+
+2026-12-01[Virginia deep dive: the RHT RFA Navigator, the Year 2 award and the Mobile and Hybrid Care rollout](https://www.ruralhealthtransformation.life/p/virginia-deep-dive-the-rht-rfa-navigator#%C2%A7virginia-deep-dive-the-rht-rfa-navigator-the-year-2-award-and-the-mobile-and-hybrid-care-rollout)
 
 2026-11-24[Virginia‘s DARS opens the RHTP-Medicare-Medicaid Plan Education and Enrollment Assistance Solution RFP, proposals due December 21](https://www.ruralhealthtransformation.life/p/virginias-dars-opens-the-rhtp-medicare#%C2%A7virginia-s-dars-opens-the-rhtp-medicare-medicaid-plan-education-and-enrollment-assistance-solution-rfp-proposals-due-december-21)
 
