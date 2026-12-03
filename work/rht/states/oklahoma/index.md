@@ -52,7 +52,7 @@ Federal award data
 
 Tracker dispatches
 
-35 dated briefs
+36 dated briefs
 
 ## What Oklahoma committed to measure
 
@@ -102,9 +102,11 @@ Track open opportunities on the [RHTP funding page](https://oklahoma.gov/health/
 
 [Oklahoma RHTP funding page →](https://oklahoma.gov/health/rhtp/rhtp-funding.html)
 
-## Activity log · 35 dated briefs
+## Activity log · 36 dated briefs
 
 Chronology of official activity compiled from automated monitoring of state sources, with personal review and verification. Links to primary documents and related [Tracker analysis](https://www.ruralhealthtransformation.life/).
+
+2026-12-02[Oklahoma opens registration for Writing Competitive Proposals for the Rural Health Transformation Program, a free January 19 grant writing workshop](https://www.ruralhealthtransformation.life/p/nevada-posts-the-final-rural-reentry#%C2%A7oklahoma-opens-registration-for-writing-competitive-proposals-for-the-rural-health-transformation-program-a-free-january-19-grant-writing-workshop)
 
 2026-11-24[Oklahoma‘s Q3 Legislative Quarterly Report shows $189.6 million of $209.7 million in program money obligated at September 30](https://www.ruralhealthtransformation.life/p/virginias-dars-opens-the-rhtp-medicare#%C2%A7oklahoma-s-q3-legislative-quarterly-report-shows-189-6-million-of-209-7-million-in-program-money-obligated-at-september-30)
 

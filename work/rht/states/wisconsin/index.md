@@ -56,7 +56,7 @@ Federal award data
 
 Tracker dispatches
 
-11 dated briefs
+12 dated briefs
 
 ## What Wisconsin committed to measure
 
@@ -109,9 +109,11 @@ Track opportunities on the [DHS grant funding opportunities page](https://www.dh
 
 [Wisconsin DHS Rural Health Transformation Program →](https://www.dhs.wisconsin.gov/business/rhtp.htm)
 
-## Activity log · 11 dated briefs
+## Activity log · 12 dated briefs
 
 Chronology of official activity compiled from automated monitoring of state sources, with personal review and verification. Links to primary documents and related [Tracker analysis](https://www.ruralhealthtransformation.life/).
+
+2026-12-02[Wisconsin campuses announce their shares of the Higher Education – Universities of Wisconsin allocation: 16 projects, $53 million over five years](https://www.ruralhealthtransformation.life/p/nevada-posts-the-final-rural-reentry#%C2%A7wisconsin-campuses-announce-their-shares-of-the-higher-education-universities-of-wisconsin-allocation-16-projects-53-million-over-five-years)
 
 2026-11-23[Wisconsin names its 49 Community Health Worker (CHW) Grant recipients, $19,942,572](https://www.ruralhealthtransformation.life/p/montanas-revised-notice-of-intent#%C2%A7wisconsin-names-its-49-community-health-worker-chw-grant-recipients-19-942-572)
 

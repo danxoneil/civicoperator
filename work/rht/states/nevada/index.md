@@ -50,7 +50,7 @@ Federal award data
 
 Tracker dispatches
 
-22 dated briefs
+23 dated briefs
 
 ## What Nevada committed to measure
 
@@ -103,9 +103,11 @@ Eligibility runs on two tracks, and Nevada has been unusually explicit about the
 
 [Nevada RHTP hub →](https://www.nvha.nv.gov/RHTP/)
 
-## Activity log · 22 dated briefs
+## Activity log · 23 dated briefs
 
 Chronology of official activity compiled from automated monitoring of state sources, with personal review and verification. Links to primary documents and related [Tracker analysis](https://www.ruralhealthtransformation.life/).
+
+2026-12-02[Nevada posts the final Nevada Rural Reentry Request for Applications (RFAs) FAQ, and five of its fourteen questions came from vendors](https://www.ruralhealthtransformation.life/p/nevada-posts-the-final-rural-reentry#%C2%A7nevada-posts-the-final-nevada-rural-reentry-request-for-applications-rfas-faq-and-five-of-its-fourteen-questions-came-from-vendors)
 
 2026-11-23[Nevada‘s updated CBHT WRRAP Recruitment and Retention Q&A says for-profits, Las Vegas practices and statewide associations can lead](https://www.ruralhealthtransformation.life/p/montanas-revised-notice-of-intent#%C2%A7nevada-s-updated-cbht-wrrap-recruitment-and-retention-q-and-a-says-for-profits-las-vegas-practices-and-statewide-associations-can-lead)
 
