@@ -54,7 +54,7 @@ Federal award data
 
 Tracker dispatches
 
-4 dated briefs
+5 dated briefs
 
 ## What Connecticut committed to measure
 
@@ -102,9 +102,11 @@ Track opportunities on the [DSS RHTP hub](https://portal.ct.gov/dss/rural-health
 
 [Connecticut DSS Rural Health Transformation Program →](https://portal.ct.gov/dss/rural-health-transformation-program)
 
-## Activity log · 4 dated briefs
+## Activity log · 5 dated briefs
 
 Chronology of official activity compiled from automated monitoring of state sources, with personal review and verification. Links to primary documents and related [Tracker analysis](https://www.ruralhealthtransformation.life/).
+
+2026-12-02[Connecticut sets a December 8 Webinar Update on the Connecticut Rural Health Transformation Program, with a Budget Period 2 funding update and a CMS site visit recap](https://www.ruralhealthtransformation.life/p/nevada-posts-the-final-rural-reentry#%C2%A7connecticut-sets-a-december-8-webinar-update-on-the-connecticut-rural-health-transformation-program-with-a-budget-period-2-funding-update-and-a-cms-site-visit-recap)
 
 2026-11-23[Connecticut says the RFA for its first Program of All-Inclusive Care for the Elderly (PACE) is coming “soon”](https://www.ruralhealthtransformation.life/p/montanas-revised-notice-of-intent#%C2%A7connecticut-says-the-rfa-for-its-first-program-of-all-inclusive-care-for-the-elderly-pace-is-coming-soon)
 
@@ -123,7 +125,7 @@ Chronology of official activity compiled from automated monitoring of state sour
 [Methodology & sources →](/work/rht/states/methodology)
 [Newsletter analysis →](https://www.ruralhealthtransformation.life/)
 
-Independent reference profile compiled and maintained by **Civic Operator LLC** from primary sources (CMS, Connecticut .gov program and procurement pages, the Governor's newsroom) and the Rural Health Transformation Grant Tracker. Official-source data and dispatch links refresh nightly; profiles are regenerated weekly from the latest reporting and changes reviewed before publication. Last reviewed 2026-12-02. · [Methodology & sources](/work/rht/states/methodology) · [All states](/work/rht/states)
+Independent reference profile compiled and maintained by **Civic Operator LLC** from primary sources (CMS, Connecticut .gov program and procurement pages, the Governor's newsroom) and the Rural Health Transformation Grant Tracker. Official-source data and dispatch links refresh nightly; profiles are regenerated weekly from the latest reporting and changes reviewed before publication. Last reviewed 2026-12-03. · [Methodology & sources](/work/rht/states/methodology) · [All states](/work/rht/states)
 
 ---
 Source: https://www.civicoperator.com/work/rht/states/connecticut/
