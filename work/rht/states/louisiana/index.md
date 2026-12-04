@@ -50,7 +50,7 @@ Federal award data
 
 Tracker dispatches
 
-19 dated briefs
+20 dated briefs
 
 ## How Louisiana defines rural
 
@@ -106,9 +106,11 @@ Eligibility runs on two tracks. **Direct-to-state contracts** go out as competit
 
 Track opportunities on the [LA RHTP funding-opportunities page](https://ldh.la.gov/page/rhtp-funding-opportunities), watch for vendor showcases co-hosted with the Louisiana Rural Health Association, and monitor the [program hub](https://ldh.la.gov/page/rural-health-transformation-program).
 
-## Activity log · 19 dated briefs
+## Activity log · 20 dated briefs
 
 Chronology of official activity compiled from automated monitoring of state sources, with personal review and verification. Links to primary documents and related [Tracker analysis](https://www.ruralhealthtransformation.life/).
+
+2026-12-03[Louisiana plans to bring back its rural practitioner income tax credit in the 2027 Regular Session, per its Rural Health Transformation Program Advisory Council deck of November 5,](https://www.ruralhealthtransformation.life/p/delaware-community-foundation-opens#%C2%A7louisiana-plans-to-bring-back-its-rural-practitioner-income-tax-credit-in-the-2027-regular-session-per-its-rural-health-transformation-program-advisory-council-deck-of-november-5-2026)
 
 2026-11-19[Louisiana‘s November 5 Advisory Council deck counts 69 rural hospital awards out of 195, and sets nine regional visits for 2027](https://www.ruralhealthtransformation.life/p/missouri-opens-the-digital-backbone#%C2%A7louisiana-s-november-5-advisory-council-deck-counts-69-rural-hospital-awards-out-of-195-and-sets-nine-regional-visits-for-2027)
 
@@ -157,7 +159,7 @@ Chronology of official activity compiled from automated monitoring of state sour
 [Methodology & sources →](/work/rht/states/methodology)
 [Newsletter analysis →](https://www.ruralhealthtransformation.life/)
 
-Independent reference profile compiled and maintained by **Civic Operator LLC** from primary sources (CMS, Louisiana .gov program and procurement pages, the Governor's newsroom) and the Rural Health Transformation Grant Tracker. Official-source data and dispatch links refresh nightly; profiles are regenerated weekly from the latest reporting and changes reviewed before publication. Last reviewed 2026-12-03. · [Methodology & sources](/work/rht/states/methodology) · [All states](/work/rht/states)
+Independent reference profile compiled and maintained by **Civic Operator LLC** from primary sources (CMS, Louisiana .gov program and procurement pages, the Governor's newsroom) and the Rural Health Transformation Grant Tracker. Official-source data and dispatch links refresh nightly; profiles are regenerated weekly from the latest reporting and changes reviewed before publication. Last reviewed 2026-12-04. · [Methodology & sources](/work/rht/states/methodology) · [All states](/work/rht/states)
 
 ---
 Source: https://www.civicoperator.com/work/rht/states/louisiana/
