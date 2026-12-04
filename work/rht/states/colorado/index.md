@@ -56,7 +56,7 @@ Federal award data
 
 Tracker dispatches
 
-41 dated briefs
+42 dated briefs
 
 ## What Colorado committed to measure
 
@@ -113,9 +113,11 @@ Eligibility runs on two tracks. **Direct-to-state contracts** go out as competit
 
 Track opportunities on the [HCPF RHTP hub](https://hcpf.colorado.gov/rural-health-transformation-program) and the [RFA application portal](https://coloradorhtp-rfa.my.site.com/apply/s/), and complete the state's vendor interest survey to be listed for partnerships.
 
-## Activity log · 41 dated briefs
+## Activity log · 42 dated briefs
 
 Chronology of official activity compiled from automated monitoring of state sources, with personal review and verification. Links to primary documents and related [Tracker analysis](https://www.ruralhealthtransformation.life/).
+
+2026-12-03[Colorado routes its RHTP professional-services contracts through the Project-Based Health Care Consulting vendor list, about 30 firms, closed until 2029](https://www.ruralhealthtransformation.life/p/delaware-community-foundation-opens#%C2%A7colorado-routes-its-rhtp-professional-services-contracts-through-the-project-based-health-care-consulting-vendor-list-about-30-firms-closed-until-2029)
 
 2026-11-11[Colorado details Year 1 contractors in its Overview of Budget Year 1 Implementation](https://www.ruralhealthtransformation.life/p/rural-maryland-council-names-20-fiscal#%C2%A7colorado-details-year-1-contractors-in-its-overview-of-budget-year-1-implementation)
 
@@ -208,7 +210,7 @@ Chronology of official activity compiled from automated monitoring of state sour
 [Methodology & sources →](/work/rht/states/methodology)
 [Newsletter analysis →](https://www.ruralhealthtransformation.life/)
 
-Independent reference profile compiled and maintained by **Civic Operator LLC** from primary sources (CMS, Colorado .gov program and procurement pages, the Governor's newsroom) and the Rural Health Transformation Grant Tracker. Official-source data and dispatch links refresh nightly; profiles are regenerated weekly from the latest reporting and changes reviewed before publication. Last reviewed 2026-12-03. · [Methodology & sources](/work/rht/states/methodology) · [All states](/work/rht/states)
+Independent reference profile compiled and maintained by **Civic Operator LLC** from primary sources (CMS, Colorado .gov program and procurement pages, the Governor's newsroom) and the Rural Health Transformation Grant Tracker. Official-source data and dispatch links refresh nightly; profiles are regenerated weekly from the latest reporting and changes reviewed before publication. Last reviewed 2026-12-04. · [Methodology & sources](/work/rht/states/methodology) · [All states](/work/rht/states)
 
 ---
 Source: https://www.civicoperator.com/work/rht/states/colorado/
