@@ -50,7 +50,7 @@ Federal award data
 
 Tracker dispatches
 
-24 dated briefs
+25 dated briefs
 
 ## What Tennessee committed to measure
 
@@ -110,9 +110,11 @@ Eligibility runs on two tracks. **Direct-to-state contracts** go out as competit
 
 Track opportunities on the [Tennessee RHTP hub](https://www.tn.gov/health/rural) and the [RHTP funding portal](https://c2cre237.caspio.com/dp/4cdb40003c407a2328014c28a496), and watch the Department of General Services RFP page for live solicitations.
 
-## Activity log · 24 dated briefs
+## Activity log · 25 dated briefs
 
 Chronology of official activity compiled from automated monitoring of state sources, with personal review and verification. Links to primary documents and related [Tracker analysis](https://www.ruralhealthtransformation.life/).
+
+2026-12-04[Tennessee names 138 projects and $422,241,081.71 in its 2026 Awarded Projects of Tennessee’s Rural Health Transformation Program, and the Health Technology and Innovation money goe](https://www.ruralhealthtransformation.life/p/missouri-sets-two-office-hours-for#%C2%A7tennessee-names-138-projects-and-422-241-081-71-in-its-2026-awarded-projects-of-tennessee-s-rural-health-transformation-program-and-the-health-technology-and-innovation-money-goes-mostly-to-companies)
 
 2026-11-23[Tennessee‘s Trails Together: Community Audit and Active Living Initiative, a $36,412 HART sub-grant to Nature Together, is CMS’s November spotlight](https://www.ruralhealthtransformation.life/p/montanas-revised-notice-of-intent#%C2%A7tennessee-s-trails-together-community-audit-and-active-living-initiative-a-36-412-hart-sub-grant-to-nature-together-is-cms-s-november-spotlight)
 
@@ -171,7 +173,7 @@ Chronology of official activity compiled from automated monitoring of state sour
 [Methodology & sources →](/work/rht/states/methodology)
 [Newsletter analysis →](https://www.ruralhealthtransformation.life/)
 
-Independent reference profile compiled and maintained by **Civic Operator LLC** from primary sources (CMS, Tennessee .gov program and procurement pages, the Governor's newsroom) and the Rural Health Transformation Grant Tracker. Official-source data and dispatch links refresh nightly; profiles are regenerated weekly from the latest reporting and changes reviewed before publication. Last reviewed 2026-12-04. · [Methodology & sources](/work/rht/states/methodology) · [All states](/work/rht/states)
+Independent reference profile compiled and maintained by **Civic Operator LLC** from primary sources (CMS, Tennessee .gov program and procurement pages, the Governor's newsroom) and the Rural Health Transformation Grant Tracker. Official-source data and dispatch links refresh nightly; profiles are regenerated weekly from the latest reporting and changes reviewed before publication. Last reviewed 2026-12-05. · [Methodology & sources](/work/rht/states/methodology) · [All states](/work/rht/states)
 
 ---
 Source: https://www.civicoperator.com/work/rht/states/tennessee/
