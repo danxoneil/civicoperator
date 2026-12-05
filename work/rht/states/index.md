@@ -33,7 +33,7 @@ Each card: state · exact CMS Year-1 award · dated dispatches · how it defines
 
 [Alabama
 
-$203.4M · 15 dispatches · Uses its own rural definition](/work/rht/states/alabama/)[Alaska
+$203.4M · 16 dispatches · Uses its own rural definition](/work/rht/states/alabama/)[Alaska
 
 $272.2M · 31 dispatches · Federal HRSA rural default](/work/rht/states/alaska/)[Arizona
 
@@ -81,7 +81,7 @@ $193.1M · 8 dispatches · Federal HRSA rural default](/work/rht/states/minnesot
 
 $205.9M · 30 dispatches · Federal HRSA rural default](/work/rht/states/mississippi/)[Missouri
 
-$216.3M · 24 dispatches · Uses its own rural definition](/work/rht/states/missouri/)[Montana
+$216.3M · 25 dispatches · Uses its own rural definition](/work/rht/states/missouri/)[Montana
 
 $233.5M · 31 dispatches · Defined rural county list](/work/rht/states/montana/)[Nebraska
 
@@ -111,11 +111,11 @@ $193.3M · 18 dispatches · Defined rural county list](/work/rht/states/pennsylv
 
 $156.2M · 20 dispatches · Defined rural county list](/work/rht/states/rhode-island/)[South Carolina
 
-$200.0M · 10 dispatches · Federal HRSA rural default](/work/rht/states/south-carolina/)[South Dakota
+$200.0M · 11 dispatches · Federal HRSA rural default](/work/rht/states/south-carolina/)[South Dakota
 
 $189.5M · 17 dispatches · Federal HRSA rural default](/work/rht/states/south-dakota/)[Tennessee
 
-$206.9M · 24 dispatches · Federal HRSA rural default](/work/rht/states/tennessee/)[Texas
+$206.9M · 25 dispatches · Federal HRSA rural default](/work/rht/states/tennessee/)[Texas
 
 $281.3M · 22 dispatches · Defined rural county list](/work/rht/states/texas/)[Utah
 
@@ -133,7 +133,7 @@ $203.7M · 12 dispatches · Uses its own rural definition](/work/rht/states/wisc
 
 $205.0M · 9 dispatches · Federal HRSA rural default](/work/rht/states/wyoming/)
 
-Maintained by **Civic Operator LLC**. Official-source data and dispatch links refresh nightly; profiles are regenerated weekly and reviewed before publication. Last reviewed 2026-12-04. · [Methodology & sources](/work/rht/states/methodology) · [Quarterly reports](/work/rht/quarterly/)
+Maintained by **Civic Operator LLC**. Official-source data and dispatch links refresh nightly; profiles are regenerated weekly and reviewed before publication. Last reviewed 2026-12-05. · [Methodology & sources](/work/rht/states/methodology) · [Quarterly reports](/work/rht/quarterly/)
 
 ---
 Source: https://www.civicoperator.com/work/rht/states/
