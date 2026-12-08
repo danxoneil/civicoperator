@@ -45,7 +45,7 @@ $233.6M · 28 dispatches · Uses its own rural definition](/work/rht/states/cali
 
 $200.1M · 42 dispatches · Uses its own rural definition](/work/rht/states/colorado/)[Connecticut
 
-$154.2M · 5 dispatches · Uses its own rural definition](/work/rht/states/connecticut/)[Delaware
+$154.2M · 6 dispatches · Uses its own rural definition](/work/rht/states/connecticut/)[Delaware
 
 $157.4M · 6 dispatches · Federal HRSA rural default](/work/rht/states/delaware/)[Florida
 
@@ -55,7 +55,7 @@ $218.9M · 14 dispatches · Uses its own rural definition](/work/rht/states/geor
 
 $188.9M · 4 dispatches · Federal HRSA rural default](/work/rht/states/hawaii/)[Idaho
 
-$186.0M · 37 dispatches · Uses its own rural definition](/work/rht/states/idaho/)[Illinois
+$186.0M · 38 dispatches · Uses its own rural definition](/work/rht/states/idaho/)[Illinois
 
 $193.4M · 3 dispatches · Defined rural county list](/work/rht/states/illinois/)[Indiana
 
@@ -69,7 +69,7 @@ $212.9M · 16 dispatches · Defined rural county list](/work/rht/states/kentucky
 
 $208.4M · 20 dispatches · Uses its own rural definition](/work/rht/states/louisiana/)[Maine
 
-$190.0M · 22 dispatches · Defined rural county list](/work/rht/states/maine/)[Maryland
+$190.0M · 23 dispatches · Defined rural county list](/work/rht/states/maine/)[Maryland
 
 $168.2M · 22 dispatches · Uses its own rural definition](/work/rht/states/maryland/)[Massachusetts
 
@@ -79,17 +79,17 @@ $173.1M · 19 dispatches · Federal HRSA rural default](/work/rht/states/michiga
 
 $193.1M · 8 dispatches · Federal HRSA rural default](/work/rht/states/minnesota/)[Mississippi
 
-$205.9M · 30 dispatches · Federal HRSA rural default](/work/rht/states/mississippi/)[Missouri
+$205.9M · 31 dispatches · Federal HRSA rural default](/work/rht/states/mississippi/)[Missouri
 
 $216.3M · 25 dispatches · Uses its own rural definition](/work/rht/states/missouri/)[Montana
 
 $233.5M · 31 dispatches · Defined rural county list](/work/rht/states/montana/)[Nebraska
 
-$218.5M · 17 dispatches · Uses its own rural definition](/work/rht/states/nebraska/)[Nevada
+$218.5M · 18 dispatches · Uses its own rural definition](/work/rht/states/nebraska/)[Nevada
 
 $179.9M · 23 dispatches · Federal HRSA rural default](/work/rht/states/nevada/)[New Hampshire
 
-$204.0M · 21 dispatches · Uses its own rural definition](/work/rht/states/new-hampshire/)[New Jersey
+$204.0M · 22 dispatches · Uses its own rural definition](/work/rht/states/new-hampshire/)[New Jersey
 
 $147.3M · 3 dispatches · Defined rural county list](/work/rht/states/new-jersey/)[New Mexico
 
@@ -105,7 +105,7 @@ $202.0M · 11 dispatches · Uses its own rural definition](/work/rht/states/ohio
 
 $223.5M · 37 dispatches · Defined rural county list](/work/rht/states/oklahoma/)[Oregon
 
-$197.3M · 21 dispatches · Uses its own rural definition](/work/rht/states/oregon/)[Pennsylvania
+$197.3M · 22 dispatches · Uses its own rural definition](/work/rht/states/oregon/)[Pennsylvania
 
 $193.3M · 18 dispatches · Defined rural county list](/work/rht/states/pennsylvania/)[Rhode Island
 
@@ -125,7 +125,7 @@ $195.1M · 26 dispatches · Federal HRSA rural default](/work/rht/states/vermont
 
 $189.5M · 20 dispatches · Defined rural county list](/work/rht/states/virginia/)[Washington
 
-$181.3M · 26 dispatches · Federal HRSA rural default](/work/rht/states/washington/)[West Virginia
+$181.3M · 27 dispatches · Federal HRSA rural default](/work/rht/states/washington/)[West Virginia
 
 $199.5M · 49 dispatches · Federal HRSA rural default](/work/rht/states/west-virginia/)[Wisconsin
 
@@ -133,7 +133,7 @@ $203.7M · 12 dispatches · Uses its own rural definition](/work/rht/states/wisc
 
 $205.0M · 9 dispatches · Federal HRSA rural default](/work/rht/states/wyoming/)
 
-Maintained by **Civic Operator LLC**. Official-source data and dispatch links refresh nightly; profiles are regenerated weekly and reviewed before publication. Last reviewed 2026-12-07. · [Methodology & sources](/work/rht/states/methodology) · [Quarterly reports](/work/rht/quarterly/)
+Maintained by **Civic Operator LLC**. Official-source data and dispatch links refresh nightly; profiles are regenerated weekly and reviewed before publication. Last reviewed 2026-12-08. · [Methodology & sources](/work/rht/states/methodology) · [Quarterly reports](/work/rht/quarterly/)
 
 ---
 Source: https://www.civicoperator.com/work/rht/states/
