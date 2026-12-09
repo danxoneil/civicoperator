@@ -50,7 +50,7 @@ Federal award data
 
 Tracker dispatches
 
-23 dated briefs
+24 dated briefs
 
 ## What Nevada committed to measure
 
@@ -103,9 +103,11 @@ Eligibility runs on two tracks, and Nevada has been unusually explicit about the
 
 [Nevada RHTP hub →](https://www.nvha.nv.gov/RHTP/)
 
-## Activity log · 23 dated briefs
+## Activity log · 24 dated briefs
 
 Chronology of official activity compiled from automated monitoring of state sources, with personal review and verification. Links to primary documents and related [Tracker analysis](https://www.ruralhealthtransformation.life/).
+
+2026-12-08[Nevada posts its RHTP Subrecipient Report for BP1, every Year 1 project with a dollar amount](https://www.ruralhealthtransformation.life/p/nevada-posts-its-rhtp-subrecipient#%C2%A7nevada-posts-its-rhtp-subrecipient-report-for-bp1-every-year-1-project-with-a-dollar-amount)
 
 2026-12-02[Nevada posts the final Nevada Rural Reentry Request for Applications (RFAs) FAQ, and five of its fourteen questions came from vendors](https://www.ruralhealthtransformation.life/p/nevada-posts-the-final-rural-reentry#%C2%A7nevada-posts-the-final-nevada-rural-reentry-request-for-applications-rfas-faq-and-five-of-its-fourteen-questions-came-from-vendors)
 
@@ -162,7 +164,7 @@ Chronology of official activity compiled from automated monitoring of state sour
 [Methodology & sources →](/work/rht/states/methodology)
 [Newsletter analysis →](https://www.ruralhealthtransformation.life/)
 
-Independent reference profile compiled and maintained by **Civic Operator LLC** from primary sources (CMS, Nevada .gov program and procurement pages, the Governor's newsroom) and the Rural Health Transformation Grant Tracker. Official-source data and dispatch links refresh nightly; profiles are regenerated weekly from the latest reporting and changes reviewed before publication. Last reviewed 2026-12-08. · [Methodology & sources](/work/rht/states/methodology) · [All states](/work/rht/states)
+Independent reference profile compiled and maintained by **Civic Operator LLC** from primary sources (CMS, Nevada .gov program and procurement pages, the Governor's newsroom) and the Rural Health Transformation Grant Tracker. Official-source data and dispatch links refresh nightly; profiles are regenerated weekly from the latest reporting and changes reviewed before publication. Last reviewed 2026-12-09. · [Methodology & sources](/work/rht/states/methodology) · [All states](/work/rht/states)
 
 ---
 Source: https://www.civicoperator.com/work/rht/states/nevada/
