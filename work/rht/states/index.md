@@ -35,7 +35,7 @@ Each card: state · exact CMS Year-1 award · dated dispatches · how it defines
 
 $203.4M · 16 dispatches · Uses its own rural definition](/work/rht/states/alabama/)[Alaska
 
-$272.2M · 31 dispatches · Federal HRSA rural default](/work/rht/states/alaska/)[Arizona
+$272.2M · 32 dispatches · Federal HRSA rural default](/work/rht/states/alaska/)[Arizona
 
 $167.0M · 10 dispatches · Uses its own rural definition](/work/rht/states/arizona/)[Arkansas
 
@@ -49,7 +49,7 @@ $154.2M · 6 dispatches · Uses its own rural definition](/work/rht/states/conne
 
 $157.4M · 6 dispatches · Federal HRSA rural default](/work/rht/states/delaware/)[Florida
 
-$209.9M · 11 dispatches · Uses its own rural definition](/work/rht/states/florida/)[Georgia
+$209.9M · 12 dispatches · Uses its own rural definition](/work/rht/states/florida/)[Georgia
 
 $218.9M · 14 dispatches · Uses its own rural definition](/work/rht/states/georgia/)[Hawaii
 
@@ -69,7 +69,7 @@ $212.9M · 16 dispatches · Defined rural county list](/work/rht/states/kentucky
 
 $208.4M · 20 dispatches · Uses its own rural definition](/work/rht/states/louisiana/)[Maine
 
-$190.0M · 24 dispatches · Defined rural county list](/work/rht/states/maine/)[Maryland
+$190.0M · 25 dispatches · Defined rural county list](/work/rht/states/maine/)[Maryland
 
 $168.2M · 22 dispatches · Uses its own rural definition](/work/rht/states/maryland/)[Massachusetts
 
@@ -85,7 +85,7 @@ $216.3M · 25 dispatches · Uses its own rural definition](/work/rht/states/miss
 
 $233.5M · 31 dispatches · Defined rural county list](/work/rht/states/montana/)[Nebraska
 
-$218.5M · 18 dispatches · Uses its own rural definition](/work/rht/states/nebraska/)[Nevada
+$218.5M · 19 dispatches · Uses its own rural definition](/work/rht/states/nebraska/)[Nevada
 
 $179.9M · 24 dispatches · Federal HRSA rural default](/work/rht/states/nevada/)[New Hampshire
 
@@ -109,7 +109,7 @@ $197.3M · 22 dispatches · Uses its own rural definition](/work/rht/states/oreg
 
 $193.3M · 18 dispatches · Defined rural county list](/work/rht/states/pennsylvania/)[Rhode Island
 
-$156.2M · 20 dispatches · Defined rural county list](/work/rht/states/rhode-island/)[South Carolina
+$156.2M · 22 dispatches · Defined rural county list](/work/rht/states/rhode-island/)[South Carolina
 
 $200.0M · 11 dispatches · Federal HRSA rural default](/work/rht/states/south-carolina/)[South Dakota
 
@@ -127,13 +127,13 @@ $189.5M · 20 dispatches · Defined rural county list](/work/rht/states/virginia
 
 $181.3M · 27 dispatches · Federal HRSA rural default](/work/rht/states/washington/)[West Virginia
 
-$199.5M · 50 dispatches · Federal HRSA rural default](/work/rht/states/west-virginia/)[Wisconsin
+$199.5M · 51 dispatches · Federal HRSA rural default](/work/rht/states/west-virginia/)[Wisconsin
 
-$203.7M · 12 dispatches · Uses its own rural definition](/work/rht/states/wisconsin/)[Wyoming
+$203.7M · 13 dispatches · Uses its own rural definition](/work/rht/states/wisconsin/)[Wyoming
 
 $205.0M · 9 dispatches · Federal HRSA rural default](/work/rht/states/wyoming/)
 
-Maintained by **Civic Operator LLC**. Official-source data and dispatch links refresh nightly; profiles are regenerated weekly and reviewed before publication. Last reviewed 2026-12-09. · [Methodology & sources](/work/rht/states/methodology) · [Quarterly reports](/work/rht/quarterly/)
+Maintained by **Civic Operator LLC**. Official-source data and dispatch links refresh nightly; profiles are regenerated weekly and reviewed before publication. Last reviewed 2026-12-10. · [Methodology & sources](/work/rht/states/methodology) · [Quarterly reports](/work/rht/quarterly/)
 
 ---
 Source: https://www.civicoperator.com/work/rht/states/

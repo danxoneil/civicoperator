@@ -56,7 +56,7 @@ Federal award data
 
 Tracker dispatches
 
-12 dated briefs
+13 dated briefs
 
 ## What Wisconsin committed to measure
 
@@ -109,9 +109,11 @@ Track opportunities on the [DHS grant funding opportunities page](https://www.dh
 
 [Wisconsin DHS Rural Health Transformation Program →](https://www.dhs.wisconsin.gov/business/rhtp.htm)
 
-## Activity log · 12 dated briefs
+## Activity log · 13 dated briefs
 
 Chronology of official activity compiled from automated monitoring of state sources, with personal review and verification. Links to primary documents and related [Tracker analysis](https://www.ruralhealthtransformation.life/).
+
+2026-12-09[Wisconsin‘s Year 1 Annual Report names Tyler Technologies and KW2 Marketing on its statewide mental health site, and shows $203.6 million obligated and $1.3 million paid out](https://www.ruralhealthtransformation.life/p/floridas-year-2-budget-narrative#%C2%A7wisconsin-s-year-1-annual-report-names-tyler-technologies-and-kw2-marketing-on-its-statewide-mental-health-site-and-shows-203-6-million-obligated-and-1-3-million-paid-out)
 
 2026-12-02[Wisconsin campuses announce their shares of the Higher Education – Universities of Wisconsin allocation: 16 projects, $53 million over five years](https://www.ruralhealthtransformation.life/p/nevada-posts-the-final-rural-reentry#%C2%A7wisconsin-campuses-announce-their-shares-of-the-higher-education-universities-of-wisconsin-allocation-16-projects-53-million-over-five-years)
 
@@ -146,7 +148,7 @@ Chronology of official activity compiled from automated monitoring of state sour
 [Methodology & sources →](/work/rht/states/methodology)
 [Newsletter analysis →](https://www.ruralhealthtransformation.life/)
 
-Independent reference profile compiled and maintained by **Civic Operator LLC** from primary sources (CMS, Wisconsin .gov program and procurement pages, the Governor's newsroom) and the Rural Health Transformation Grant Tracker. Official-source data and dispatch links refresh nightly; profiles are regenerated weekly from the latest reporting and changes reviewed before publication. Last reviewed 2026-12-09. · [Methodology & sources](/work/rht/states/methodology) · [All states](/work/rht/states)
+Independent reference profile compiled and maintained by **Civic Operator LLC** from primary sources (CMS, Wisconsin .gov program and procurement pages, the Governor's newsroom) and the Rural Health Transformation Grant Tracker. Official-source data and dispatch links refresh nightly; profiles are regenerated weekly from the latest reporting and changes reviewed before publication. Last reviewed 2026-12-10. · [Methodology & sources](/work/rht/states/methodology) · [All states](/work/rht/states)
 
 ---
 Source: https://www.civicoperator.com/work/rht/states/wisconsin/
