@@ -48,7 +48,7 @@ Federal award data
 
 Tracker dispatches
 
-11 dated briefs
+12 dated briefs
 
 ## Questions & answers
 
@@ -99,9 +99,11 @@ Eligibility runs on two tracks. **Direct-to-state contracts** go out as competit
 
 Find and respond to solicitations on [MyFloridaMarketplace](https://vendor.myfloridamarketplace.com/search/bids) (search “RHTP”), and track updates on the [AHCA RHTP hub](https://ahca.myflorida.com/rural-health-transformation-program.html).
 
-## Activity log · 11 dated briefs
+## Activity log · 12 dated briefs
 
 Chronology of official activity compiled from automated monitoring of state sources, with personal review and verification. Links to primary documents and related [Tracker analysis](https://www.ruralhealthtransformation.life/).
+
+2026-12-09[Florida‘s Year 2 Budget Narrative pays continuing subrecipients 75% of their Year 1 awards and puts $42.3 million into new competitive rounds](https://www.ruralhealthtransformation.life/p/floridas-year-2-budget-narrative#%C2%A7florida-s-year-2-budget-narrative-pays-continuing-subrecipients-75-of-their-year-1-awards-and-puts-42-3-million-into-new-competitive-rounds)
 
 2026-11-19[Florida‘s TA contractor ICF posts Connecting Grant Requirements to Your RHTP Award, its onboarding deck for subawardees, with eight named TA liaisons](https://www.ruralhealthtransformation.life/p/missouri-opens-the-digital-backbone#%C2%A7florida-s-ta-contractor-icf-posts-connecting-grant-requirements-to-your-rhtp-award-its-onboarding-deck-for-subawardees-with-eight-named-ta-liaisons)
 
@@ -134,7 +136,7 @@ Chronology of official activity compiled from automated monitoring of state sour
 [Methodology & sources →](/work/rht/states/methodology)
 [Newsletter analysis →](https://www.ruralhealthtransformation.life/)
 
-Independent reference profile compiled and maintained by **Civic Operator LLC** from primary sources (CMS, Florida .gov program and procurement pages, the Governor's newsroom) and the Rural Health Transformation Grant Tracker. Official-source data and dispatch links refresh nightly; profiles are regenerated weekly from the latest reporting and changes reviewed before publication. Last reviewed 2026-12-09. · [Methodology & sources](/work/rht/states/methodology) · [All states](/work/rht/states)
+Independent reference profile compiled and maintained by **Civic Operator LLC** from primary sources (CMS, Florida .gov program and procurement pages, the Governor's newsroom) and the Rural Health Transformation Grant Tracker. Official-source data and dispatch links refresh nightly; profiles are regenerated weekly from the latest reporting and changes reviewed before publication. Last reviewed 2026-12-10. · [Methodology & sources](/work/rht/states/methodology) · [All states](/work/rht/states)
 
 ---
 Source: https://www.civicoperator.com/work/rht/states/florida/

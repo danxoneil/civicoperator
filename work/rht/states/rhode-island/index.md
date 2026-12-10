@@ -54,7 +54,7 @@ Federal award data
 
 Tracker dispatches
 
-20 dated briefs
+22 dated briefs
 
 ## What Rhode Island committed to measure
 
@@ -113,9 +113,13 @@ Eligibility runs on two tracks. **Direct-to-state contracts** go out as competit
 
 Register on [Ocean State Procures](https://webprocure.proactiscloud.com/wp-web-public/en/#/bidboard/search?customerid=46) (search “rural health”), complete the state's [interest survey](https://surveys.health.ri.gov/redcap/surveys/?s=CNJ3ADLPD4MRHLP3), and watch the [RHTP hub](https://eohhs.ri.gov/initiatives/rural-health-transformation-grant) and its Rural Stakeholder Advisory Council.
 
-## Activity log · 20 dated briefs
+## Activity log · 22 dated briefs
 
 Chronology of official activity compiled from automated monitoring of state sources, with personal review and verification. Links to primary documents and related [Tracker analysis](https://www.ruralhealthtransformation.life/).
+
+2026-12-09[Rhode Island publishes its Rural Serving Provider Registry, 21 verified organizations, and registration is now the initial step for RHTP funds](https://www.ruralhealthtransformation.life/p/floridas-year-2-budget-narrative#%C2%A7rhode-island-publishes-its-rural-serving-provider-registry-21-verified-organizations-and-registration-is-now-the-initial-step-for-rhtp-funds)
+
+2026-12-09[Rhode Island opens its Community Clinical Care Hub Capacity Building and Technical Assistance Grant Program: up to 30 grants of $15,000 and $46,000 for community-based organization](https://www.ruralhealthtransformation.life/p/floridas-year-2-budget-narrative#%C2%A7rhode-island-opens-its-community-clinical-care-hub-capacity-building-and-technical-assistance-grant-program-up-to-30-grants-of-15-000-and-46-000-for-community-based-organizations)
 
 2026-11-09[Rhode Island names Uncommon Solutions as its Community Clinical Care Hub consultant, and OHIC says a value-based payment TA RFP is coming](https://www.ruralhealthtransformation.life/p/west-virginia-posts-a-third-edition#%C2%A7rhode-island-names-uncommon-solutions-as-its-community-clinical-care-hub-consultant-and-ohic-says-a-value-based-payment-ta-rfp-is-coming)
 
@@ -166,7 +170,7 @@ Chronology of official activity compiled from automated monitoring of state sour
 [Methodology & sources →](/work/rht/states/methodology)
 [Newsletter analysis →](https://www.ruralhealthtransformation.life/)
 
-Independent reference profile compiled and maintained by **Civic Operator LLC** from primary sources (CMS, Rhode Island .gov program and procurement pages, the Governor's newsroom) and the Rural Health Transformation Grant Tracker. Official-source data and dispatch links refresh nightly; profiles are regenerated weekly from the latest reporting and changes reviewed before publication. Last reviewed 2026-12-09. · [Methodology & sources](/work/rht/states/methodology) · [All states](/work/rht/states)
+Independent reference profile compiled and maintained by **Civic Operator LLC** from primary sources (CMS, Rhode Island .gov program and procurement pages, the Governor's newsroom) and the Rural Health Transformation Grant Tracker. Official-source data and dispatch links refresh nightly; profiles are regenerated weekly from the latest reporting and changes reviewed before publication. Last reviewed 2026-12-10. · [Methodology & sources](/work/rht/states/methodology) · [All states](/work/rht/states)
 
 ---
 Source: https://www.civicoperator.com/work/rht/states/rhode-island/

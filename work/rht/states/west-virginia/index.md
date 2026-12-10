@@ -50,7 +50,7 @@ Federal award data
 
 Tracker dispatches
 
-50 dated briefs
+51 dated briefs
 
 ## What West Virginia committed to measure
 
@@ -108,9 +108,11 @@ Track opportunities on the [WV RHTP hub](https://health.wv.gov/rural-health-tran
 
 [Join the WV RHTP listserv →](https://health.wv.gov/rhtp-listserv)
 
-## Activity log · 50 dated briefs
+## Activity log · 51 dated briefs
 
 Chronology of official activity compiled from automated monitoring of state sources, with personal review and verification. Links to primary documents and related [Tracker analysis](https://www.ruralhealthtransformation.life/).
+
+2026-12-09[West Virginia adds one award to its Released Awards list: Lincoln Emergency Medical Services takes $1,473,251 for alternative-destination transport](https://www.ruralhealthtransformation.life/p/floridas-year-2-budget-narrative#%C2%A7west-virginia-adds-one-award-to-its-released-awards-list-lincoln-emergency-medical-services-takes-1-473-251-for-alternative-destination-transport)
 
 2026-12-08[West Virginia names the MAHA Center as a partner on WVSOM’s $4,022,594 WISH award, and STAT puts its share at $1 million](https://www.ruralhealthtransformation.life/p/nevada-posts-its-rhtp-subrecipient#%C2%A7west-virginia-names-the-maha-center-as-a-partner-on-wvsom-s-4-022-594-wish-award-and-stat-puts-its-share-at-1-million)
 
@@ -221,7 +223,7 @@ Chronology of official activity compiled from automated monitoring of state sour
 [Methodology & sources →](/work/rht/states/methodology)
 [Newsletter analysis →](https://www.ruralhealthtransformation.life/)
 
-Independent reference profile compiled and maintained by **Civic Operator LLC** from primary sources (CMS, West Virginia .gov program and procurement pages, the Governor's newsroom) and the Rural Health Transformation Grant Tracker. Official-source data and dispatch links refresh nightly; profiles are regenerated weekly from the latest reporting and changes reviewed before publication. Last reviewed 2026-12-09. · [Methodology & sources](/work/rht/states/methodology) · [All states](/work/rht/states)
+Independent reference profile compiled and maintained by **Civic Operator LLC** from primary sources (CMS, West Virginia .gov program and procurement pages, the Governor's newsroom) and the Rural Health Transformation Grant Tracker. Official-source data and dispatch links refresh nightly; profiles are regenerated weekly from the latest reporting and changes reviewed before publication. Last reviewed 2026-12-10. · [Methodology & sources](/work/rht/states/methodology) · [All states](/work/rht/states)
 
 ---
 Source: https://www.civicoperator.com/work/rht/states/west-virginia/
