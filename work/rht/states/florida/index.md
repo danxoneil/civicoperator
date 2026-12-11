@@ -48,7 +48,7 @@ Federal award data
 
 Tracker dispatches
 
-12 dated briefs
+13 dated briefs
 
 ## Questions & answers
 
@@ -99,9 +99,11 @@ Eligibility runs on two tracks. **Direct-to-state contracts** go out as competit
 
 Find and respond to solicitations on [MyFloridaMarketplace](https://vendor.myfloridamarketplace.com/search/bids) (search “RHTP”), and track updates on the [AHCA RHTP hub](https://ahca.myflorida.com/rural-health-transformation-program.html).
 
-## Activity log · 12 dated briefs
+## Activity log · 13 dated briefs
 
 Chronology of official activity compiled from automated monitoring of state sources, with personal review and verification. Links to primary documents and related [Tracker analysis](https://www.ruralhealthtransformation.life/).
+
+2026-12-10[Florida posts its Rural Health Transformation Program Year 1 Progress & Year 2 Outlook deck](https://www.ruralhealthtransformation.life/p/oklahoma-opens-its-35-million-pace#%C2%A7florida-posts-its-rural-health-transformation-program-year-1-progress-and-year-2-outlook-deck)
 
 2026-12-09[Florida‘s Year 2 Budget Narrative pays continuing subrecipients 75% of their Year 1 awards and puts $42.3 million into new competitive rounds](https://www.ruralhealthtransformation.life/p/floridas-year-2-budget-narrative#%C2%A7florida-s-year-2-budget-narrative-pays-continuing-subrecipients-75-of-their-year-1-awards-and-puts-42-3-million-into-new-competitive-rounds)
 

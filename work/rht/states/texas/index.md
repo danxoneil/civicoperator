@@ -50,7 +50,7 @@ Federal award data
 
 Tracker dispatches
 
-23 dated briefs
+24 dated briefs
 
 ## Questions & answers
 
@@ -88,9 +88,11 @@ Eligibility runs on two tracks. **Direct-to-state contracts** go out as competit
 
 Register for an IAMOnline account and GMS access ahead of postings, watch the [ESBD funding portal](https://www.txsmartbuy.gov/esbd?page=1&keyword=rural%20health%20transformation) and the [Rural Texas Strong hub](https://pfd.hhs.texas.gov/rural-health-transformation-program), subscribe to [HHSC updates](https://public.govdelivery.com/accounts/TXHHSC/subscriber/new?topic_id=TXHHSC_1016), and direct questions to [RuralTexasStrong@hhs.texas.gov](mailto:RuralTexasStrong@hhs.texas.gov).
 
-## Activity log · 23 dated briefs
+## Activity log · 24 dated briefs
 
 Chronology of official activity compiled from automated monitoring of state sources, with personal review and verification. Links to primary documents and related [Tracker analysis](https://www.ruralhealthtransformation.life/).
+
+2026-12-10[Texas adds eight contracts and $3,977,784.95 to its Rural Texas Strong award counters](https://www.ruralhealthtransformation.life/p/oklahoma-opens-its-35-million-pace#%C2%A7texas-adds-eight-contracts-and-3-977-784-95-to-its-rural-texas-strong-award-counters)
 
 2026-12-08[Texas adds 11 contracts and $13.4 million in a day, bringing its RHTP contract counters to 410 contracts and $659,274,849.67](https://www.ruralhealthtransformation.life/p/nevada-posts-its-rhtp-subrecipient#%C2%A7texas-adds-11-contracts-and-13-4-million-in-a-day-bringing-its-rhtp-contract-counters-to-410-contracts-and-659-274-849-67)
 

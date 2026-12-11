@@ -52,7 +52,7 @@ Federal award data
 
 Tracker dispatches
 
-37 dated briefs
+38 dated briefs
 
 ## What Oklahoma committed to measure
 
@@ -102,9 +102,11 @@ Track open opportunities on the [RHTP funding page](https://oklahoma.gov/health/
 
 [Oklahoma RHTP funding page →](https://oklahoma.gov/health/rhtp/rhtp-funding.html)
 
-## Activity log · 37 dated briefs
+## Activity log · 38 dated briefs
 
 Chronology of official activity compiled from automated monitoring of state sources, with personal review and verification. Links to primary documents and related [Tracker analysis](https://www.ruralhealthtransformation.life/).
+
+2026-12-10[Oklahoma opens its $35 million PACE – Oklahoma Rural Expansion Request for Application](https://www.ruralhealthtransformation.life/p/oklahoma-opens-its-35-million-pace#%C2%A7oklahoma-opens-its-35-million-pace-oklahoma-rural-expansion-request-for-application)
 
 2026-12-03[Oklahoma extends OSU’s Tech Co-Op and Consumer Facing Tech Enrollment Forms to December 15](https://www.ruralhealthtransformation.life/p/delaware-community-foundation-opens#%C2%A7oklahoma-extends-osu-s-tech-co-op-and-consumer-facing-tech-enrollment-forms-to-december-15)
 

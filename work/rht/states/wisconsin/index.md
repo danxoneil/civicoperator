@@ -56,7 +56,7 @@ Federal award data
 
 Tracker dispatches
 
-13 dated briefs
+14 dated briefs
 
 ## What Wisconsin committed to measure
 
@@ -109,9 +109,11 @@ Track opportunities on the [DHS grant funding opportunities page](https://www.dh
 
 [Wisconsin DHS Rural Health Transformation Program →](https://www.dhs.wisconsin.gov/business/rhtp.htm)
 
-## Activity log · 13 dated briefs
+## Activity log · 14 dated briefs
 
 Chronology of official activity compiled from automated monitoring of state sources, with personal review and verification. Links to primary documents and related [Tracker analysis](https://www.ruralhealthtransformation.life/).
+
+2026-12-10[Wisconsin names its Epic statewide EHR Wisconsin Statewide Electronic Health System: WIchart and offers it at no initial cost through 2031](https://www.ruralhealthtransformation.life/p/oklahoma-opens-its-35-million-pace#%C2%A7wisconsin-names-its-epic-statewide-ehr-wisconsin-statewide-electronic-health-system-wichart-and-offers-it-at-no-initial-cost-through-2031)
 
 2026-12-09[Wisconsin‘s Year 1 Annual Report names Tyler Technologies and KW2 Marketing on its statewide mental health site, and shows $203.6 million obligated and $1.3 million paid out](https://www.ruralhealthtransformation.life/p/floridas-year-2-budget-narrative#%C2%A7wisconsin-s-year-1-annual-report-names-tyler-technologies-and-kw2-marketing-on-its-statewide-mental-health-site-and-shows-203-6-million-obligated-and-1-3-million-paid-out)
 
