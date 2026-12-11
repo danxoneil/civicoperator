@@ -54,7 +54,7 @@ Federal award data
 
 Tracker dispatches
 
-9 dated briefs
+10 dated briefs
 
 ## Questions & answers
 
@@ -98,9 +98,11 @@ Eligibility runs on two tracks. **Subgrants/subawards** flow to rural providers 
 
 [Wyoming RHTP hub →](https://health.wyo.gov/admin/rural-health-transformation-program/) [RFA application portal →](https://wyrhtp.submittable.com/submit)
 
-## Activity log · 9 dated briefs
+## Activity log · 10 dated briefs
 
 Chronology of official activity compiled from automated monitoring of state sources, with personal review and verification. Links to primary documents and related [Tracker analysis](https://www.ruralhealthtransformation.life/).
+
+2026-12-10[Wyoming loosens the 0.1. Applicant Eligibility Information requirement on its Submittable portal](https://www.ruralhealthtransformation.life/p/oklahoma-opens-its-35-million-pace#%C2%A7wyoming-loosens-the-0-1-applicant-eligibility-information-requirement-on-its-submittable-portal)
 
 2026-12-01[Wyoming opens three OB/L&D Requests for Applications on its WY RHTP Submittable portal, due January 15, and states its Year 2 award as $207,231,930.98](https://www.ruralhealthtransformation.life/p/virginia-deep-dive-the-rht-rfa-navigator#%C2%A7wyoming-opens-three-ob-l-and-d-requests-for-applications-on-its-wy-rhtp-submittable-portal-due-january-15-and-states-its-year-2-award-as-207-231-930-98)
 

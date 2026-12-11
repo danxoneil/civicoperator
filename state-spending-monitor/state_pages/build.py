@@ -173,7 +173,7 @@ NAV = """<header class="sitebar">
   <a class="brand" href="/"><img src="/img/Civic-Operator-Logo-Transparent.png" alt="Civic Operator"></a>
   <nav>
     <a href="/work">Work</a>
-    <a href="/about">About</a>
+    <a href="/about/">About</a>
     <a class="book" href="https://calendar.app.google/XruT8HoUjnKLCkwD8">Book a call</a>
   </nav>
 </header>"""

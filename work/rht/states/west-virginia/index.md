@@ -50,7 +50,7 @@ Federal award data
 
 Tracker dispatches
 
-51 dated briefs
+52 dated briefs
 
 ## What West Virginia committed to measure
 
@@ -108,9 +108,11 @@ Track opportunities on the [WV RHTP hub](https://health.wv.gov/rural-health-tran
 
 [Join the WV RHTP listserv →](https://health.wv.gov/rhtp-listserv)
 
-## Activity log · 51 dated briefs
+## Activity log · 52 dated briefs
 
 Chronology of official activity compiled from automated monitoring of state sources, with personal review and verification. Links to primary documents and related [Tracker analysis](https://www.ruralhealthtransformation.life/).
+
+2026-12-10[West Virginia‘s Released Awards list grows to 94 awards and $128.5 million](https://www.ruralhealthtransformation.life/p/oklahoma-opens-its-35-million-pace#%C2%A7west-virginia-s-released-awards-list-grows-to-94-awards-and-128-5-million)
 
 2026-12-09[West Virginia adds one award to its Released Awards list: Lincoln Emergency Medical Services takes $1,473,251 for alternative-destination transport](https://www.ruralhealthtransformation.life/p/floridas-year-2-budget-narrative#%C2%A7west-virginia-adds-one-award-to-its-released-awards-list-lincoln-emergency-medical-services-takes-1-473-251-for-alternative-destination-transport)
 

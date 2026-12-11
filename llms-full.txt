@@ -1338,7 +1338,7 @@ $154.2M · 6 dispatches · Uses its own rural definition](/work/rht/states/conne
 
 $157.4M · 6 dispatches · Federal HRSA rural default](/work/rht/states/delaware/)[Florida
 
-$209.9M · 12 dispatches · Uses its own rural definition](/work/rht/states/florida/)[Georgia
+$209.9M · 13 dispatches · Uses its own rural definition](/work/rht/states/florida/)[Georgia
 
 $218.9M · 14 dispatches · Uses its own rural definition](/work/rht/states/georgia/)[Hawaii
 
@@ -1392,7 +1392,7 @@ $198.9M · 47 dispatches · Federal HRSA rural default](/work/rht/states/north-d
 
 $202.0M · 11 dispatches · Uses its own rural definition](/work/rht/states/ohio/)[Oklahoma
 
-$223.5M · 37 dispatches · Defined rural county list](/work/rht/states/oklahoma/)[Oregon
+$223.5M · 38 dispatches · Defined rural county list](/work/rht/states/oklahoma/)[Oregon
 
 $197.3M · 22 dispatches · Uses its own rural definition](/work/rht/states/oregon/)[Pennsylvania
 
@@ -1402,11 +1402,11 @@ $156.2M · 22 dispatches · Defined rural county list](/work/rht/states/rhode-is
 
 $200.0M · 11 dispatches · Federal HRSA rural default](/work/rht/states/south-carolina/)[South Dakota
 
-$189.5M · 17 dispatches · Federal HRSA rural default](/work/rht/states/south-dakota/)[Tennessee
+$189.5M · 18 dispatches · Federal HRSA rural default](/work/rht/states/south-dakota/)[Tennessee
 
 $206.9M · 25 dispatches · Federal HRSA rural default](/work/rht/states/tennessee/)[Texas
 
-$281.3M · 23 dispatches · Defined rural county list](/work/rht/states/texas/)[Utah
+$281.3M · 24 dispatches · Defined rural county list](/work/rht/states/texas/)[Utah
 
 $195.7M · 41 dispatches · Uses its own rural definition](/work/rht/states/utah/)[Vermont
 
@@ -1416,11 +1416,11 @@ $189.5M · 20 dispatches · Defined rural county list](/work/rht/states/virginia
 
 $181.3M · 27 dispatches · Federal HRSA rural default](/work/rht/states/washington/)[West Virginia
 
-$199.5M · 51 dispatches · Federal HRSA rural default](/work/rht/states/west-virginia/)[Wisconsin
+$199.5M · 52 dispatches · Federal HRSA rural default](/work/rht/states/west-virginia/)[Wisconsin
 
-$203.7M · 13 dispatches · Uses its own rural definition](/work/rht/states/wisconsin/)[Wyoming
+$203.7M · 14 dispatches · Uses its own rural definition](/work/rht/states/wisconsin/)[Wyoming
 
-$205.0M · 9 dispatches · Federal HRSA rural default](/work/rht/states/wyoming/)
+$205.0M · 10 dispatches · Federal HRSA rural default](/work/rht/states/wyoming/)
 
 Maintained by **Civic Operator LLC**. Official-source data and dispatch links refresh nightly; profiles are regenerated weekly and reviewed before publication. Last reviewed 2026-12-11. · [Methodology & sources](/work/rht/states/methodology) · [Quarterly reports](/work/rht/quarterly/)
 
@@ -2897,7 +2897,7 @@ Federal award data
 
 Tracker dispatches
 
-12 dated briefs
+13 dated briefs
 
 ## Questions & answers
 
@@ -2948,9 +2948,11 @@ Eligibility runs on two tracks. **Direct-to-state contracts** go out as competit
 
 Find and respond to solicitations on [MyFloridaMarketplace](https://vendor.myfloridamarketplace.com/search/bids) (search “RHTP”), and track updates on the [AHCA RHTP hub](https://ahca.myflorida.com/rural-health-transformation-program.html).
 
-## Activity log · 12 dated briefs
+## Activity log · 13 dated briefs
 
 Chronology of official activity compiled from automated monitoring of state sources, with personal review and verification. Links to primary documents and related [Tracker analysis](https://www.ruralhealthtransformation.life/).
+
+2026-12-10[Florida posts its Rural Health Transformation Program Year 1 Progress & Year 2 Outlook deck](https://www.ruralhealthtransformation.life/p/oklahoma-opens-its-35-million-pace#%C2%A7florida-posts-its-rural-health-transformation-program-year-1-progress-and-year-2-outlook-deck)
 
 2026-12-09[Florida‘s Year 2 Budget Narrative pays continuing subrecipients 75% of their Year 1 awards and puts $42.3 million into new competitive rounds](https://www.ruralhealthtransformation.life/p/floridas-year-2-budget-narrative#%C2%A7florida-s-year-2-budget-narrative-pays-continuing-subrecipients-75-of-their-year-1-awards-and-puts-42-3-million-into-new-competitive-rounds)
 
@@ -7453,7 +7455,7 @@ Federal award data
 
 Tracker dispatches
 
-37 dated briefs
+38 dated briefs
 
 ## What Oklahoma committed to measure
 
@@ -7503,9 +7505,11 @@ Track open opportunities on the [RHTP funding page](https://oklahoma.gov/health/
 
 [Oklahoma RHTP funding page →](https://oklahoma.gov/health/rhtp/rhtp-funding.html)
 
-## Activity log · 37 dated briefs
+## Activity log · 38 dated briefs
 
 Chronology of official activity compiled from automated monitoring of state sources, with personal review and verification. Links to primary documents and related [Tracker analysis](https://www.ruralhealthtransformation.life/).
+
+2026-12-10[Oklahoma opens its $35 million PACE – Oklahoma Rural Expansion Request for Application](https://www.ruralhealthtransformation.life/p/oklahoma-opens-its-35-million-pace#%C2%A7oklahoma-opens-its-35-million-pace-oklahoma-rural-expansion-request-for-application)
 
 2026-12-03[Oklahoma extends OSU’s Tech Co-Op and Consumer Facing Tech Enrollment Forms to December 15](https://www.ruralhealthtransformation.life/p/delaware-community-foundation-opens#%C2%A7oklahoma-extends-osu-s-tech-co-op-and-consumer-facing-tech-enrollment-forms-to-december-15)
 
@@ -8506,7 +8510,7 @@ Federal award data
 
 Tracker dispatches
 
-17 dated briefs
+18 dated briefs
 
 ## What South Dakota committed to measure
 
@@ -8554,9 +8558,11 @@ Track opportunities on the [RHT posting board](https://postingboard.esmsolutions
 
 [Join the SD Rural Health listserv →](https://listserv.sd.gov/scripts/wa.exe?SUBED1=SDRURALHEALTH&A=1)
 
-## Activity log · 17 dated briefs
+## Activity log · 18 dated briefs
 
 Chronology of official activity compiled from automated monitoring of state sources, with personal review and verification. Links to primary documents and related [Tracker analysis](https://www.ruralhealthtransformation.life/).
+
+2026-12-10[South Dakota replaces its Annual Report with a 2026 Rural Health Transformation Year in Review](https://www.ruralhealthtransformation.life/p/oklahoma-opens-its-35-million-pace#%C2%A7south-dakota-replaces-its-annual-report-with-a-2026-rural-health-transformation-year-in-review)
 
 2026-10-26[South Dakota replaces its timeline with a Rural Health Transformation Year 2 Program Development Roadmap, and puts a case management RFP in early 2027](https://www.ruralhealthtransformation.life/p/virginias-thomas-jefferson-planning#%C2%A7south-dakota-replaces-its-timeline-with-a-rural-health-transformation-year-2-program-development-roadmap-and-puts-a-case-management-rfp-in-early-2027)
 
@@ -8850,7 +8856,7 @@ Federal award data
 
 Tracker dispatches
 
-23 dated briefs
+24 dated briefs
 
 ## Questions & answers
 
@@ -8888,9 +8894,11 @@ Eligibility runs on two tracks. **Direct-to-state contracts** go out as competit
 
 Register for an IAMOnline account and GMS access ahead of postings, watch the [ESBD funding portal](https://www.txsmartbuy.gov/esbd?page=1&keyword=rural%20health%20transformation) and the [Rural Texas Strong hub](https://pfd.hhs.texas.gov/rural-health-transformation-program), subscribe to [HHSC updates](https://public.govdelivery.com/accounts/TXHHSC/subscriber/new?topic_id=TXHHSC_1016), and direct questions to [RuralTexasStrong@hhs.texas.gov](mailto:RuralTexasStrong@hhs.texas.gov).
 
-## Activity log · 23 dated briefs
+## Activity log · 24 dated briefs
 
 Chronology of official activity compiled from automated monitoring of state sources, with personal review and verification. Links to primary documents and related [Tracker analysis](https://www.ruralhealthtransformation.life/).
+
+2026-12-10[Texas adds eight contracts and $3,977,784.95 to its Rural Texas Strong award counters](https://www.ruralhealthtransformation.life/p/oklahoma-opens-its-35-million-pace#%C2%A7texas-adds-eight-contracts-and-3-977-784-95-to-its-rural-texas-strong-award-counters)
 
 2026-12-08[Texas adds 11 contracts and $13.4 million in a day, bringing its RHTP contract counters to 410 contracts and $659,274,849.67](https://www.ruralhealthtransformation.life/p/nevada-posts-its-rhtp-subrecipient#%C2%A7texas-adds-11-contracts-and-13-4-million-in-a-day-bringing-its-rhtp-contract-counters-to-410-contracts-and-659-274-849-67)
 
@@ -9740,7 +9748,7 @@ Federal award data
 
 Tracker dispatches
 
-51 dated briefs
+52 dated briefs
 
 ## What West Virginia committed to measure
 
@@ -9798,9 +9806,11 @@ Track opportunities on the [WV RHTP hub](https://health.wv.gov/rural-health-tran
 
 [Join the WV RHTP listserv →](https://health.wv.gov/rhtp-listserv)
 
-## Activity log · 51 dated briefs
+## Activity log · 52 dated briefs
 
 Chronology of official activity compiled from automated monitoring of state sources, with personal review and verification. Links to primary documents and related [Tracker analysis](https://www.ruralhealthtransformation.life/).
+
+2026-12-10[West Virginia‘s Released Awards list grows to 94 awards and $128.5 million](https://www.ruralhealthtransformation.life/p/oklahoma-opens-its-35-million-pace#%C2%A7west-virginia-s-released-awards-list-grows-to-94-awards-and-128-5-million)
 
 2026-12-09[West Virginia adds one award to its Released Awards list: Lincoln Emergency Medical Services takes $1,473,251 for alternative-destination transport](https://www.ruralhealthtransformation.life/p/floridas-year-2-budget-narrative#%C2%A7west-virginia-adds-one-award-to-its-released-awards-list-lincoln-emergency-medical-services-takes-1-473-251-for-alternative-destination-transport)
 
@@ -9982,7 +9992,7 @@ Federal award data
 
 Tracker dispatches
 
-13 dated briefs
+14 dated briefs
 
 ## What Wisconsin committed to measure
 
@@ -10035,9 +10045,11 @@ Track opportunities on the [DHS grant funding opportunities page](https://www.dh
 
 [Wisconsin DHS Rural Health Transformation Program →](https://www.dhs.wisconsin.gov/business/rhtp.htm)
 
-## Activity log · 13 dated briefs
+## Activity log · 14 dated briefs
 
 Chronology of official activity compiled from automated monitoring of state sources, with personal review and verification. Links to primary documents and related [Tracker analysis](https://www.ruralhealthtransformation.life/).
+
+2026-12-10[Wisconsin names its Epic statewide EHR Wisconsin Statewide Electronic Health System: WIchart and offers it at no initial cost through 2031](https://www.ruralhealthtransformation.life/p/oklahoma-opens-its-35-million-pace#%C2%A7wisconsin-names-its-epic-statewide-ehr-wisconsin-statewide-electronic-health-system-wichart-and-offers-it-at-no-initial-cost-through-2031)
 
 2026-12-09[Wisconsin‘s Year 1 Annual Report names Tyler Technologies and KW2 Marketing on its statewide mental health site, and shows $203.6 million obligated and $1.3 million paid out](https://www.ruralhealthtransformation.life/p/floridas-year-2-budget-narrative#%C2%A7wisconsin-s-year-1-annual-report-names-tyler-technologies-and-kw2-marketing-on-its-statewide-mental-health-site-and-shows-203-6-million-obligated-and-1-3-million-paid-out)
 
@@ -10141,7 +10153,7 @@ Federal award data
 
 Tracker dispatches
 
-9 dated briefs
+10 dated briefs
 
 ## Questions & answers
 
@@ -10185,9 +10197,11 @@ Eligibility runs on two tracks. **Subgrants/subawards** flow to rural providers 
 
 [Wyoming RHTP hub →](https://health.wyo.gov/admin/rural-health-transformation-program/) [RFA application portal →](https://wyrhtp.submittable.com/submit)
 
-## Activity log · 9 dated briefs
+## Activity log · 10 dated briefs
 
 Chronology of official activity compiled from automated monitoring of state sources, with personal review and verification. Links to primary documents and related [Tracker analysis](https://www.ruralhealthtransformation.life/).
+
+2026-12-10[Wyoming loosens the 0.1. Applicant Eligibility Information requirement on its Submittable portal](https://www.ruralhealthtransformation.life/p/oklahoma-opens-its-35-million-pace#%C2%A7wyoming-loosens-the-0-1-applicant-eligibility-information-requirement-on-its-submittable-portal)
 
 2026-12-01[Wyoming opens three OB/L&D Requests for Applications on its WY RHTP Submittable portal, due January 15, and states its Year 2 award as $207,231,930.98](https://www.ruralhealthtransformation.life/p/virginia-deep-dive-the-rht-rfa-navigator#%C2%A7wyoming-opens-three-ob-l-and-d-requests-for-applications-on-its-wy-rhtp-submittable-portal-due-january-15-and-states-its-year-2-award-as-207-231-930-98)
 

@@ -46,7 +46,7 @@ Federal award data
 
 Tracker dispatches
 
-17 dated briefs
+18 dated briefs
 
 ## What South Dakota committed to measure
 
@@ -94,9 +94,11 @@ Track opportunities on the [RHT posting board](https://postingboard.esmsolutions
 
 [Join the SD Rural Health listserv →](https://listserv.sd.gov/scripts/wa.exe?SUBED1=SDRURALHEALTH&A=1)
 
-## Activity log · 17 dated briefs
+## Activity log · 18 dated briefs
 
 Chronology of official activity compiled from automated monitoring of state sources, with personal review and verification. Links to primary documents and related [Tracker analysis](https://www.ruralhealthtransformation.life/).
+
+2026-12-10[South Dakota replaces its Annual Report with a 2026 Rural Health Transformation Year in Review](https://www.ruralhealthtransformation.life/p/oklahoma-opens-its-35-million-pace#%C2%A7south-dakota-replaces-its-annual-report-with-a-2026-rural-health-transformation-year-in-review)
 
 2026-10-26[South Dakota replaces its timeline with a Rural Health Transformation Year 2 Program Development Roadmap, and puts a case management RFP in early 2027](https://www.ruralhealthtransformation.life/p/virginias-thomas-jefferson-planning#%C2%A7south-dakota-replaces-its-timeline-with-a-rural-health-transformation-year-2-program-development-roadmap-and-puts-a-case-management-rfp-in-early-2027)
 
