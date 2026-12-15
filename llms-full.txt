@@ -1334,7 +1334,7 @@ $233.6M · 28 dispatches · Uses its own rural definition](/work/rht/states/cali
 
 $200.1M · 42 dispatches · Uses its own rural definition](/work/rht/states/colorado/)[Connecticut
 
-$154.2M · 6 dispatches · Uses its own rural definition](/work/rht/states/connecticut/)[Delaware
+$154.2M · 7 dispatches · Uses its own rural definition](/work/rht/states/connecticut/)[Delaware
 
 $157.4M · 6 dispatches · Federal HRSA rural default](/work/rht/states/delaware/)[Florida
 
@@ -1358,7 +1358,7 @@ $212.9M · 16 dispatches · Defined rural county list](/work/rht/states/kentucky
 
 $208.4M · 20 dispatches · Uses its own rural definition](/work/rht/states/louisiana/)[Maine
 
-$190.0M · 25 dispatches · Defined rural county list](/work/rht/states/maine/)[Maryland
+$190.0M · 26 dispatches · Defined rural county list](/work/rht/states/maine/)[Maryland
 
 $168.2M · 22 dispatches · Uses its own rural definition](/work/rht/states/maryland/)[Massachusetts
 
@@ -1372,13 +1372,13 @@ $205.9M · 31 dispatches · Federal HRSA rural default](/work/rht/states/mississ
 
 $216.3M · 25 dispatches · Uses its own rural definition](/work/rht/states/missouri/)[Montana
 
-$233.5M · 31 dispatches · Defined rural county list](/work/rht/states/montana/)[Nebraska
+$233.5M · 32 dispatches · Defined rural county list](/work/rht/states/montana/)[Nebraska
 
 $218.5M · 19 dispatches · Uses its own rural definition](/work/rht/states/nebraska/)[Nevada
 
 $179.9M · 24 dispatches · Federal HRSA rural default](/work/rht/states/nevada/)[New Hampshire
 
-$204.0M · 22 dispatches · Uses its own rural definition](/work/rht/states/new-hampshire/)[New Jersey
+$204.0M · 23 dispatches · Uses its own rural definition](/work/rht/states/new-hampshire/)[New Jersey
 
 $147.3M · 3 dispatches · Defined rural county list](/work/rht/states/new-jersey/)[New Mexico
 
@@ -1392,7 +1392,7 @@ $198.9M · 47 dispatches · Federal HRSA rural default](/work/rht/states/north-d
 
 $202.0M · 11 dispatches · Uses its own rural definition](/work/rht/states/ohio/)[Oklahoma
 
-$223.5M · 38 dispatches · Defined rural county list](/work/rht/states/oklahoma/)[Oregon
+$223.5M · 39 dispatches · Defined rural county list](/work/rht/states/oklahoma/)[Oregon
 
 $197.3M · 22 dispatches · Uses its own rural definition](/work/rht/states/oregon/)[Pennsylvania
 
@@ -1412,9 +1412,9 @@ $195.7M · 41 dispatches · Uses its own rural definition](/work/rht/states/utah
 
 $195.1M · 26 dispatches · Federal HRSA rural default](/work/rht/states/vermont/)[Virginia
 
-$189.5M · 20 dispatches · Defined rural county list](/work/rht/states/virginia/)[Washington
+$189.5M · 21 dispatches · Defined rural county list](/work/rht/states/virginia/)[Washington
 
-$181.3M · 27 dispatches · Federal HRSA rural default](/work/rht/states/washington/)[West Virginia
+$181.3M · 28 dispatches · Federal HRSA rural default](/work/rht/states/washington/)[West Virginia
 
 $199.5M · 52 dispatches · Federal HRSA rural default](/work/rht/states/west-virginia/)[Wisconsin
 
@@ -2624,7 +2624,7 @@ Federal award data
 
 Tracker dispatches
 
-6 dated briefs
+7 dated briefs
 
 ## What Connecticut committed to measure
 
@@ -2672,9 +2672,11 @@ Track opportunities on the [DSS RHTP hub](https://portal.ct.gov/dss/rural-health
 
 [Connecticut DSS Rural Health Transformation Program →](https://portal.ct.gov/dss/rural-health-transformation-program)
 
-## Activity log · 6 dated briefs
+## Activity log · 7 dated briefs
 
 Chronology of official activity compiled from automated monitoring of state sources, with personal review and verification. Links to primary documents and related [Tracker analysis](https://www.ruralhealthtransformation.life/).
+
+2026-12-14[Connecticut‘s Care Transformation & Stability Projects Fact Sheet and three others put $144.25 million of Year One against named collaborators](https://www.ruralhealthtransformation.life/p/washington-opens-rfqq-doh27-03c-rural#%C2%A7connecticut-s-care-transformation-and-stability-projects-fact-sheet-and-three-others-put-144-25-million-of-year-one-against-named-collaborators)
 
 2026-12-07[Connecticut puts $500,000 of Budget Period 1 into Bridging the Digital Divide, digital skills training for rural older adults and people with disabilities](https://www.ruralhealthtransformation.life/p/new-hampshires-usnh-hub-opens-a-500000#%C2%A7connecticut-puts-500-000-of-budget-period-1-into-bridging-the-digital-divide-digital-skills-training-for-rural-older-adults-and-people-with-disabilities)
 
@@ -4522,7 +4524,7 @@ Federal award data
 
 Tracker dispatches
 
-25 dated briefs
+26 dated briefs
 
 ## What Maine committed to measure
 
@@ -4572,9 +4574,11 @@ Track opportunities through the program hub and MCD Global Health's RHTP page.
 
 [Maine RHTP application portal (MCD Global Health) →](https://www.mcd.org/focus-areas/maine-rural-health-transformation-program)
 
-## Activity log · 25 dated briefs
+## Activity log · 26 dated briefs
 
 Chronology of official activity compiled from automated monitoring of state sources, with personal review and verification. Links to primary documents and related [Tracker analysis](https://www.ruralhealthtransformation.life/).
+
+2026-12-14[Maine starts Maine RHTP Monthly Webinars, the first one December 16](https://www.ruralhealthtransformation.life/p/washington-opens-rfqq-doh27-03c-rural#%C2%A7maine-starts-maine-rhtp-monthly-webinars-the-first-one-december-16)
 
 2026-12-09[Maine seeks applications for two more Children’s Assertive Community Treatment teams, due December 15](https://www.ruralhealthtransformation.life/p/floridas-year-2-budget-narrative#%C2%A7maine-seeks-applications-for-two-more-children-s-assertive-community-treatment-teams-due-december-15)
 
@@ -5739,7 +5743,7 @@ Federal award data
 
 Tracker dispatches
 
-31 dated briefs
+32 dated briefs
 
 ## What Montana committed to measure
 
@@ -5789,9 +5793,11 @@ Montana has built explicit on-ramps for firms: a Vendor Information page, a vend
 
 [Montana RHTP funding portal →](https://ruralhealth.mt.gov)
 
-## Activity log · 31 dated briefs
+## Activity log · 32 dated briefs
 
 Chronology of official activity compiled from automated monitoring of state sources, with personal review and verification. Links to primary documents and related [Tracker analysis](https://www.ruralhealthtransformation.life/).
+
+2026-12-14[Montana sets the next RHT Program Center of Excellence (CoE) Advisory Council meeting for December 17](https://www.ruralhealthtransformation.life/p/washington-opens-rfqq-doh27-03c-rural#%C2%A7montana-sets-the-next-rht-program-center-of-excellence-coe-advisory-council-meeting-for-december-17)
 
 2026-11-23[Montana‘s revised Notice of Intent to Award gives the Center of Excellence Strategy and Analytics contract to Deloitte, the low bidder, after disqualifying Indelible](https://www.ruralhealthtransformation.life/p/montanas-revised-notice-of-intent#%C2%A7montana-s-revised-notice-of-intent-to-award-gives-the-center-of-excellence-strategy-and-analytics-contract-to-deloitte-the-low-bidder-after-disqualifying-indelible)
 
@@ -6264,7 +6270,7 @@ Federal award data
 
 Tracker dispatches
 
-22 dated briefs
+23 dated briefs
 
 ## What New Hampshire committed to measure
 
@@ -6314,9 +6320,11 @@ Eligibility runs on two tracks. **Direct-to-state contracts** go out as competit
 
 Watch the [GO-NORTH contracts & awards](https://www.gonorth.nh.gov/contracts-awards) and [apply-for-funds](https://www.gonorth.nh.gov/apply-funds) pages, and track the [DHHS RHTP hub](https://www.dhhs.nh.gov/programs-services/medicaid/rural-health-transformation-program).
 
-## Activity log · 22 dated briefs
+## Activity log · 23 dated briefs
 
 Chronology of official activity compiled from automated monitoring of state sources, with personal review and verification. Links to primary documents and related [Tracker analysis](https://www.ruralhealthtransformation.life/).
+
+2026-12-14[New Hampshire‘s Budget Period 2 Budget Narrative lists eight RFPs we haven’t seen posted, under a $204.3 million Year 2 award](https://www.ruralhealthtransformation.life/p/washington-opens-rfqq-doh27-03c-rural#%C2%A7new-hampshire-s-budget-period-2-budget-narrative-lists-eight-rfps-we-haven-t-seen-posted-under-a-204-3-million-year-2-award)
 
 2026-12-07[New Hampshire‘s USNH HUB opens a $500,000 Youth and Adult Career Exploration in Healthcare and Allied Health RFA, due February 1](https://www.ruralhealthtransformation.life/p/new-hampshires-usnh-hub-opens-a-500000#%C2%A7new-hampshire-s-usnh-hub-opens-a-500-000-youth-and-adult-career-exploration-in-healthcare-and-allied-health-rfa-due-february-1)
 
@@ -7455,7 +7463,7 @@ Federal award data
 
 Tracker dispatches
 
-38 dated briefs
+39 dated briefs
 
 ## What Oklahoma committed to measure
 
@@ -7505,9 +7513,11 @@ Track open opportunities on the [RHTP funding page](https://oklahoma.gov/health/
 
 [Oklahoma RHTP funding page →](https://oklahoma.gov/health/rhtp/rhtp-funding.html)
 
-## Activity log · 38 dated briefs
+## Activity log · 39 dated briefs
 
 Chronology of official activity compiled from automated monitoring of state sources, with personal review and verification. Links to primary documents and related [Tracker analysis](https://www.ruralhealthtransformation.life/).
+
+2026-12-14[Oklahoma posts a Procurement Checklist – Subrecipients and two more Subrecipient Application Resources](https://www.ruralhealthtransformation.life/p/washington-opens-rfqq-doh27-03c-rural#%C2%A7oklahoma-posts-a-procurement-checklist-subrecipients-and-two-more-subrecipient-application-resources)
 
 2026-12-10[Oklahoma opens its $35 million PACE – Oklahoma Rural Expansion Request for Application](https://www.ruralhealthtransformation.life/p/oklahoma-opens-its-35-million-pace#%C2%A7oklahoma-opens-its-35-million-pace-oklahoma-rural-expansion-request-for-application)
 
@@ -9397,7 +9407,7 @@ Federal award data
 
 Tracker dispatches
 
-20 dated briefs
+21 dated briefs
 
 ## What Virginia committed to measure
 
@@ -9446,9 +9456,11 @@ Eligibility runs on two tracks. **Direct-to-state contracts and partner agreemen
 
 Track opportunities on the [VA Rural Vitality hub](https://www.ruralhealthtransformationva.virginia.gov/) and the DMAS [Rural Health Transformation page](https://dmas.virginia.gov/data-reporting/programs-services/rural-health-transformation/), and direct questions to [ruralhealth@vdh.virginia.gov](mailto:ruralhealth@vdh.virginia.gov).
 
-## Activity log · 20 dated briefs
+## Activity log · 21 dated briefs
 
 Chronology of official activity compiled from automated monitoring of state sources, with personal review and verification. Links to primary documents and related [Tracker analysis](https://www.ruralhealthtransformation.life/).
+
+2026-12-14[Virginia names 22 Innovative Maternal Care grantees, nearly $12 million picked from 48 applications](https://www.ruralhealthtransformation.life/p/washington-opens-rfqq-doh27-03c-rural#%C2%A7virginia-names-22-innovative-maternal-care-grantees-nearly-12-million-picked-from-48-applications)
 
 2026-12-01[Virginia deep dive: the RHT RFA Navigator, the Year 2 award and the Mobile and Hybrid Care rollout](https://www.ruralhealthtransformation.life/p/virginia-deep-dive-the-rht-rfa-navigator#%C2%A7virginia-deep-dive-the-rht-rfa-navigator-the-year-2-award-and-the-mobile-and-hybrid-care-rollout)
 
@@ -9562,7 +9574,7 @@ Federal award data
 
 Tracker dispatches
 
-27 dated briefs
+28 dated briefs
 
 ## What Washington committed to measure
 
@@ -9618,9 +9630,11 @@ Eligibility runs on two tracks. **Direct-to-state contracts** go out as competit
 
 Register on Washington's **Electronic Business Solution (WEBS)** to be notified of bids, and track the [HCA Bids & Contracts](https://www.hca.wa.gov/about-hca/bids-and-contracts) page and the [RHTP hub](https://www.hca.wa.gov/about-hca/programs-and-initiatives/value-based-purchasing/rural-health-transformation-program).
 
-## Activity log · 27 dated briefs
+## Activity log · 28 dated briefs
 
 Chronology of official activity compiled from automated monitoring of state sources, with personal review and verification. Links to primary documents and related [Tracker analysis](https://www.ruralhealthtransformation.life/).
+
+2026-12-14[Washington opens RFQQ-DOH27-03C: Rural Health Incentives, due January 19](https://www.ruralhealthtransformation.life/p/washington-opens-rfqq-doh27-03c-rural#%C2%A7washington-opens-rfqq-doh27-03c-rural-health-incentives-due-january-19)
 
 2026-12-07[Washington gets about $177 million for Year 2 and says its revised budget will “trim, but don’t eliminate” allotments](https://www.ruralhealthtransformation.life/p/new-hampshires-usnh-hub-opens-a-500000#%C2%A7washington-gets-about-177-million-for-year-2-and-says-its-revised-budget-will-trim-but-don-t-eliminate-allotments)
 

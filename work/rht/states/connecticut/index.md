@@ -54,7 +54,7 @@ Federal award data
 
 Tracker dispatches
 
-6 dated briefs
+7 dated briefs
 
 ## What Connecticut committed to measure
 
@@ -102,9 +102,11 @@ Track opportunities on the [DSS RHTP hub](https://portal.ct.gov/dss/rural-health
 
 [Connecticut DSS Rural Health Transformation Program →](https://portal.ct.gov/dss/rural-health-transformation-program)
 
-## Activity log · 6 dated briefs
+## Activity log · 7 dated briefs
 
 Chronology of official activity compiled from automated monitoring of state sources, with personal review and verification. Links to primary documents and related [Tracker analysis](https://www.ruralhealthtransformation.life/).
+
+2026-12-14[Connecticut‘s Care Transformation & Stability Projects Fact Sheet and three others put $144.25 million of Year One against named collaborators](https://www.ruralhealthtransformation.life/p/washington-opens-rfqq-doh27-03c-rural#%C2%A7connecticut-s-care-transformation-and-stability-projects-fact-sheet-and-three-others-put-144-25-million-of-year-one-against-named-collaborators)
 
 2026-12-07[Connecticut puts $500,000 of Budget Period 1 into Bridging the Digital Divide, digital skills training for rural older adults and people with disabilities](https://www.ruralhealthtransformation.life/p/new-hampshires-usnh-hub-opens-a-500000#%C2%A7connecticut-puts-500-000-of-budget-period-1-into-bridging-the-digital-divide-digital-skills-training-for-rural-older-adults-and-people-with-disabilities)
 

@@ -50,7 +50,7 @@ Federal award data
 
 Tracker dispatches
 
-22 dated briefs
+23 dated briefs
 
 ## What New Hampshire committed to measure
 
@@ -100,9 +100,11 @@ Eligibility runs on two tracks. **Direct-to-state contracts** go out as competit
 
 Watch the [GO-NORTH contracts & awards](https://www.gonorth.nh.gov/contracts-awards) and [apply-for-funds](https://www.gonorth.nh.gov/apply-funds) pages, and track the [DHHS RHTP hub](https://www.dhhs.nh.gov/programs-services/medicaid/rural-health-transformation-program).
 
-## Activity log · 22 dated briefs
+## Activity log · 23 dated briefs
 
 Chronology of official activity compiled from automated monitoring of state sources, with personal review and verification. Links to primary documents and related [Tracker analysis](https://www.ruralhealthtransformation.life/).
+
+2026-12-14[New Hampshire‘s Budget Period 2 Budget Narrative lists eight RFPs we haven’t seen posted, under a $204.3 million Year 2 award](https://www.ruralhealthtransformation.life/p/washington-opens-rfqq-doh27-03c-rural#%C2%A7new-hampshire-s-budget-period-2-budget-narrative-lists-eight-rfps-we-haven-t-seen-posted-under-a-204-3-million-year-2-award)
 
 2026-12-07[New Hampshire‘s USNH HUB opens a $500,000 Youth and Adult Career Exploration in Healthcare and Allied Health RFA, due February 1](https://www.ruralhealthtransformation.life/p/new-hampshires-usnh-hub-opens-a-500000#%C2%A7new-hampshire-s-usnh-hub-opens-a-500-000-youth-and-adult-career-exploration-in-healthcare-and-allied-health-rfa-due-february-1)
 
