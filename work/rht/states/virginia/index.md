@@ -52,7 +52,7 @@ Federal award data
 
 Tracker dispatches
 
-20 dated briefs
+21 dated briefs
 
 ## What Virginia committed to measure
 
@@ -101,9 +101,11 @@ Eligibility runs on two tracks. **Direct-to-state contracts and partner agreemen
 
 Track opportunities on the [VA Rural Vitality hub](https://www.ruralhealthtransformationva.virginia.gov/) and the DMAS [Rural Health Transformation page](https://dmas.virginia.gov/data-reporting/programs-services/rural-health-transformation/), and direct questions to [ruralhealth@vdh.virginia.gov](mailto:ruralhealth@vdh.virginia.gov).
 
-## Activity log · 20 dated briefs
+## Activity log · 21 dated briefs
 
 Chronology of official activity compiled from automated monitoring of state sources, with personal review and verification. Links to primary documents and related [Tracker analysis](https://www.ruralhealthtransformation.life/).
+
+2026-12-14[Virginia names 22 Innovative Maternal Care grantees, nearly $12 million picked from 48 applications](https://www.ruralhealthtransformation.life/p/washington-opens-rfqq-doh27-03c-rural#%C2%A7virginia-names-22-innovative-maternal-care-grantees-nearly-12-million-picked-from-48-applications)
 
 2026-12-01[Virginia deep dive: the RHT RFA Navigator, the Year 2 award and the Mobile and Hybrid Care rollout](https://www.ruralhealthtransformation.life/p/virginia-deep-dive-the-rht-rfa-navigator#%C2%A7virginia-deep-dive-the-rht-rfa-navigator-the-year-2-award-and-the-mobile-and-hybrid-care-rollout)
 

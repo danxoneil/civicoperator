@@ -46,7 +46,7 @@ Federal award data
 
 Tracker dispatches
 
-25 dated briefs
+26 dated briefs
 
 ## What Maine committed to measure
 
@@ -96,9 +96,11 @@ Track opportunities through the program hub and MCD Global Health's RHTP page.
 
 [Maine RHTP application portal (MCD Global Health) →](https://www.mcd.org/focus-areas/maine-rural-health-transformation-program)
 
-## Activity log · 25 dated briefs
+## Activity log · 26 dated briefs
 
 Chronology of official activity compiled from automated monitoring of state sources, with personal review and verification. Links to primary documents and related [Tracker analysis](https://www.ruralhealthtransformation.life/).
+
+2026-12-14[Maine starts Maine RHTP Monthly Webinars, the first one December 16](https://www.ruralhealthtransformation.life/p/washington-opens-rfqq-doh27-03c-rural#%C2%A7maine-starts-maine-rhtp-monthly-webinars-the-first-one-december-16)
 
 2026-12-09[Maine seeks applications for two more Children’s Assertive Community Treatment teams, due December 15](https://www.ruralhealthtransformation.life/p/floridas-year-2-budget-narrative#%C2%A7maine-seeks-applications-for-two-more-children-s-assertive-community-treatment-teams-due-december-15)
 

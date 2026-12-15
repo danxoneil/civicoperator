@@ -50,7 +50,7 @@ Federal award data
 
 Tracker dispatches
 
-31 dated briefs
+32 dated briefs
 
 ## What Montana committed to measure
 
@@ -100,9 +100,11 @@ Montana has built explicit on-ramps for firms: a Vendor Information page, a vend
 
 [Montana RHTP funding portal →](https://ruralhealth.mt.gov)
 
-## Activity log · 31 dated briefs
+## Activity log · 32 dated briefs
 
 Chronology of official activity compiled from automated monitoring of state sources, with personal review and verification. Links to primary documents and related [Tracker analysis](https://www.ruralhealthtransformation.life/).
+
+2026-12-14[Montana sets the next RHT Program Center of Excellence (CoE) Advisory Council meeting for December 17](https://www.ruralhealthtransformation.life/p/washington-opens-rfqq-doh27-03c-rural#%C2%A7montana-sets-the-next-rht-program-center-of-excellence-coe-advisory-council-meeting-for-december-17)
 
 2026-11-23[Montana‘s revised Notice of Intent to Award gives the Center of Excellence Strategy and Analytics contract to Deloitte, the low bidder, after disqualifying Indelible](https://www.ruralhealthtransformation.life/p/montanas-revised-notice-of-intent#%C2%A7montana-s-revised-notice-of-intent-to-award-gives-the-center-of-excellence-strategy-and-analytics-contract-to-deloitte-the-low-bidder-after-disqualifying-indelible)
 
