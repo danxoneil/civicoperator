@@ -56,7 +56,7 @@ Federal award data
 
 Tracker dispatches
 
-13 dated briefs
+14 dated briefs
 
 ## What Indiana committed to measure
 
@@ -106,9 +106,11 @@ Indiana maintains a self-service vendor intake list (add your firm via the state
 
 [Indiana IDOA opportunities →](https://www.in.gov/idoa/procurement/current-business-opportunities/) [Subscribe to GROW updates →](https://cloud.subscription.in.gov/signup?depid=546006748)
 
-## Activity log · 13 dated briefs
+## Activity log · 14 dated briefs
 
 Chronology of official activity compiled from automated monitoring of state sources, with personal review and verification. Links to primary documents and related [Tracker analysis](https://www.ruralhealthtransformation.life/).
+
+2026-12-15[Indiana‘s federal subaward report names Patient Flow Innovations as the $3.19 million operator of its Medical Operations Coordination Center](https://www.ruralhealthtransformation.life/p/rhode-island-health-center-association#%C2%A7indiana-s-federal-subaward-report-names-patient-flow-innovations-as-the-3-19-million-operator-of-its-medical-operations-coordination-center)
 
 2026-12-08[Indiana posts its Budget Period 2 Budget Narrative: $206.4 million in subawards, contracts and consultants, six named vendors, and its answers to CMS](https://www.ruralhealthtransformation.life/p/nevada-posts-its-rhtp-subrecipient#%C2%A7indiana-posts-its-budget-period-2-budget-narrative-206-4-million-in-subawards-contracts-and-consultants-six-named-vendors-and-its-answers-to-cms)
 

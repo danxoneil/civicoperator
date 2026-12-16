@@ -46,7 +46,7 @@ Federal award data
 
 Tracker dispatches
 
-18 dated briefs
+19 dated briefs
 
 ## What South Dakota committed to measure
 
@@ -94,9 +94,11 @@ Track opportunities on the [RHT posting board](https://postingboard.esmsolutions
 
 [Join the SD Rural Health listserv →](https://listserv.sd.gov/scripts/wa.exe?SUBED1=SDRURALHEALTH&A=1)
 
-## Activity log · 18 dated briefs
+## Activity log · 19 dated briefs
 
 Chronology of official activity compiled from automated monitoring of state sources, with personal review and verification. Links to primary documents and related [Tracker analysis](https://www.ruralhealthtransformation.life/).
+
+2026-12-15[South Dakota‘s federal subaward reports name the first five recipients of its $7.2 million EMS initiative, all filed as consultants](https://www.ruralhealthtransformation.life/p/rhode-island-health-center-association#%C2%A7south-dakota-s-federal-subaward-reports-name-the-first-five-recipients-of-its-7-2-million-ems-initiative-all-filed-as-consultants)
 
 2026-12-10[South Dakota replaces its Annual Report with a 2026 Rural Health Transformation Year in Review](https://www.ruralhealthtransformation.life/p/oklahoma-opens-its-35-million-pace#%C2%A7south-dakota-replaces-its-annual-report-with-a-2026-rural-health-transformation-year-in-review)
 
