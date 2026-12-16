@@ -54,7 +54,7 @@ Federal award data
 
 Tracker dispatches
 
-10 dated briefs
+11 dated briefs
 
 ## Questions & answers
 
@@ -98,9 +98,11 @@ Eligibility runs on two tracks. **Subgrants/subawards** flow to rural providers 
 
 [Wyoming RHTP hub →](https://health.wyo.gov/admin/rural-health-transformation-program/) [RFA application portal →](https://wyrhtp.submittable.com/submit)
 
-## Activity log · 10 dated briefs
+## Activity log · 11 dated briefs
 
 Chronology of official activity compiled from automated monitoring of state sources, with personal review and verification. Links to primary documents and related [Tracker analysis](https://www.ruralhealthtransformation.life/).
+
+2026-12-15[Wyoming opens 4.3 Healthy Wyoming Community Grants, due January 29, and reopens 2.3 Health Workforce Education Capacity-Building Funding RFA](https://www.ruralhealthtransformation.life/p/rhode-island-health-center-association#%C2%A7wyoming-opens-4-3-healthy-wyoming-community-grants-due-january-29-and-reopens-2-3-health-workforce-education-capacity-building-funding-rfa)
 
 2026-12-10[Wyoming loosens the 0.1. Applicant Eligibility Information requirement on its Submittable portal](https://www.ruralhealthtransformation.life/p/oklahoma-opens-its-35-million-pace#%C2%A7wyoming-loosens-the-0-1-applicant-eligibility-information-requirement-on-its-submittable-portal)
 

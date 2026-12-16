@@ -50,7 +50,7 @@ Federal award data
 
 Tracker dispatches
 
-24 dated briefs
+25 dated briefs
 
 ## Questions & answers
 
@@ -88,9 +88,11 @@ Eligibility runs on two tracks. **Direct-to-state contracts** go out as competit
 
 Register for an IAMOnline account and GMS access ahead of postings, watch the [ESBD funding portal](https://www.txsmartbuy.gov/esbd?page=1&keyword=rural%20health%20transformation) and the [Rural Texas Strong hub](https://pfd.hhs.texas.gov/rural-health-transformation-program), subscribe to [HHSC updates](https://public.govdelivery.com/accounts/TXHHSC/subscriber/new?topic_id=TXHHSC_1016), and direct questions to [RuralTexasStrong@hhs.texas.gov](mailto:RuralTexasStrong@hhs.texas.gov).
 
-## Activity log · 24 dated briefs
+## Activity log · 25 dated briefs
 
 Chronology of official activity compiled from automated monitoring of state sources, with personal review and verification. Links to primary documents and related [Tracker analysis](https://www.ruralhealthtransformation.life/).
+
+2026-12-15[Texas says Rural Texas Strong Initiative 5: Unified Care Infrastructure and Cybersecurity (RFA No. HHS0018006) is opening soon, and only networks with 60% rural membership can appl](https://www.ruralhealthtransformation.life/p/rhode-island-health-center-association#%C2%A7texas-says-rural-texas-strong-initiative-5-unified-care-infrastructure-and-cybersecurity-rfa-no-hhs0018006-is-opening-soon-and-only-networks-with-60-rural-membership-can-apply)
 
 2026-12-10[Texas adds eight contracts and $3,977,784.95 to its Rural Texas Strong award counters](https://www.ruralhealthtransformation.life/p/oklahoma-opens-its-35-million-pace#%C2%A7texas-adds-eight-contracts-and-3-977-784-95-to-its-rural-texas-strong-award-counters)
 

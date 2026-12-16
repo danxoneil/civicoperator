@@ -50,7 +50,7 @@ Federal award data
 
 Tracker dispatches
 
-52 dated briefs
+53 dated briefs
 
 ## What West Virginia committed to measure
 
@@ -108,9 +108,11 @@ Track opportunities on the [WV RHTP hub](https://health.wv.gov/rural-health-tran
 
 [Join the WV RHTP listserv →](https://health.wv.gov/rhtp-listserv)
 
-## Activity log · 52 dated briefs
+## Activity log · 53 dated briefs
 
 Chronology of official activity compiled from automated monitoring of state sources, with personal review and verification. Links to primary documents and related [Tracker analysis](https://www.ruralhealthtransformation.life/).
+
+2026-12-15[West Virginia‘s Released Awards list grows to 115 awards and $139.7 million, while the Governor says Year 1 is 145 awards and $199.5 million](https://www.ruralhealthtransformation.life/p/rhode-island-health-center-association#%C2%A7west-virginia-s-released-awards-list-grows-to-115-awards-and-139-7-million-while-the-governor-says-year-1-is-145-awards-and-199-5-million)
 
 2026-12-10[West Virginia‘s Released Awards list grows to 94 awards and $128.5 million](https://www.ruralhealthtransformation.life/p/oklahoma-opens-its-35-million-pace#%C2%A7west-virginia-s-released-awards-list-grows-to-94-awards-and-128-5-million)
 

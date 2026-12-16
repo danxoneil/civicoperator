@@ -1348,7 +1348,7 @@ $186.0M · 38 dispatches · Uses its own rural definition](/work/rht/states/idah
 
 $193.4M · 3 dispatches · Defined rural county list](/work/rht/states/illinois/)[Indiana
 
-$206.9M · 13 dispatches · Uses its own rural definition](/work/rht/states/indiana/)[Iowa
+$206.9M · 14 dispatches · Uses its own rural definition](/work/rht/states/indiana/)[Iowa
 
 $209.0M · 19 dispatches · Federal HRSA rural default](/work/rht/states/iowa/)[Kansas
 
@@ -1382,7 +1382,7 @@ $204.0M · 23 dispatches · Uses its own rural definition](/work/rht/states/new-
 
 $147.3M · 3 dispatches · Defined rural county list](/work/rht/states/new-jersey/)[New Mexico
 
-$211.5M · 28 dispatches · Uses its own rural definition](/work/rht/states/new-mexico/)[New York
+$211.5M · 29 dispatches · Uses its own rural definition](/work/rht/states/new-mexico/)[New York
 
 $212.1M · 14 dispatches · Defined rural county list](/work/rht/states/new-york/)[North Carolina
 
@@ -1398,15 +1398,15 @@ $197.3M · 22 dispatches · Uses its own rural definition](/work/rht/states/oreg
 
 $193.3M · 18 dispatches · Defined rural county list](/work/rht/states/pennsylvania/)[Rhode Island
 
-$156.2M · 22 dispatches · Defined rural county list](/work/rht/states/rhode-island/)[South Carolina
+$156.2M · 23 dispatches · Defined rural county list](/work/rht/states/rhode-island/)[South Carolina
 
 $200.0M · 11 dispatches · Federal HRSA rural default](/work/rht/states/south-carolina/)[South Dakota
 
-$189.5M · 18 dispatches · Federal HRSA rural default](/work/rht/states/south-dakota/)[Tennessee
+$189.5M · 19 dispatches · Federal HRSA rural default](/work/rht/states/south-dakota/)[Tennessee
 
 $206.9M · 25 dispatches · Federal HRSA rural default](/work/rht/states/tennessee/)[Texas
 
-$281.3M · 24 dispatches · Defined rural county list](/work/rht/states/texas/)[Utah
+$281.3M · 25 dispatches · Defined rural county list](/work/rht/states/texas/)[Utah
 
 $195.7M · 41 dispatches · Uses its own rural definition](/work/rht/states/utah/)[Vermont
 
@@ -1416,11 +1416,11 @@ $189.5M · 21 dispatches · Defined rural county list](/work/rht/states/virginia
 
 $181.3M · 28 dispatches · Federal HRSA rural default](/work/rht/states/washington/)[West Virginia
 
-$199.5M · 52 dispatches · Federal HRSA rural default](/work/rht/states/west-virginia/)[Wisconsin
+$199.5M · 53 dispatches · Federal HRSA rural default](/work/rht/states/west-virginia/)[Wisconsin
 
 $203.7M · 14 dispatches · Uses its own rural definition](/work/rht/states/wisconsin/)[Wyoming
 
-$205.0M · 10 dispatches · Federal HRSA rural default](/work/rht/states/wyoming/)
+$205.0M · 11 dispatches · Federal HRSA rural default](/work/rht/states/wyoming/)
 
 Maintained by **Civic Operator LLC**. Official-source data and dispatch links refresh nightly; profiles are regenerated weekly and reviewed before publication. Last reviewed 2026-12-16. · [Methodology & sources](/work/rht/states/methodology) · [Quarterly reports](/work/rht/quarterly/)
 
@@ -3677,7 +3677,7 @@ Federal award data
 
 Tracker dispatches
 
-13 dated briefs
+14 dated briefs
 
 ## What Indiana committed to measure
 
@@ -3727,9 +3727,11 @@ Indiana maintains a self-service vendor intake list (add your firm via the state
 
 [Indiana IDOA opportunities →](https://www.in.gov/idoa/procurement/current-business-opportunities/) [Subscribe to GROW updates →](https://cloud.subscription.in.gov/signup?depid=546006748)
 
-## Activity log · 13 dated briefs
+## Activity log · 14 dated briefs
 
 Chronology of official activity compiled from automated monitoring of state sources, with personal review and verification. Links to primary documents and related [Tracker analysis](https://www.ruralhealthtransformation.life/).
+
+2026-12-15[Indiana‘s federal subaward report names Patient Flow Innovations as the $3.19 million operator of its Medical Operations Coordination Center](https://www.ruralhealthtransformation.life/p/rhode-island-health-center-association#%C2%A7indiana-s-federal-subaward-report-names-patient-flow-innovations-as-the-3-19-million-operator-of-its-medical-operations-coordination-center)
 
 2026-12-08[Indiana posts its Budget Period 2 Budget Narrative: $206.4 million in subawards, contracts and consultants, six named vendors, and its answers to CMS](https://www.ruralhealthtransformation.life/p/nevada-posts-its-rhtp-subrecipient#%C2%A7indiana-posts-its-budget-period-2-budget-narrative-206-4-million-in-subawards-contracts-and-consultants-six-named-vendors-and-its-answers-to-cms)
 
@@ -6564,7 +6566,7 @@ Federal award data
 
 Tracker dispatches
 
-28 dated briefs
+29 dated briefs
 
 ## What New Mexico committed to measure
 
@@ -6619,9 +6621,11 @@ Eligibility runs on two tracks. **Direct-to-state contracts** go out as competit
 
 Track the [HCA open-RFP portal](https://www.hca.nm.gov/lookingforinformation/open-rfps/), join the [RHTP updates and distribution list](https://forms.monday.com/forms/8e030d1aba2d00bf39f496544cea29ae?r=use1), and watch the [program hub](https://www.hca.nm.gov/rural-health-transformation-program/).
 
-## Activity log · 28 dated briefs
+## Activity log · 29 dated briefs
 
 Chronology of official activity compiled from automated monitoring of state sources, with personal review and verification. Links to primary documents and related [Tracker analysis](https://www.ruralhealthtransformation.life/).
+
+2026-12-15[New Mexico sets a Rural Health Transformation Program Webinar for Dec. 16, then one webinar per initiative January 19-28](https://www.ruralhealthtransformation.life/p/rhode-island-health-center-association#%C2%A7new-mexico-sets-a-rural-health-transformation-program-webinar-for-dec-16-then-one-webinar-per-initiative-january-19-28)
 
 2026-11-13[New Mexico marks five procurements Selection complete on its Funding & Procurement Opportunities list, and dates the announcements November 20 to December 30](https://www.ruralhealthtransformation.life/p/virginia-opens-rural-health-innovation#%C2%A7new-mexico-marks-five-procurements-selection-complete-on-its-funding-and-procurement-opportunities-list-and-dates-the-announcements-november-20-to-december-30)
 
@@ -8080,7 +8084,7 @@ Federal award data
 
 Tracker dispatches
 
-22 dated briefs
+23 dated briefs
 
 ## What Rhode Island committed to measure
 
@@ -8139,9 +8143,11 @@ Eligibility runs on two tracks. **Direct-to-state contracts** go out as competit
 
 Register on [Ocean State Procures](https://webprocure.proactiscloud.com/wp-web-public/en/#/bidboard/search?customerid=46) (search “rural health”), complete the state's [interest survey](https://surveys.health.ri.gov/redcap/surveys/?s=CNJ3ADLPD4MRHLP3), and watch the [RHTP hub](https://eohhs.ri.gov/initiatives/rural-health-transformation-grant) and its Rural Stakeholder Advisory Council.
 
-## Activity log · 22 dated briefs
+## Activity log · 23 dated briefs
 
 Chronology of official activity compiled from automated monitoring of state sources, with personal review and verification. Links to primary documents and related [Tracker analysis](https://www.ruralhealthtransformation.life/).
+
+2026-12-15[Rhode Island Health Center Association opens a Value-Based Care Transformation Partner RFP for eight community health centers, due February 5](https://www.ruralhealthtransformation.life/p/rhode-island-health-center-association#%C2%A7rhode-island-health-center-association-opens-a-value-based-care-transformation-partner-rfp-for-eight-community-health-centers-due-february-5)
 
 2026-12-09[Rhode Island publishes its Rural Serving Provider Registry, 21 verified organizations, and registration is now the initial step for RHTP funds](https://www.ruralhealthtransformation.life/p/floridas-year-2-budget-narrative#%C2%A7rhode-island-publishes-its-rural-serving-provider-registry-21-verified-organizations-and-registration-is-now-the-initial-step-for-rhtp-funds)
 
@@ -8520,7 +8526,7 @@ Federal award data
 
 Tracker dispatches
 
-18 dated briefs
+19 dated briefs
 
 ## What South Dakota committed to measure
 
@@ -8568,9 +8574,11 @@ Track opportunities on the [RHT posting board](https://postingboard.esmsolutions
 
 [Join the SD Rural Health listserv →](https://listserv.sd.gov/scripts/wa.exe?SUBED1=SDRURALHEALTH&A=1)
 
-## Activity log · 18 dated briefs
+## Activity log · 19 dated briefs
 
 Chronology of official activity compiled from automated monitoring of state sources, with personal review and verification. Links to primary documents and related [Tracker analysis](https://www.ruralhealthtransformation.life/).
+
+2026-12-15[South Dakota‘s federal subaward reports name the first five recipients of its $7.2 million EMS initiative, all filed as consultants](https://www.ruralhealthtransformation.life/p/rhode-island-health-center-association#%C2%A7south-dakota-s-federal-subaward-reports-name-the-first-five-recipients-of-its-7-2-million-ems-initiative-all-filed-as-consultants)
 
 2026-12-10[South Dakota replaces its Annual Report with a 2026 Rural Health Transformation Year in Review](https://www.ruralhealthtransformation.life/p/oklahoma-opens-its-35-million-pace#%C2%A7south-dakota-replaces-its-annual-report-with-a-2026-rural-health-transformation-year-in-review)
 
@@ -8866,7 +8874,7 @@ Federal award data
 
 Tracker dispatches
 
-24 dated briefs
+25 dated briefs
 
 ## Questions & answers
 
@@ -8904,9 +8912,11 @@ Eligibility runs on two tracks. **Direct-to-state contracts** go out as competit
 
 Register for an IAMOnline account and GMS access ahead of postings, watch the [ESBD funding portal](https://www.txsmartbuy.gov/esbd?page=1&keyword=rural%20health%20transformation) and the [Rural Texas Strong hub](https://pfd.hhs.texas.gov/rural-health-transformation-program), subscribe to [HHSC updates](https://public.govdelivery.com/accounts/TXHHSC/subscriber/new?topic_id=TXHHSC_1016), and direct questions to [RuralTexasStrong@hhs.texas.gov](mailto:RuralTexasStrong@hhs.texas.gov).
 
-## Activity log · 24 dated briefs
+## Activity log · 25 dated briefs
 
 Chronology of official activity compiled from automated monitoring of state sources, with personal review and verification. Links to primary documents and related [Tracker analysis](https://www.ruralhealthtransformation.life/).
+
+2026-12-15[Texas says Rural Texas Strong Initiative 5: Unified Care Infrastructure and Cybersecurity (RFA No. HHS0018006) is opening soon, and only networks with 60% rural membership can appl](https://www.ruralhealthtransformation.life/p/rhode-island-health-center-association#%C2%A7texas-says-rural-texas-strong-initiative-5-unified-care-infrastructure-and-cybersecurity-rfa-no-hhs0018006-is-opening-soon-and-only-networks-with-60-rural-membership-can-apply)
 
 2026-12-10[Texas adds eight contracts and $3,977,784.95 to its Rural Texas Strong award counters](https://www.ruralhealthtransformation.life/p/oklahoma-opens-its-35-million-pace#%C2%A7texas-adds-eight-contracts-and-3-977-784-95-to-its-rural-texas-strong-award-counters)
 
@@ -9762,7 +9772,7 @@ Federal award data
 
 Tracker dispatches
 
-52 dated briefs
+53 dated briefs
 
 ## What West Virginia committed to measure
 
@@ -9820,9 +9830,11 @@ Track opportunities on the [WV RHTP hub](https://health.wv.gov/rural-health-tran
 
 [Join the WV RHTP listserv →](https://health.wv.gov/rhtp-listserv)
 
-## Activity log · 52 dated briefs
+## Activity log · 53 dated briefs
 
 Chronology of official activity compiled from automated monitoring of state sources, with personal review and verification. Links to primary documents and related [Tracker analysis](https://www.ruralhealthtransformation.life/).
+
+2026-12-15[West Virginia‘s Released Awards list grows to 115 awards and $139.7 million, while the Governor says Year 1 is 145 awards and $199.5 million](https://www.ruralhealthtransformation.life/p/rhode-island-health-center-association#%C2%A7west-virginia-s-released-awards-list-grows-to-115-awards-and-139-7-million-while-the-governor-says-year-1-is-145-awards-and-199-5-million)
 
 2026-12-10[West Virginia‘s Released Awards list grows to 94 awards and $128.5 million](https://www.ruralhealthtransformation.life/p/oklahoma-opens-its-35-million-pace#%C2%A7west-virginia-s-released-awards-list-grows-to-94-awards-and-128-5-million)
 
@@ -10167,7 +10179,7 @@ Federal award data
 
 Tracker dispatches
 
-10 dated briefs
+11 dated briefs
 
 ## Questions & answers
 
@@ -10211,9 +10223,11 @@ Eligibility runs on two tracks. **Subgrants/subawards** flow to rural providers 
 
 [Wyoming RHTP hub →](https://health.wyo.gov/admin/rural-health-transformation-program/) [RFA application portal →](https://wyrhtp.submittable.com/submit)
 
-## Activity log · 10 dated briefs
+## Activity log · 11 dated briefs
 
 Chronology of official activity compiled from automated monitoring of state sources, with personal review and verification. Links to primary documents and related [Tracker analysis](https://www.ruralhealthtransformation.life/).
+
+2026-12-15[Wyoming opens 4.3 Healthy Wyoming Community Grants, due January 29, and reopens 2.3 Health Workforce Education Capacity-Building Funding RFA](https://www.ruralhealthtransformation.life/p/rhode-island-health-center-association#%C2%A7wyoming-opens-4-3-healthy-wyoming-community-grants-due-january-29-and-reopens-2-3-health-workforce-education-capacity-building-funding-rfa)
 
 2026-12-10[Wyoming loosens the 0.1. Applicant Eligibility Information requirement on its Submittable portal](https://www.ruralhealthtransformation.life/p/oklahoma-opens-its-35-million-pace#%C2%A7wyoming-loosens-the-0-1-applicant-eligibility-information-requirement-on-its-submittable-portal)
 

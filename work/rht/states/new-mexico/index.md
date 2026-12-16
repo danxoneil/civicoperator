@@ -46,7 +46,7 @@ Federal award data
 
 Tracker dispatches
 
-28 dated briefs
+29 dated briefs
 
 ## What New Mexico committed to measure
 
@@ -101,9 +101,11 @@ Eligibility runs on two tracks. **Direct-to-state contracts** go out as competit
 
 Track the [HCA open-RFP portal](https://www.hca.nm.gov/lookingforinformation/open-rfps/), join the [RHTP updates and distribution list](https://forms.monday.com/forms/8e030d1aba2d00bf39f496544cea29ae?r=use1), and watch the [program hub](https://www.hca.nm.gov/rural-health-transformation-program/).
 
-## Activity log · 28 dated briefs
+## Activity log · 29 dated briefs
 
 Chronology of official activity compiled from automated monitoring of state sources, with personal review and verification. Links to primary documents and related [Tracker analysis](https://www.ruralhealthtransformation.life/).
+
+2026-12-15[New Mexico sets a Rural Health Transformation Program Webinar for Dec. 16, then one webinar per initiative January 19-28](https://www.ruralhealthtransformation.life/p/rhode-island-health-center-association#%C2%A7new-mexico-sets-a-rural-health-transformation-program-webinar-for-dec-16-then-one-webinar-per-initiative-january-19-28)
 
 2026-11-13[New Mexico marks five procurements Selection complete on its Funding & Procurement Opportunities list, and dates the announcements November 20 to December 30](https://www.ruralhealthtransformation.life/p/virginia-opens-rural-health-innovation#%C2%A7new-mexico-marks-five-procurements-selection-complete-on-its-funding-and-procurement-opportunities-list-and-dates-the-announcements-november-20-to-december-30)
 
