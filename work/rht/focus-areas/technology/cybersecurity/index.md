@@ -8,7 +8,7 @@ CMS topic 06.02 · Technology
 
 CMS's State Focus Area Documents list 35 states under Cybersecurity: Alabama, Alaska, Arizona, Arkansas, California, Colorado, Delaware, Florida, Georgia, Hawaii, Idaho, Illinois, Indiana, Louisiana, Maine, Massachusetts, Minnesota, Mississippi, Missouri, Nevada, New Hampshire, New Mexico, New York, North Dakota, Oklahoma, Oregon, South Carolina, Tennessee, Texas, Utah, Vermont, Virginia, Washington, West Virginia and Wisconsin.
 
-## Subtopics by state
+## States by subtopic
 
 ✓CMS lists the state under this subtopicBlank: not listed
 

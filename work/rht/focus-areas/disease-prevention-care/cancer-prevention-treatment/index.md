@@ -8,7 +8,7 @@ CMS topic 07.01 · Disease Prevention & Care
 
 CMS's State Focus Area Documents list 23 states under Cancer Prevention & Treatment: Alabama, Alaska, Arizona, Delaware, Florida, Hawaii, Idaho, Indiana, Iowa, Kansas, Louisiana, Minnesota, Nevada, New Jersey, New Mexico, New York, North Carolina, North Dakota, Oklahoma, Pennsylvania, Rhode Island, South Dakota and Utah.
 
-## Subtopics by state
+## States by subtopic
 
 ✓CMS lists the state under this subtopicBlank: not listed
 

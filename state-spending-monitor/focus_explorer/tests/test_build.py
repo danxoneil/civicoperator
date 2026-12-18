@@ -31,9 +31,14 @@ def site(tmp_path_factory):
     return out
 
 
+def is_redirect(f):
+    return 'http-equiv="refresh"' in f.read_text(encoding="utf-8")[:600]
+
+
 def pages(out):
+    """Real pages only (redirect stubs left out), keyed by path relative to the explorer root."""
     return {("" if p.parent == out else p.parent.relative_to(out).as_posix() + "/"): p
-            for p in out.rglob("index.html")}
+            for p in out.rglob("index.html") if not is_redirect(p)}
 
 
 def test_page_counts(site):
@@ -43,8 +48,18 @@ def test_page_counts(site):
     for s in d["subtopics"]:
         assert s["path"] in ps, s["path"]
     assert len([p for p in ps if p.startswith("states/") and p != "states/"]) == 50
-    for p in ("", "states/", "activities/", "about/", "search/", "compare/"):
+    for p in ("", "matrix/", "activities/", "about/", "search/", "compare/"):
         assert p in ps, p
+    for f in d["focus_areas"] + d["topics"]:
+        assert f["path"] in ps, f["path"]
+
+
+def test_home_is_the_state_map_and_states_redirects(site):
+    home = (site / "index.html").read_text(encoding="utf-8")
+    assert home.count('<li style="grid-row:') == 50
+    assert 'class="mwrap"' not in home          # the matrices live on the focus-area and topic pages
+    stub = site / "states" / "index.html"
+    assert is_redirect(stub) and 'url=../"' in stub.read_text(encoding="utf-8")
 
 
 def test_no_overlay_csv_or_families_in_public_build(site):

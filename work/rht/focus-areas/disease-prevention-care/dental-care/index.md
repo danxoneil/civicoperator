@@ -8,7 +8,7 @@ CMS topic 07.03 · Disease Prevention & Care
 
 CMS's State Focus Area Documents list 42 states under Dental Care: Alabama, Alaska, Arizona, Arkansas, California, Colorado, Connecticut, Delaware, Florida, Georgia, Hawaii, Idaho, Indiana, Iowa, Kansas, Kentucky, Maine, Maryland, Massachusetts, Michigan, Minnesota, Mississippi, Missouri, Montana, Nebraska, New Hampshire, New Mexico, New York, North Carolina, North Dakota, Ohio, Oklahoma, Oregon, Pennsylvania, Rhode Island, Tennessee, Utah, Vermont, Virginia, Washington, Wisconsin and Wyoming.
 
-## Subtopics by state
+## States by subtopic
 
 ✓CMS lists the state under this subtopicBlank: not listed
 

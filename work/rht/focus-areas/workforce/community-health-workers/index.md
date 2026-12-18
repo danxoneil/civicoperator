@@ -8,7 +8,7 @@ CMS topic 02.01 · Workforce
 
 CMS's State Focus Area Documents list 44 states under Community Health Workers (CHWs): Alaska, Arizona, Arkansas, California, Colorado, Connecticut, Delaware, Florida, Hawaii, Idaho, Illinois, Indiana, Iowa, Kansas, Kentucky, Louisiana, Maine, Maryland, Massachusetts, Michigan, Minnesota, Mississippi, Missouri, Montana, Nebraska, Nevada, New Hampshire, New Jersey, New Mexico, New York, North Carolina, North Dakota, Ohio, Oklahoma, Oregon, Pennsylvania, Rhode Island, South Dakota, Tennessee, Texas, Utah, Washington, West Virginia and Wisconsin.
 
-## Subtopics by state
+## States by subtopic
 
 ✓CMS lists the state under this subtopicBlank: not listed
 

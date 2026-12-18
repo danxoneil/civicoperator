@@ -8,7 +8,7 @@ CMS topic 04.04 · Health System Innovation
 
 CMS's State Focus Area Documents list 45 states under Operational Efficiency: Alabama, Alaska, Arizona, California, Colorado, Connecticut, Delaware, Florida, Hawaii, Idaho, Illinois, Indiana, Iowa, Kansas, Kentucky, Louisiana, Maine, Maryland, Michigan, Minnesota, Mississippi, Missouri, Montana, Nebraska, Nevada, New Hampshire, New Jersey, New Mexico, New York, North Carolina, North Dakota, Ohio, Oklahoma, Oregon, Rhode Island, South Carolina, South Dakota, Tennessee, Texas, Utah, Virginia, Washington, West Virginia, Wisconsin and Wyoming.
 
-## Subtopics by state
+## States by subtopic
 
 ✓CMS lists the state under this subtopicBlank: not listed
 

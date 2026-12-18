@@ -8,7 +8,7 @@ CMS topic 06.07 · Technology
 
 CMS's State Focus Area Documents list 8 states under Rural Health Tech Catalyst Funding: Delaware, Georgia, Louisiana, Massachusetts, Nebraska, South Carolina, Virginia and West Virginia.
 
-## Subtopics by state
+## States by subtopic
 
 ✓CMS lists the state under this subtopicBlank: not listed
 

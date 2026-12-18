@@ -8,7 +8,7 @@ CMS topic 08.02 · Health Promotion
 
 CMS's State Focus Area Documents list 33 states under Physical Activity: Alabama, Alaska, Arizona, Arkansas, Connecticut, Delaware, Hawaii, Illinois, Indiana, Kansas, Kentucky, Louisiana, Michigan, Minnesota, Mississippi, Nebraska, Nevada, New Hampshire, New Jersey, New Mexico, North Carolina, North Dakota, Ohio, Oklahoma, Oregon, Pennsylvania, South Carolina, Tennessee, Texas, Utah, Virginia, West Virginia and Wyoming.
 
-## Subtopics by state
+## States by subtopic
 
 ✓CMS lists the state under this subtopicBlank: not listed
 

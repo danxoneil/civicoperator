@@ -8,7 +8,7 @@ CMS topic 04.05 · Health System Innovation
 
 CMS's State Focus Area Documents list 20 states under Pharmacy Innovation: Alaska, Florida, Idaho, Indiana, Iowa, Kentucky, Massachusetts, Minnesota, Montana, Nebraska, New Hampshire, New Jersey, North Dakota, Ohio, Oklahoma, Oregon, Texas, Utah, Vermont and Wisconsin.
 
-## Subtopics by state
+## States by subtopic
 
 ✓CMS lists the state under this subtopicBlank: not listed
 

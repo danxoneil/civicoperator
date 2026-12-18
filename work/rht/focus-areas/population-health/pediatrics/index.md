@@ -8,7 +8,7 @@ CMS topic 01.03 · Population Health
 
 CMS's State Focus Area Documents list 26 states under Pediatrics: Alaska, Arizona, Delaware, Georgia, Hawaii, Idaho, Illinois, Indiana, Kansas, Kentucky, Massachusetts, Mississippi, Montana, Nebraska, New Mexico, New York, North Carolina, North Dakota, Ohio, Oregon, Rhode Island, South Dakota, Tennessee, Utah, Virginia and West Virginia.
 
-## Subtopics by state
+## States by subtopic
 
 ✓CMS lists the state under this subtopicBlank: not listed
 

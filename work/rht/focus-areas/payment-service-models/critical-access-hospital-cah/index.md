@@ -8,7 +8,7 @@ CMS topic 03.03 · Payment & Service Models
 
 CMS's State Focus Area Documents list 31 states under Critical Access Hospital (CAH) Innovation/Rural Emergency Hospital (REH) Conversion: Alabama, Alaska, Arkansas, Colorado, Georgia, Hawaii, Idaho, Illinois, Indiana, Kansas, Louisiana, Maine, Massachusetts, Michigan, Minnesota, Mississippi, Missouri, Montana, Nebraska, Nevada, New Hampshire, North Carolina, North Dakota, Ohio, Oklahoma, Oregon, South Carolina, South Dakota, Tennessee, Washington and Wyoming.
 
-## Subtopics by state
+## States by subtopic
 
 ✓CMS lists the state under this subtopicBlank: not listed
 

@@ -8,7 +8,7 @@ CMS topic 07.04 · Disease Prevention & Care
 
 CMS's State Focus Area Documents list 10 states under Infectious Disease: Alaska, Arizona, Delaware, Hawaii, Montana, Nebraska, New Jersey, North Dakota, Tennessee and Washington.
 
-## Subtopics by state
+## States by subtopic
 
 ✓CMS lists the state under this subtopicBlank: not listed
 

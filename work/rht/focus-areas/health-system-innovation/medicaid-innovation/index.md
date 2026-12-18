@@ -8,7 +8,7 @@ CMS topic 04.03 · Health System Innovation
 
 CMS's State Focus Area Documents list 35 states under Medicaid Innovation: Alaska, Arizona, Colorado, Delaware, Florida, Georgia, Hawaii, Illinois, Indiana, Kansas, Kentucky, Louisiana, Maine, Maryland, Massachusetts, Michigan, Mississippi, Missouri, Montana, Nebraska, New Hampshire, New Jersey, New York, North Carolina, North Dakota, Ohio, Oklahoma, Oregon, South Dakota, Tennessee, Utah, Virginia, West Virginia, Wisconsin and Wyoming.
 
-## Subtopics by state
+## States by subtopic
 
 ✓CMS lists the state under this subtopicBlank: not listed
 

@@ -48,7 +48,7 @@ async function legacyRedirect() {
   let to = null;
   if (v === 'sub' && X.sub.has(p.get('key'))) to = X.sub.get(p.get('key')).path;
   else if (v === 'state' && X.state.has(p.get('state'))) to = X.state.get(p.get('state')).path;
-  else if (v === 'state') to = 'states/';
+  else if (v === 'matrix') to = 'matrix/';
   else if (v === 'compare') to = `compare/${p.get('cmp') ? `?s=${encodeURIComponent(p.get('cmp'))}` : ''}`;
   else if (v === 'about') to = 'about/';
   else if (v === 'list' && p.get('q')) to = `search/?q=${encodeURIComponent(p.get('q'))}`;

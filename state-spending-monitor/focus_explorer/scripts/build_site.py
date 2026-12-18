@@ -8,12 +8,13 @@ Every view is a real HTML page (so search engines and AI crawlers read the CMS
 text without running JavaScript), each with a Markdown companion (index.md),
 structured data and a canonical URL:
 
-    /work/rht/focus-areas/                                 matrix: states x CMS topics (home)
-    /work/rht/focus-areas/states/                          states, laid out roughly by geography
+    /work/rht/focus-areas/                                 home: states, laid out roughly by geography
     /work/rht/focus-areas/states/{state}/                  every CMS listing for one state
+    /work/rht/focus-areas/states/                          redirect to home (was the state map)
+    /work/rht/focus-areas/matrix/                          the 8 focus areas and their topics, with state counts
     /work/rht/focus-areas/activities/                      every subtopic, by focus area and topic
-    /work/rht/focus-areas/{focus-area}/                    one CMS focus area
-    /work/rht/focus-areas/{focus-area}/{topic}/            one CMS topic (states x subtopics)
+    /work/rht/focus-areas/{focus-area}/                    one CMS focus area (matrix: states x its topics)
+    /work/rht/focus-areas/{focus-area}/{topic}/            one CMS topic (matrix: states x its subtopics)
     /work/rht/focus-areas/{focus-area}/{topic}/{subtopic}/ one subtopic: every state's CMS text
     /work/rht/focus-areas/about/                           about the data
     /work/rht/focus-areas/search/, compare/                JavaScript tools (noindex)
@@ -202,7 +203,7 @@ class Builder:
                         ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
         browse = "".join(
             f'<a href="{r(h)}"' + (' aria-current="page"' if nav == k else "") + f">{lbl}</a>"
-            for k, lbl, h in (("matrix", "Matrix", ""), ("states", "State", "states/"), ("activities", "Activity", "activities/")))
+            for k, lbl, h in (("states", "State", ""), ("matrix", "Matrix", "matrix/"), ("activities", "Activity", "activities/")))
         fake = bool(self.ov and self.ov.get("_meta", {}).get("fake"))
         devbanner = ('<div class="devbanner" role="alert">Development build: the tracker overlay shown here is FAKE '
                      'sample data. Do not use or deploy.</div>\n') if fake else ""
@@ -331,8 +332,7 @@ gtag('config', 'G-H2EB005NB5', {{ page_type: 'reference_tool' }});
         return (f'<span class="tag rep" title="This state\'s text substantially repeats its text under another '
                 f'subtopic, so the same work is listed more than once.">Repeats text: {links}</span>')
 
-    def matrix(self, rows, cols, caption, cell_fn, total_label="Topics", corner="State", foot_label="States",
-               short_cols=False):
+    def matrix(self, rows, cols, caption, cell_fn, total_label="Topics", corner="State", foot_label="States"):
         """rows: [(label, href, code)]; cols: [(label, href, title, group_html|None)]."""
         groups: list[list] = []
         for c in cols:
@@ -344,12 +344,12 @@ gtag('config', 'G-H2EB005NB5', {{ page_type: 'reference_tool' }});
         if any(g for g, _ in groups):
             head1 = '<tr class="grp"><td class="corner"></td>' + "".join(
                 f'<th scope="colgroup" colspan="{n}">{g}</th>' for g, n in groups) + "<td></td></tr>"
-        h = [f'<div class="mwrap" tabindex="0" role="region" aria-label="{esc(caption)} (scrollable)"><table class="matrix">'
+        h = [f'<div class="mwrap"><table class="matrix">'
              f'<caption class="sr">{esc(caption)}</caption><thead>{head1}<tr><th class="corner row" scope="col">{esc(corner)}</th>']
         for label, href, title, _g in cols:
-            h.append(f'<th class="col{" short" if short_cols else ""}" scope="col"><a href="{href}" title="{esc(title)}">'
+            h.append(f'<th class="col" scope="col"><a href="{href}" title="{esc(title)}">'
                      f'<span>{esc(label)}</span></a></th>')
-        h.append(f'<th class="col tot{" short" if short_cols else ""}" scope="col"><span>{esc(total_label)}</span></th></tr></thead><tbody>')
+        h.append(f'<th class="col tot" scope="col"><span>{esc(total_label)}</span></th></tr></thead><tbody>')
         col_tot = Counter()
         for label, href, code in rows:
             h.append(f'<tr><th class="row" scope="row"><a href="{href}">{esc(label)}</a></th>')
@@ -367,9 +367,6 @@ gtag('config', 'G-H2EB005NB5', {{ page_type: 'reference_tool' }});
         h.append(f'</tbody><tfoot><tr><th class="row" scope="row">{esc(foot_label)}</th>'
                  + "".join(f"<td>{col_tot[i]}</td>" for i in range(len(cols))) + "<td></td></tr></tfoot></table></div>")
         return "".join(h)
-
-    def state_cols(self, cur):
-        return [(s["code"], self.rel(cur, s["path"]), s["name"], None) for s in self.m.states]
 
     def legend(self, kind="count"):
         if self.ov:
@@ -390,19 +387,6 @@ gtag('config', 'G-H2EB005NB5', {{ page_type: 'reference_tool' }});
             return f"ev-{b.split()[0]}" if b else "lv1"
         return f"lv{min(n, 4)}"
 
-    def topic_cell(self, cur, topics):
-        m = self.m
-
-        def cell(code, i):
-            tp = topics[i]
-            es = m.cell.get((code, tp["id"]))
-            if not es:
-                return None
-            st = m.state[code]
-            return (self.level(len(es), es), str(len(es)), f"{self.rel(cur, st['path'])}#t-{anchor(tp['id'])}",
-                    f"{st['name']}, {tp['title']}: {plural(len(es), 'CMS subtopic')}")
-        return cell
-
     def entry(self, cur, e, *, heading: str, hid: str):
         s = e["sub"]
         return (f'<article class="entry" id="{hid}"><header>{heading}<span class="key">{esc(e["key"])}</span>'
@@ -411,25 +395,31 @@ gtag('config', 'G-H2EB005NB5', {{ page_type: 'reference_tool' }});
                 f'{self.overlay_line(e)}</article>')
 
     # pages -----------------------------------------------------------
+    def tilemap(self, cur):
+        tiles = []
+        for s in self.m.states:  # DOM order is alphabetical; grid position is geographic
+            r_, c_ = TILE[s["code"]]
+            n = len(s["entries"])
+            name = esc(s["name"]).replace("Massachusetts", "Massa&shy;chusetts").replace("Pennsylvania", "Pennsyl&shy;vania")
+            tiles.append(f'<li style="grid-row:{r_ + 1};grid-column:{c_ + 1}"><a href="{self.rel(cur, s["path"])}" '
+                         f'aria-label="{esc(s["name"])}: {plural(n, "CMS subtopic")}">'
+                         f'<span class="nm">{name}</span><span class="cd">{s["code"]}</span>'
+                         f'<span class="n">{n}</span></a></li>')
+        return f'<ul class="tilemap">{"".join(tiles)}</ul>'
+
     def home(self):
         m, cur = self.m, ""
         t = m.totals
-        rows = [(s["name"], self.rel(cur, s["path"]), s["code"]) for s in m.states]
-        cols = [(tp["title"], self.rel(cur, tp["path"]), f"{tp['id']} {tp['title']}",
-                 f'<a href="{self.rel(cur, tp["fa"]["path"])}">{esc(tp["fa"]["title"])}</a>') for tp in m.topics]
-        mat = self.matrix(rows, cols, "States (rows) by CMS topic (columns), grouped by CMS focus area",
-                          self.topic_cell(cur, m.topics))
         n_rep = sum(1 for e in m.entries if e["rep"])
         note = "".join(f"<p>{esc(p)}</p>" for p in m.note["paragraphs"])
         lede = f"""<div class="intro">
-    <p>CMS's eight <strong>State Focus Area Documents</strong> list what every state planned for Budget Period 1 of the Rural Health Transformation Program, sorted into focus areas, topics and subtopics. This explorer puts them in one place: browse by state, by CMS topic or by subtopic, and read each state's CMS text word for word, linked to its page in the source PDF.</p>
+    <p>CMS's eight <strong>State Focus Area Documents</strong> list what every state planned for Budget Period 1 of the Rural Health Transformation Program, sorted into focus areas, topics and subtopics. This explorer puts them in one place: browse by state, by focus area or by activity, and read each state's CMS text word for word, linked to its page in the source PDF.</p>
   </div>
   {self.stats([(f"{t['entries']:,}", "state entries"), (len(m.states), "states"), (t['subtopics'], "subtopics"), (t['topics'], "CMS topics"), (t['focus_areas'], "focus areas")])}"""
         body = f"""
-    <h2 class="vh">Every state, every CMS topic</h2>
-    <p class="lede">Each row is a state; each column is one of CMS's {t['topics']} topics, grouped under its {t['focus_areas']} focus areas. A number is how many of that topic's subtopics CMS lists the state under. Click a state, a topic or a number to read CMS's text.</p>
-    {self.legend()}
-    {mat}
+    <h2 class="vh">Pick a state</h2>
+    <p class="lede">Pick a state to read every CMS listing for it. States sit roughly where they are on the map; the number is how many of CMS's {t['subtopics']} subtopics list the state. To see which states share a focus area, use the <a href="{self.rel(cur, 'matrix/')}">Matrix</a>; to compare two or three states, <a href="{self.rel(cur, 'compare/')}">compare states</a>.</p>
+    {self.tilemap(cur)}
     <details class="caveat">
       <summary><strong>Read first:</strong> verified by states as of {esc(m.as_of)}. An entry is CMS's listing of a state under a subtopic, not a project or a dollar amount, and the same work can appear under several subtopics.</summary>
       <p>CMS's note at the front of each State Focus Area Document, quoted in full:</p>
@@ -445,33 +435,52 @@ gtag('config', 'G-H2EB005NB5', {{ page_type: 'reference_tool' }});
                   "temporalCoverage": "2026", "dateModified": m.retrieved, "isAccessibleForFree": True,
                   "keywords": ["Rural Health Transformation Program", "RHTP", "CMS", "state focus areas"]
                   + [f["title"] for f in m.fas],
-                  "variableMeasured": "CMS listing of a state under a focus-area subtopic"}]
+                  "variableMeasured": "CMS listing of a state under a focus-area subtopic"},
+                 self.itemlist("States in CMS's State Focus Area Documents", [(s["name"], s["path"]) for s in m.states])]
         self.write(cur, title=f"{NAME} (Unofficial)",
                    description=(f"Which states plan what under the CMS Rural Health Transformation Program: all "
                                 f"{t['entries']:,} state listings from CMS's State Focus Area Documents, by state, focus area, "
                                 f"topic and subtopic, quoted word for word. Unofficial; not affiliated with CMS."),
-                   h1=NAME, badge=True, lede=lede, body=body, crumbs=[(SHORT, None)], graph=graph, nav="matrix",
+                   h1=NAME, badge=True, lede=lede, body=body, crumbs=[(SHORT, None)], graph=graph, nav="states",
                    wide=True, page_kind="home")
 
-    def states_index(self):
-        m, cur = self.m, "states/"
-        tiles = []
-        for s in m.states:  # DOM order is alphabetical; grid position is geographic
-            r_, c_ = TILE[s["code"]]
-            n = len(s["entries"])
-            tiles.append(f'<li style="grid-row:{r_ + 1};grid-column:{c_ + 1}"><a href="{self.rel(cur, s["path"])}" '
-                         f'aria-label="{esc(s["name"])}: {plural(n, "CMS subtopic")}">'
-                         f'<span class="nm">{esc(s["name"]).replace("Massachusetts", "Massa&shy;chusetts").replace("Pennsylvania", "Pennsyl&shy;vania")}</span><span class="cd">{s["code"]}</span>'
-                         f'<span class="n">{n}</span></a></li>')
+    def matrix_index(self):
+        m, cur = self.m, "matrix/"
+        n = len(m.states)
+        boxes = []
+        for f in m.fas:
+            n_states = sum(1 for s in m.states if any(m.cell.get((s["code"], tp["id"])) for tp in f["topics"]))
+            rows = []
+            for tp in f["topics"]:
+                k = len(m.topic_states(tp))
+                rows.append(f'<li><a href="{self.rel(cur, tp["path"])}">{esc(tp["title"])}</a>'
+                            f'<span class="bar" aria-hidden="true"><span style="width:{100 * k / n:.0f}%"></span></span>'
+                            f'<span class="n">{k}</span></li>')
+            boxes.append(f'<section class="fa-box"><h2><a href="{self.rel(cur, f["path"])}">{esc(f["title"])}</a></h2>'
+                         f'<p class="meta">{plural(len(f["topics"]), "topic")} &middot; {plural(sum(len(t["subs"]) for t in f["topics"]), "subtopic")}'
+                         + (f" &middot; {n_states} of {n} states" if n_states < n else "") + '</p>'
+                         f'<ul>{"".join(rows)}</ul>'
+                         f'<a class="more" href="{self.rel(cur, f["path"])}">Open the {esc(f["title"])} matrix &rarr;</a></section>')
         body = f"""
-    <p class="lede">States sit roughly where they are on the map. The number is how many CMS subtopics list the state. Or <a href="{self.rel(cur, 'compare/')}">compare two or three states</a>.</p>
-    <ul class="tilemap">{''.join(tiles)}</ul>"""
-        graph = [self.itemlist("States in CMS's State Focus Area Documents", [(s["name"], s["path"]) for s in m.states])]
-        self.write(cur, title="CMS Rural Health Transformation Program focus areas by state",
-                   description=("Pick a state to see every listing CMS's Rural Health Transformation Program State Focus "
-                                "Area Documents give it, by focus area, topic and subtopic. Unofficial reference."),
-                   h1="CMS focus areas by state", eyebrow=SHORT, body=body,
-                   crumbs=[(SHORT, ""), ("States", None)], graph=graph, nav="states", wide=True)
+    <p class="lede">CMS's {len(m.fas)} focus areas and their {len(m.topics)} topics. The number beside each topic is how many states CMS lists under it. Open a focus area for its state-by-topic matrix, or a topic for its state-by-subtopic matrix.</p>
+    <div class="fa-grid">{''.join(boxes)}</div>"""
+        self.write(cur, title="CMS Rural Health Transformation Program focus areas and topics: state matrix",
+                   description=(f"CMS's {len(m.fas)} Rural Health Transformation Program focus areas and {len(m.topics)} topics, "
+                                f"with how many states CMS lists under each; open any one for its state-by-topic matrix. "
+                                f"Unofficial reference."),
+                   h1="CMS focus areas: the matrix", eyebrow=SHORT, body=body,
+                   crumbs=[(SHORT, ""), ("Matrix", None)], nav="matrix", wide=True,
+                   graph=[self.itemlist("CMS focus areas", [(f["title"], f["path"]) for f in m.fas])])
+
+    def states_redirect(self):
+        """states/ was the tile map until the map became the home page; keep old links working."""
+        d = self.out / "states"
+        d.mkdir(parents=True, exist_ok=True)
+        (d / "index.html").write_text(
+            '<!DOCTYPE html>\n<html lang="en"><head><meta charset="utf-8"><title>Moved</title>'
+            f'<link rel="canonical" href="{BASE_URL}"><meta http-equiv="refresh" content="0; url=../">'
+            '</head><body><a href="../">CMS Focus Areas: browse by state</a></body></html>\n',
+            encoding="utf-8", newline="\n")
 
     def state_page(self, st):
         m, cur = self.m, st["path"]
@@ -525,18 +534,18 @@ gtag('config', 'G-H2EB005NB5', {{ page_type: 'reference_tool' }});
                                 f"{plural(len(es), 'subtopic')} in {plural(len(topics), 'topic')}, quoted word for word "
                                 f"from CMS with links to the source PDFs. Unofficial reference."),
                    h1=f"{esc(name)}: CMS focus areas", eyebrow=f"{SHORT} &middot; State", lede=lede, body=body,
-                   crumbs=[(SHORT, ""), ("States", "states/"), (name, None)], graph=graph, nav="states")
+                   crumbs=[(SHORT, ""), (name, None)], graph=graph, nav="states")
 
     def fa_page(self, f):
         m, cur = self.m, f["path"]
         n_states = sum(1 for s in m.states if any(m.cell.get((s["code"], tp["id"])) for tp in f["topics"]))
-        rows = [(tp["title"], self.rel(cur, tp["path"]), tp["id"]) for tp in f["topics"]]
-        cols = self.state_cols(cur)
-        tps = {tp["id"]: tp for tp in f["topics"]}
+        rows = [(s["name"], self.rel(cur, s["path"]), s["code"]) for s in m.states]
+        cols = [(tp["title"], self.rel(cur, tp["path"]), f"{tp['id']} {tp['title']}", None) for tp in f["topics"]]
 
-        def cell(tid, i):
-            st, tp = m.states[i], tps[tid]
-            es = m.cell.get((st["code"], tid))
+        def cell(code, i):
+            st, tp = m.state[code], f["topics"][i]
+            tid = tp["id"]
+            es = m.cell.get((code, tid))
             if not es:
                 return None
             return (self.level(len(es), es), str(len(es)), f"{self.rel(cur, st['path'])}#t-{anchor(tid)}",
@@ -553,10 +562,9 @@ gtag('config', 'G-H2EB005NB5', {{ page_type: 'reference_tool' }});
         lede = (f'<p class="lede">{plural(len(f["topics"]), "CMS topic")} and {plural(n_sub, "subtopic")}; CMS lists '
                 f'{n_states} states under at least one. Source: <a href="{esc(f["url"])}" rel="noopener">CMS PDF</a>.</p>')
         body = f"""
-    <h2 class="vh">Topics by state</h2>
+    <h2 class="vh">States by topic</h2>
     {self.legend()}
-    {self.matrix(rows, cols, f"CMS topics in {f['title']} (rows) by state (columns)", cell, total_label="States",
-                 corner="CMS topic", foot_label="Topics", short_cols=True)}
+    {self.matrix(rows, cols, f"States (rows) by CMS topic in {f['title']} (columns)", cell)}
     <h2 class="vh">Topics and subtopics</h2>
     {''.join(lists)}"""
         self.write(cur, title=f"{f['title']}: CMS Rural Health Transformation Program focus area",
@@ -564,21 +572,20 @@ gtag('config', 'G-H2EB005NB5', {{ page_type: 'reference_tool' }});
                                 f"{n_states} states across {plural(len(f['topics']), 'topic')} and {plural(n_sub, 'subtopic')}, "
                                 f"from CMS's State Focus Area Documents. Unofficial reference."),
                    h1=esc(f["title"]), eyebrow=f"CMS focus area {f['id']}", lede=lede, body=body,
-                   crumbs=[(SHORT, ""), (f["title"], None)], nav="activities", wide=True,
+                   crumbs=[(SHORT, ""), ("Matrix", "matrix/"), (f["title"], None)], nav="matrix", wide=True,
                    graph=[self.itemlist(f"Topics in {f['title']}", [(t["title"], t["path"]) for t in f["topics"]])])
 
     def topic_page(self, tp):
         m, cur = self.m, tp["path"]
         f = tp["fa"]
         codes = m.topic_states(tp)
-        rows = [(s["title"], self.rel(cur, s["path"]), s["key"]) for s in tp["subs"]]
-        cols = self.state_cols(cur)
+        rows = [(s["name"], self.rel(cur, s["path"]), s["code"]) for s in m.states]
+        cols = [(s["title"], self.rel(cur, s["path"]), f"{s['key']} {s['title']}", None) for s in tp["subs"]]
         by = {(e["code"], s["key"]): e for s in tp["subs"] for e in s["entries"]}
-        subs = {s["key"]: s for s in tp["subs"]}
 
-        def cell(key, i):
-            st, s = m.states[i], subs[key]
-            e = by.get((st["code"], key))
+        def cell(code, i):
+            st, s = m.state[code], tp["subs"][i]
+            e = by.get((code, s["key"]))
             if not e:
                 return None
             return (self.level(3, [e]), "&#10003;", f"{self.rel(cur, s['path'])}#{st['slug']}", f"{st['name']}: {s['title']}")
@@ -597,10 +604,9 @@ gtag('config', 'G-H2EB005NB5', {{ page_type: 'reference_tool' }});
                 f'<a href="{self.rel(cur, f["path"])}">{esc(f["title"])}</a>; {plural(len(codes), "state")} listed under at least one.</p>')
         body = f"""
     {qa}
-    <h2 class="vh">Subtopics by state</h2>
+    <h2 class="vh">States by subtopic</h2>
     {self.legend('check')}
-    {self.matrix(rows, cols, f"Subtopics in {tp['title']} (rows) by state (columns)", cell, total_label="States",
-                 corner="Subtopic", foot_label="Subtopics", short_cols=True)}
+    {self.matrix(rows, cols, f"States (rows) by subtopic in {tp['title']} (columns)", cell, total_label="Subtopics")}
     <h2 class="vh">Subtopics</h2>
     {''.join(secs)}"""
         graph.append(self.itemlist(f"Subtopics in {tp['title']}", [(s["title"], s["path"]) for s in tp["subs"]]))
@@ -609,8 +615,8 @@ gtag('config', 'G-H2EB005NB5', {{ page_type: 'reference_tool' }});
                                 f"Transformation Program State Focus Area Documents, across {plural(len(tp['subs']), 'subtopic')}. "
                                 f"Unofficial reference."),
                    h1=esc(tp["title"]), eyebrow=f"CMS topic {tp['id']} &middot; {esc(f['title'])}", lede=lede, body=body,
-                   crumbs=[(SHORT, ""), (f["title"], f["path"]), (tp["title"], None)], graph=graph, nav="activities",
-                   wide=True)
+                   crumbs=[(SHORT, ""), ("Matrix", "matrix/"), (f["title"], f["path"]), (tp["title"], None)], graph=graph,
+                   nav="matrix", wide=True)
 
     def sub_page(self, s, prev, nxt):
         m, cur = self.m, s["path"]
@@ -714,14 +720,15 @@ gtag('config', 'G-H2EB005NB5', {{ page_type: 'reference_tool' }});
     def tool(self, path, kind, h1, title, desc, nav=""):
         body = f"""
     <div id="tool" aria-live="polite"><p class="loading">Loading&hellip;</p></div>
-    <noscript><p class="empty">This tool needs JavaScript. Every state and subtopic also has its own page: <a href="{self.rel(path, 'states/')}">browse by state</a> or <a href="{self.rel(path, 'activities/')}">by activity</a>.</p></noscript>"""
+    <noscript><p class="empty">This tool needs JavaScript. Every state and subtopic also has its own page: <a href="{self.rel(path, '')}">browse by state</a> or <a href="{self.rel(path, 'activities/')}">by activity</a>.</p></noscript>"""
         self.write(path, title=title, description=desc, h1=h1, eyebrow=SHORT, body=body,
                    crumbs=[(SHORT, ""), (h1, None)], page_kind=kind, index=False, nav=nav)
 
     def build(self):
         m = self.m
         self.home()
-        self.states_index()
+        self.matrix_index()
+        self.states_redirect()
         for s in m.states:
             self.state_page(s)
         self.activities()

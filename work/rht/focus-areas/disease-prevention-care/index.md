@@ -4,7 +4,7 @@ CMS focus area 07
 
 5 CMS topics and 23 subtopics; CMS lists 50 states under at least one. Source: [CMS PDF](https://www.medicaid.gov/resources-for-states/rural-health/rhtp-resources/RHTP_Focus_Areas_07_Disease_Prevention_Care.pdf).
 
-## Topics by state
+## States by topic
 
 Subtopics listed1234+Blank: CMS does not list the state under that topic
 

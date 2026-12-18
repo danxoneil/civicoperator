@@ -8,7 +8,7 @@ CMS topic 01.04 · Population Health
 
 CMS's State Focus Area Documents list 25 states under Tribal Health & Engagement: Alaska, Arizona, California, Colorado, Connecticut, Idaho, Maine, Michigan, Minnesota, Montana, Nebraska, Nevada, New Mexico, North Carolina, North Dakota, Oklahoma, Oregon, Rhode Island, South Dakota, Texas, Utah, Virginia, Washington, Wisconsin and Wyoming.
 
-## Subtopics by state
+## States by subtopic
 
 ✓CMS lists the state under this subtopicBlank: not listed
 

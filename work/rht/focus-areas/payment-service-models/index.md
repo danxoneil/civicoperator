@@ -4,7 +4,7 @@ CMS focus area 03
 
 8 CMS topics and 35 subtopics; CMS lists 50 states under at least one. Source: [CMS PDF](https://www.medicaid.gov/resources-for-states/rural-health/rhtp-resources/RHTP_Focus_Areas_03_Payment_Service_Models.pdf).
 
-## Topics by state
+## States by topic
 
 Subtopics listed1234+Blank: CMS does not list the state under that topic
 

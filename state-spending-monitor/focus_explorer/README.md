@@ -22,18 +22,23 @@ All under `/work/rht/focus-areas/`. The section nav calls it "CMS Focus Areas".
 
 | URL | What it is |
 |---|---|
-| `/` | Home: the matrix, 50 states × CMS's 43 topics grouped under the 8 focus areas. A row opens the state page, a column the topic page, a cell the state page at that topic. |
-| `states/` | Tile map (states roughly where they sit on a map). |
+| `/` | Home: the state map (tile map, states roughly where they sit geographically), with each state's subtopic count. |
 | `states/<state>/` | Every listing for one state, by focus area › topic › subtopic. Anchors `#fa-FF`, `#t-FF-TT`, `#s-FF-TT-SS`. Links to compare. |
+| `states/` | Redirects to the home page (it was the state map before the map became the home page). |
+| `matrix/` | The 8 focus areas as boxes, each listing its topics with how many states CMS lists under each. |
+| `<focus-area>/` | Matrix: 50 states × that focus area's topics (number = subtopics listed), then its topics and subtopics. |
+| `<focus-area>/<topic>/` | Matrix: 50 states × that topic's subtopics (✓ = listed), then each subtopic's states. |
 | `activities/` | Table of contents: every subtopic with its state count. |
-| `<focus-area>/` | Topics in one focus area × states. |
-| `<focus-area>/<topic>/` | Subtopics in one topic × states, with each subtopic's states. |
 | `<focus-area>/<topic>/<subtopic>/` | CMS definition and every state's text; anchor `#<state>`. 176 of these. |
 | `about/` | Source, caveats, method. |
 | `search/?q=&state=` | Client-side full-text search (MiniSearch). noindex. |
 | `compare/?s=CO,IA,NV` | Two or three states side by side. noindex. |
 
-Browse bar on every page: Matrix · State · Activity, plus the search box.
+Browse bar on every page: State · Matrix · Activity, plus the search box.
+Matrices have states as rows and only a handful of columns, so they need no
+scroll box: the page scrolls and the header row sticks (on phones the table
+scrolls sideways with the state column pinned). There is deliberately no
+single 50 × 43 matrix; it needed a scroll window and was hard to read.
 Old single-page links (`#v=sub&key=…`, `#v=state&code=…`, etc.) redirect from
 the home page to the matching static page.
 

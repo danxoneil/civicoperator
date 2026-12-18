@@ -8,7 +8,7 @@ CMS topic 03.04 · Payment & Service Models
 
 CMS's State Focus Area Documents list 28 states under Certified Community Behavioral Health Clinics (CCBHCs): Alabama, Alaska, California, Colorado, Florida, Georgia, Hawaii, Illinois, Indiana, Kansas, Kentucky, Louisiana, Maine, Maryland, Michigan, Minnesota, Mississippi, Nebraska, New Hampshire, New Mexico, New York, North Carolina, North Dakota, Oklahoma, Oregon, South Dakota, Washington and Wisconsin.
 
-## Subtopics by state
+## States by subtopic
 
 ✓CMS lists the state under this subtopicBlank: not listed
 

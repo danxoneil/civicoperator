@@ -8,7 +8,7 @@ CMS topic 08.01 · Health Promotion
 
 CMS's State Focus Area Documents list 31 states under Healthy Eating and Farming: Alabama, Alaska, Arizona, Arkansas, Colorado, Connecticut, Delaware, Florida, Hawaii, Idaho, Indiana, Kentucky, Louisiana, Maine, Maryland, Massachusetts, Minnesota, Montana, Nebraska, New Hampshire, New Jersey, North Carolina, North Dakota, Ohio, Oklahoma, Oregon, Tennessee, Texas, Utah, Virginia and West Virginia.
 
-## Subtopics by state
+## States by subtopic
 
 ✓CMS lists the state under this subtopicBlank: not listed
 

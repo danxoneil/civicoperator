@@ -8,7 +8,7 @@ CMS topic 01.05 · Population Health
 
 CMS's State Focus Area Documents list 6 states under Veterans’ Health: Alabama, Michigan, Nebraska, Nevada, Texas and Wisconsin.
 
-## Subtopics by state
+## States by subtopic
 
 ✓CMS lists the state under this subtopicBlank: not listed
 

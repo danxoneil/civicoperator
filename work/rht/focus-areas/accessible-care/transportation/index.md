@@ -8,7 +8,7 @@ CMS topic 05.05 · Accessible Care
 
 CMS's State Focus Area Documents list 33 states under Transportation: Alabama, Alaska, Arkansas, California, Colorado, Delaware, Georgia, Idaho, Illinois, Iowa, Kansas, Kentucky, Louisiana, Maine, Michigan, Mississippi, Missouri, Nevada, New Hampshire, New Mexico, North Dakota, Oklahoma, Oregon, Pennsylvania, Rhode Island, South Dakota, Tennessee, Texas, Utah, Vermont, Washington, West Virginia and Wyoming.
 
-## Subtopics by state
+## States by subtopic
 
 ✓CMS lists the state under this subtopicBlank: not listed
 

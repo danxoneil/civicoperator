@@ -8,7 +8,7 @@ CMS topic 05.03 · Accessible Care
 
 CMS's State Focus Area Documents list 35 states under School-Based Programs: Alabama, Alaska, Arizona, Arkansas, California, Connecticut, Delaware, Georgia, Hawaii, Idaho, Illinois, Iowa, Kentucky, Louisiana, Maine, Maryland, Massachusetts, Michigan, Mississippi, Montana, Nevada, New Hampshire, New Mexico, New York, North Carolina, North Dakota, Ohio, Oklahoma, Oregon, Rhode Island, Tennessee, Utah, Washington, West Virginia and Wisconsin.
 
-## Subtopics by state
+## States by subtopic
 
 ✓CMS lists the state under this subtopicBlank: not listed
 

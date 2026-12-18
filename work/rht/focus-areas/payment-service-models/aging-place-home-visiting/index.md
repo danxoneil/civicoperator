@@ -8,7 +8,7 @@ CMS topic 03.01 · Payment & Service Models
 
 CMS's State Focus Area Documents list 18 states under Aging-in-Place/Home Visiting: Alaska, Connecticut, Delaware, Maine, Massachusetts, Michigan, Minnesota, Nebraska, New Hampshire, North Carolina, North Dakota, Oklahoma, Oregon, Pennsylvania, Rhode Island, Vermont, Washington and West Virginia.
 
-## Subtopics by state
+## States by subtopic
 
 ✓CMS lists the state under this subtopicBlank: not listed
 

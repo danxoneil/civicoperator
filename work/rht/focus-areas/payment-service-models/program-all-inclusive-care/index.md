@@ -8,7 +8,7 @@ CMS topic 03.08 · Payment & Service Models
 
 CMS's State Focus Area Documents list 9 states under Program of All-Inclusive Care for the Elderly (PACE): Connecticut, Kansas, Louisiana, Michigan, North Dakota, Oklahoma, Pennsylvania, Rhode Island and West Virginia.
 
-## Subtopics by state
+## States by subtopic
 
 ✓CMS lists the state under this subtopicBlank: not listed
 

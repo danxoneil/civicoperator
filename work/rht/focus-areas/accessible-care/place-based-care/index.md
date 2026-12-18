@@ -8,7 +8,7 @@ CMS topic 05.02 · Accessible Care
 
 CMS's State Focus Area Documents list 31 states under Place-Based Care: Alaska, Arizona, Arkansas, Colorado, Delaware, Florida, Hawaii, Idaho, Illinois, Iowa, Kentucky, Louisiana, Maine, Maryland, Massachusetts, Michigan, Minnesota, Nebraska, New Hampshire, New Mexico, North Carolina, Oregon, Rhode Island, South Carolina, Tennessee, Utah, Vermont, Virginia, West Virginia, Wisconsin and Wyoming.
 
-## Subtopics by state
+## States by subtopic
 
 ✓CMS lists the state under this subtopicBlank: not listed
 

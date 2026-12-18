@@ -8,7 +8,7 @@ CMS topic 03.07 · Payment & Service Models
 
 CMS's State Focus Area Documents list 38 states under Hub and Spoke Models of Care: Alabama, Alaska, Arizona, Arkansas, California, Connecticut, Delaware, Florida, Hawaii, Illinois, Indiana, Iowa, Kansas, Kentucky, Louisiana, Massachusetts, Michigan, Minnesota, Missouri, Montana, Nebraska, New Hampshire, New Jersey, New Mexico, New York, North Carolina, Ohio, Oklahoma, Oregon, Pennsylvania, Rhode Island, South Dakota, Tennessee, Vermont, Virginia, Washington, West Virginia and Wisconsin.
 
-## Subtopics by state
+## States by subtopic
 
 ✓CMS lists the state under this subtopicBlank: not listed
 
