@@ -204,35 +204,35 @@ mark { background: var(--mark); color: inherit; padding: 0 .08em; border-radius:
 .sw.ev-Procured, .matrix td.ev-Procured a { background: var(--ev-procured); color: #fff; }
 .sw.ev-Signaled, .matrix td.ev-Signaled a { background: var(--ev-signaled); color: #fff; }
 .sw.ev-None, .matrix td.ev-None a { background: var(--ev-none); color: #fff; }
-/* Matrices: states as rows, a handful of topic/subtopic columns. No scroll box:
-   the page scrolls and the header row sticks to the top of the window. */
-.mwrap { border: 1px solid var(--line); background: #fff; border-radius: 10px; width: fit-content; max-width: 100%; }
-table.matrix { border-collapse: separate; border-spacing: 0; font-size: .86rem; }
+/* Matrices: states as rows, a handful of topic/subtopic columns that share the
+   full page width. No scroll box anywhere: the page scrolls and the header row
+   sticks to the top of the window. */
+.mwrap { border: 1px solid var(--line); background: #fff; border-radius: 10px; }
+table.matrix { width: 100%; table-layout: fixed; border-collapse: separate; border-spacing: 0; font-size: .95rem; }
 .matrix th, .matrix td { border-bottom: 1px solid var(--line-soft); border-right: 1px solid var(--line-soft); }
 .matrix thead th { position: sticky; top: 0; background: #fff; z-index: 2; vertical-align: bottom; text-align: left;
-  padding: .6rem .6rem .5rem; border-bottom: 2px solid var(--line); }
+  padding: .8rem .8rem .7rem; border-bottom: 2px solid var(--line); }
 .matrix thead th:first-child { border-top-left-radius: 10px; }
-.matrix thead th.col { width: 8.5rem; min-width: 7rem; max-width: 10rem; }
 .matrix thead th.col a, .matrix thead th.col > span { display: block; text-decoration: none; color: var(--ink);
-  font-family: var(--head); font-weight: 600; font-size: .78rem; line-height: 1.25; }
+  font-family: var(--head); font-weight: 600; font-size: .9rem; line-height: 1.25; hyphens: auto; -webkit-hyphens: auto; }
 .matrix thead th.col a:hover { color: var(--teal-d); text-decoration: underline; }
-.matrix thead th.tot { width: 5rem; min-width: 5rem; }
-.matrix thead th.tot span { color: var(--warm); font-size: .66rem; letter-spacing: .05em; text-transform: uppercase; }
-.matrix th.row { position: sticky; left: 0; background: #fff; z-index: 1; text-align: left; padding: 0 .9rem;
-  white-space: nowrap; font-weight: 600; min-width: 10rem; }
+.matrix thead th.corner { width: 12rem; }
+.matrix thead th.tot { width: 6rem; }
+.matrix thead th.tot span { color: var(--warm); font-size: .7rem; letter-spacing: .05em; text-transform: uppercase; }
+.matrix th.row { background: #fff; text-align: left; padding: 0 1rem; font-weight: 600; }
 .matrix th.row a { color: var(--teal-d); text-decoration: none; }
 .matrix th.row a:hover { text-decoration: underline; }
-.matrix .corner { left: 0; z-index: 3 !important; font-family: var(--head); font-size: .68rem; letter-spacing: .05em;
-  text-transform: uppercase; color: var(--warm); }
-.matrix td { height: 2rem; padding: 3px; text-align: center; }
-.matrix td a { display: block; height: 100%; line-height: calc(2rem - 6px); border-radius: 5px; text-decoration: none;
-  font-weight: 700; font-size: .8rem; }
+.matrix .corner { font-family: var(--head); font-size: .72rem; letter-spacing: .05em; text-transform: uppercase; color: var(--warm); }
+.matrix td { height: 2.5rem; padding: 4px 6px; text-align: center; }
+.matrix td a { display: block; height: 100%; line-height: calc(2.5rem - 8px); border-radius: 6px; text-decoration: none;
+  font-weight: 700; font-size: .9rem; }
 .matrix td a:hover { filter: brightness(1.12); box-shadow: inset 0 0 0 2px var(--ink); }
 .matrix td a:focus-visible { outline-offset: -3px; }
 .matrix tbody tr:hover th.row, .matrix tbody tr:hover td:not([class]) { background: var(--cream); }
 .matrix tfoot th, .matrix tfoot td { background: var(--cream); font-weight: 700; font-variant-numeric: tabular-nums;
-  border-top: 2px solid var(--line); height: 2.2rem; }
-.matrix tfoot td { font-size: .8rem; color: var(--teal-d); text-align: center; }
+  border-top: 2px solid var(--line); height: 2.6rem; }
+.matrix tfoot th.row { padding: 0 1rem; }
+.matrix tfoot td { color: var(--teal-d); text-align: center; }
 .matrix td.tot { padding: 0 .5rem; color: var(--muted); font-variant-numeric: tabular-nums; }
 
 /* Matrix index: one box per focus area */
@@ -311,9 +311,17 @@ table.cmp { border-collapse: collapse; width: 100%; font-size: .9rem; }
   .stat .num { font-size: 1.2rem; }
   .toc { columns: 1; }
   .search { max-width: none; }
-  .mwrap { overflow-x: auto; }
-  .matrix thead th { position: static; }
-  .matrix th.row { min-width: 7rem; white-space: normal; padding: .3rem .6rem; }
+  table.matrix { font-size: .8rem; }
+  .matrix thead th { padding: .5rem .3rem; }
+  .matrix thead th.col { text-align: center; }
+  .matrix thead th.col a, .matrix thead th.col > span { font-size: .72rem; writing-mode: vertical-rl; transform: rotate(180deg);
+    max-height: 13rem; display: inline-block; text-align: left; hyphens: manual; }
+  .matrix thead th.corner { width: 6.5rem; }
+  .matrix thead th.tot { width: 3rem; }
+  .matrix thead th.tot span { font-size: .58rem; }
+  .matrix th.row, .matrix tfoot th.row { padding: .3rem .5rem; line-height: 1.2; }
+  .matrix td { padding: 3px 2px; height: 2.2rem; }
+  .matrix td a { line-height: calc(2.2rem - 6px); font-size: .76rem; }
 }
 @media (prefers-reduced-motion: reduce) { * { scroll-behavior: auto !important; } }
 @media print { .sitebar, .rht-subnav, .browse { display: none; } .ai { background: #fff; } .matrix thead th { position: static; } }

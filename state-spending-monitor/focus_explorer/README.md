@@ -35,9 +35,9 @@ All under `/work/rht/focus-areas/`. The section nav calls it "CMS Focus Areas".
 | `compare/?s=CO,IA,NV` | Two or three states side by side. noindex. |
 
 Browse bar on every page: State · Matrix · Activity, plus the search box.
-Matrices have states as rows and only a handful of columns, so they need no
-scroll box: the page scrolls and the header row sticks (on phones the table
-scrolls sideways with the state column pinned). There is deliberately no
+Matrices have states as rows and only a handful of columns that share the full
+page width, so they need no scroll box: the page scrolls and the header row
+sticks. On phones the column headings turn sideways so the table still fits. There is deliberately no
 single 50 × 43 matrix; it needed a scroll window and was hard to read.
 Old single-page links (`#v=sub&key=…`, `#v=state&code=…`, etc.) redirect from
 the home page to the matching static page.
