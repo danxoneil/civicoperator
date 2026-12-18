@@ -1,0 +1,121 @@
+RHTP State Focus Area Documents: parser validation report
+PDFs retrieved 2026-12-18; CMS as-of 2026-09-25
+
+Totals          expected    parsed
+focus_areas            8         8  OK
+topics                43        43  OK
+subtopics            176       176  OK
+entries             2328      2328  OK
+
+Per focus area
+  01 Population Health                topics  5  subtopics  21  entries  257
+  02 Workforce                        topics  5  subtopics  20  entries  327
+  03 Payment & Service Models         topics  8  subtopics  35  entries  376
+  04 Health System Innovation         topics  5  subtopics  22  entries  291
+  05 Accessible Care                  topics  5  subtopics  18  entries  250
+  06 Technology                       topics  7  subtopics  26  entries  391
+  07 Disease Prevention & Care        topics  5  subtopics  23  entries  287
+  08 Health Promotion                 topics  3  subtopics  11  entries  149
+
+Subtopics whose parsed count != printed (K states): 1 of 176
+  ('02.02.02', 'Grow-Your-Own / Local Pipeline Models', 14, 15)  ALLOWLISTED (CMS discrepancy)
+
+Spot checks
+  02.02.02 Grow-Your-Own / Local Pipeline Models: printed 14, parsed 15
+  02.03.01 New Rural Residency Program Establishment: printed 16, parsed 16
+  04.01.02 EMS Integration with Health Information Exchange (HIE), Telehealth & Data Systems: printed 13, parsed 13
+  05.01.02 Mobile Clinics & Vans for Primary, Preventive & Specialty Care: printed 30, parsed 30
+  05.01.03 Mobile Integrated Health (MIH) / Community Paramedicine: printed 10, parsed 10
+    states: Colorado, Iowa, Indiana, Maine, Michigan, New Hampshire, Nevada, South Dakota, Vermont, Washington
+  Connecticut entries: 47
+  05.01.02 is Mobile Clinics & Vans: True
+
+Titles that wrap across lines (rejoined)
+  01.01.02 Certified Community Behavioral Health Clinic (CCBHC) Implementation & Expansion
+  01.02.01 Doulas, Perinatal Community Health Workers (CHWs) & Community-Based Maternal Support
+  01.02.02 Maternity Care Desert Response & Labor and Delivery (L&D) Sustainability
+  01.02.03 Obstetric Workforce Development (Midwives, Obstetrics and Gynecology (OB/GYN), Family Medicine Obstetrics (FM-OB))
+  01.05.01 Veterans Affairs (VA)-Rural Provider Integration & Electronic Health Record (EHR) Coordination
+  01.05.02 Veterans' Behavioral Health & Certified Community Behavioral Health Clinic (CCBHC) Services
+  02.01.01 Community Health Worker (CHW) Medicaid Billing, Sustainability & Reimbursement
+  02.01.03 CHWs for Behavioral Health, Substance Use Disorder (SUD) & Upstream Drivers of Health
+  02.02.01 Area Health Education Center (AHEC) / Career and Technical Education (CTE) / Formal Partnership Programs
+  03.01.01 Community Paramedicine (CP) / Mobile Integrated Healthcare for Home-Based Care
+  03.02.01 Medicaid Alternative Payment Model (APM) / State Plan Amendments (SPAs) & Payment Methodology Updates
+  03.02.02 Multi-Payer Alignment / Dual-Eligible & Dual-Eligible Special Needs Plans (D-SNP) Models
+  03.02.03 Sector-Specific APMs (Behavioral Health, Emergency Medical Service (EMS), Dental, Maternal)
+  03.04.01 CCBHC Payment Reform & Value-Based Purchasing / Value-Based Payment (VBP) Integration
+  03.06.01 Community Paramedicine for Behavioral Health & Substance Use Disorder (SUD)
+  03.07.01 Behavioral Health & Medication-Assisted Treatment (MAT) Hub-and-Spoke Models
+  03.07.02 Emergency Medical Services (EMS) & Emergency Response Hub-and-Spoke Models
+  04.01.02 EMS Integration with Health Information Exchange (HIE), Telehealth & Data Systems
+  04.03.01 Achieving Healthcare Efficiency through Accountable Design (AHEAD) Model Alignment & Medicaid Demonstration Participation
+  04.03.02 Dual-Eligible Integration & Dual-Eligible Special Needs Plans (D-SNP) Models
+  05.03.02 School-Based Health Centers (SBHCs) — Physical, Preventive & Primary Care
+  05.05.01 Emergency Medical Services (EMS) Transport Coordination & Alternative Destination Models
+  06.02.03 Cybersecurity Embedded in Health IT / Electronic Health Record (EHR) Modernization Strategy
+  06.04.02 Fast Healthcare Interoperability Resources (FHIR) / Interoperability Standards & Technical Infrastructure
+  07.01.01 Cancer Prevention Embedded in Chronic Disease / Preventive Care Frameworks
+  07.04.02 Infectious Disease Comorbidities via Opioid Treatment Programs (OTP) / Substance Use Disorder (SUD) Programs
+  07.05.02 Primary Care Access Expansion & Federally Qualified Health Center (FQHC)/Rural Health Clinic (RHC) Growth
+  08.01.03 Food is Medicine: Produce Prescriptions, Food Pharmacies & Nutrition-Linked Clinical Programs
+  08.02.02 Physical Activity Integrated into Chronic Disease Prevention & Clinical Workflows
+  08.03.01 Closed-Loop Referral (CLR) Systems Connecting Clinical & Community Care
+  08.03.02 Community-Based Organization (CBO) Integration into Regional Health Networks
+
+TOC abbreviations accepted (TOC title -> body heading; body heading is canonical): 16
+  subtopic 'CHW Medicaid Billing, Sustainability & Reimbursement' -> 'Community Health Worker (CHW) Medicaid Billing, Sustainability & Reimbursement'
+  topic   'Rural Residency Programs & Rural GME' -> 'Rural Residency Programs & Rural Graduate Medical Education (GME)'
+  subtopic 'Community Paramedicine / Mobile Integrated Healthcare for Home-Based Care' -> 'Community Paramedicine (CP) / Mobile Integrated Healthcare for Home-Based Care'
+  subtopic 'Medicaid Alternative Payment Model (APM) / State Plan Amendments & Payment Methodology Updates' -> 'Medicaid Alternative Payment Model (APM) / State Plan Amendments (SPAs) & Payment Methodology Updates'
+  subtopic 'Sector-Specific APMs (Behavioral Health, EMS, Dental, Maternal)' -> 'Sector-Specific APMs (Behavioral Health, Emergency Medical Service (EMS), Dental, Maternal)'
+  topic   'CAH Innovation/REH Conversion' -> 'Critical Access Hospital (CAH) Innovation/Rural Emergency Hospital (REH) Conversion'
+  topic   'CCBHCs' -> 'Certified Community Behavioral Health Clinics (CCBHCs)'
+  topic   'Clinically Integrated Networks / Regionalized Care' -> 'Clinically Integrated Networks (CINs) / Regionalized Care'
+  subtopic 'Treat-in-Place / Treat-No-Transport Models' -> 'Treat-in-Place / Treat-No-Transport (TNT) Models'
+  topic   'PACE' -> 'Program of All-Inclusive Care for the Elderly (PACE)'
+  topic   'EMS Modernization' -> 'Emergency Medical Services (EMS) Modernization'
+  topic   'AI Tools' -> 'Artificial Intelligence (AI) Tools'
+  topic   'EHR Modernization' -> 'Electronic Health Record (EHR) Modernization'
+  topic   'HIE Connectivity & Data Sharing' -> 'Health Information Exchange (HIE) Connectivity & Data Sharing'
+  subtopic 'Primary Care Access Expansion & FQHC/Rural Health Clinic (RHC) Growth' -> 'Primary Care Access Expansion & Federally Qualified Health Center (FQHC)/Rural Health Clinic (RHC) Growth'
+  subtopic 'Closed-Loop Referral Systems Connecting Clinical & Community Care' -> 'Closed-Loop Referral (CLR) Systems Connecting Clinical & Community Care'
+
+States: 50  (AK, AL, AR, AZ, CA, CO, CT, DE, FL, GA, HI, IA, ID, IL, IN, KS, KY, LA, MA, MD, ME, MI, MN, MO, MS, MT, NC, ND, NE, NH, NJ, NM, NV, NY, OH, OK, OR, PA, RI, SC, SD, TN, TX, UT, VA, VT, WA, WI, WV, WY)
+Entries per state: AK 53, AL 46, AR 36, AZ 34, CA 28, CO 68, CT 47, DE 39, FL 40, GA 39, HI 38, IA 26, ID 62, IL 65, IN 57, KS 39, KY 59, LA 39, MA 39, MD 27, ME 51, MI 71, MN 77, MO 33, MS 34, MT 61, NC 79, ND 58, NE 74, NH 64, NJ 35, NM 37, NV 32, NY 36, OH 53, OK 46, OR 42, PA 30, RI 31, SC 37, SD 51, TN 75, TX 31, UT 67, VA 34, VT 36, WA 39, WI 36, WV 50, WY 47
+
+repeated_text (similarity >= 0.8): 145 entries in 77 pairs
+  of which repeat an earlier-keyed entry: 74
+
+Families used: 27 of 28 defined
+  Behavioral health                          entries  125  states 49
+  Maternal & child health                    entries  124  states 47
+  School-based care                          entries   37  states 35
+  Tribal & veterans health                   entries   41  states 26
+  Community health workers & navigation      entries   76  states 44
+  Workforce pipeline & training              entries  122  states 50
+  Residency & GME                            entries   55  states 41
+  Workforce incentives                       entries   74  states 49
+  Value-based payment & Medicaid             entries  116  states 42
+  Aging in place & PACE                      entries   35  states 20
+  Hospital stability & right-sizing          entries  202  states 49
+  Regional networks & hubs                   entries  148  states 50
+  Mobile health & community paramedicine     entries  163  states 49
+  EMS & transportation                       entries  116  states 49
+  Telehealth & remote monitoring             entries  124  states 50
+  EHR, HIE & data                            entries  140  states 49
+  AI & tech innovation funds                 entries  103  states 41
+  Cybersecurity                              entries   49  states 35
+  Patient engagement & digital access        entries   39  states 39
+  Pharmacy                                   entries   26  states 20
+  Primary care & chronic disease             entries  175  states 50
+  Cancer                                     entries   31  states 19
+  Dental                                     entries   42  states 35
+  Infectious disease                         entries   16  states 10
+  Food & nutrition                           entries   39  states 31
+  Physical activity                          entries   41  states 33
+  Upstream drivers & social care             entries   69  states 46
+  Program administration & evaluation        entries    0  states  0
+family_primary true: 1058
+
+ERRORS: 0

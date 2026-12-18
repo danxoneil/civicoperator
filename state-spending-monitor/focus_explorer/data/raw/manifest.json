@@ -1,0 +1,63 @@
+{
+  "source_index": "https://www.medicaid.gov/resources-for-states/rural-health/state-data-maps/state-focus-area-documents",
+  "retrieved": "2026-12-18",
+  "cms_as_of": "2026-09-25",
+  "files": [
+    {
+      "file": "RHTP_Focus_Areas_01_Population_Health.pdf",
+      "url": "https://www.medicaid.gov/resources-for-states/rural-health/rhtp-resources/RHTP_Focus_Areas_01_Population_Health.pdf",
+      "size": 555192,
+      "last_modified": "Wed, 09 Dec 2026 19:51:51 GMT",
+      "sha256": "f85fe3e95d661854a8e2a4cd6cddef2923397c6f3c95796dca9c23dd27e60f6b"
+    },
+    {
+      "file": "RHTP_Focus_Areas_02_Workforce.pdf",
+      "url": "https://www.medicaid.gov/resources-for-states/rural-health/rhtp-resources/RHTP_Focus_Areas_02_Workforce.pdf",
+      "size": 1363326,
+      "last_modified": "Wed, 09 Dec 2026 19:52:27 GMT",
+      "sha256": "0beb5d78e736aae70d17ceede0f5330d614647dc369e6a181eb387f0e2a30500"
+    },
+    {
+      "file": "RHTP_Focus_Areas_03_Payment_Service_Models.pdf",
+      "url": "https://www.medicaid.gov/resources-for-states/rural-health/rhtp-resources/RHTP_Focus_Areas_03_Payment_Service_Models.pdf",
+      "size": 1626173,
+      "last_modified": "Wed, 09 Dec 2026 19:53:50 GMT",
+      "sha256": "ebc7a77c32de95f5557ba2455ee2518af2e1badae9385944000e32a0121e70a9"
+    },
+    {
+      "file": "RHTP_Focus_Areas_04_Health_System_Innovation.pdf",
+      "url": "https://www.medicaid.gov/resources-for-states/rural-health/rhtp-resources/RHTP_Focus_Areas_04_Health_System_Innovation.pdf",
+      "size": 1268531,
+      "last_modified": "Wed, 09 Dec 2026 19:54:34 GMT",
+      "sha256": "12acedcebf732a795fef428ff0e09608f70a7d0ad0f0b6e5db519e5805a11820"
+    },
+    {
+      "file": "RHTP_Focus_Areas_05_Accessible_Care.pdf",
+      "url": "https://www.medicaid.gov/resources-for-states/rural-health/rhtp-resources/RHTP_Focus_Areas_05_Accessible_Care.pdf",
+      "size": 326562,
+      "last_modified": "Wed, 09 Dec 2026 19:55:21 GMT",
+      "sha256": "0c121689445e3c6dfa2a14a6aba7e8c1c53a8f1b00566c9d62392641b45d3fb0"
+    },
+    {
+      "file": "RHTP_Focus_Areas_06_Technology.pdf",
+      "url": "https://www.medicaid.gov/resources-for-states/rural-health/rhtp-resources/RHTP_Focus_Areas_06_Technology.pdf",
+      "size": 1421109,
+      "last_modified": "Wed, 09 Dec 2026 19:56:34 GMT",
+      "sha256": "e29cd21d2df2947228de8520c40c36acf71d406c2436d9f4ae161dfe6e1ebd26"
+    },
+    {
+      "file": "RHTP_Focus_Areas_07_Disease_Prevention_Care.pdf",
+      "url": "https://www.medicaid.gov/resources-for-states/rural-health/rhtp-resources/RHTP_Focus_Areas_07_Disease_Prevention_Care.pdf",
+      "size": 1065310,
+      "last_modified": "Wed, 09 Dec 2026 19:57:05 GMT",
+      "sha256": "520ff406ef4827f11e6dc884f10d3a89c290b4c285c30e1e8f83014d61834a6f"
+    },
+    {
+      "file": "RHTP_Focus_Areas_08_Health_Promotion.pdf",
+      "url": "https://www.medicaid.gov/resources-for-states/rural-health/rhtp-resources/RHTP_Focus_Areas_08_Health_Promotion.pdf",
+      "size": 713418,
+      "last_modified": "Wed, 09 Dec 2026 19:57:50 GMT",
+      "sha256": "0c89300673543429eab1281d5124e4b3d9ee28350b66357e2e6377f2ab6fef94"
+    }
+  ]
+}

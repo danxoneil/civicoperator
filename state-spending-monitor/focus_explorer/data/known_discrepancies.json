@@ -1,0 +1,14 @@
+{
+  "_note": "Subtopics where CMS's printed \"(K states)\" disagrees with the states CMS actually lists. scripts/parse.py fails on any mismatch NOT listed here, and also fails if a listed one stops occurring (so this file can't go stale silently). Add an entry only after checking the PDF page by hand.",
+  "count_mismatches": [
+    {
+      "key": "02.02.02",
+      "title": "Grow-Your-Own / Local Pipeline Models",
+      "printed": 14,
+      "listed": 15,
+      "pdf_pages": "14-15",
+      "checked": "2026-12-18",
+      "note": "Heading prints (14 states); CMS lists 15: AK, CA, CO, DE, ID, MT, ND, NE, NM, NV, OR, RI, TX, UT, WV. All 15 are kept."
+    }
+  ]
+}

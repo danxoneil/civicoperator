@@ -1,0 +1,6 @@
+dist-dev/
+dev/
+# Paid-tier tracker evidence: never commit an overlay to this public repo.
+data/overlay.json
+__pycache__/
+.pytest_cache/

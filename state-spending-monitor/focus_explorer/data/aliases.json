@@ -1,0 +1,20 @@
+{
+  "_note": "Synonym groups for search. A query term matching any phrase in a group is expanded to every phrase in that group. Matching is case-insensitive. Edit freely; the explorer reads this file at load time.",
+  "groups": [
+    ["MIH", "mobile integrated health", "mobile integrated healthcare", "community paramedicine", "CP"],
+    ["TNT", "treat-no-transport", "treat no transport", "treat-in-place", "treat in place"],
+    ["RPM", "remote patient monitoring", "remote monitoring"],
+    ["HIE", "health information exchange"],
+    ["CHW", "CHWs", "community health worker", "community health workers"],
+    ["CAH", "CAHs", "critical access hospital", "critical access hospitals"],
+    ["REH", "rural emergency hospital", "rural emergency hospitals"],
+    ["PACE", "Program of All-Inclusive Care for the Elderly"],
+    ["CCBHC", "CCBHCs", "certified community behavioral health clinic", "certified community behavioral health clinics"],
+    ["NEMT", "non-emergency medical transportation", "non-emergency medical transport"],
+    ["SBHC", "SBHCs", "school-based health center", "school-based health centers"],
+    ["GME", "graduate medical education", "residency", "residencies", "residency program"],
+    ["MOUD", "MAT", "OTP", "OTPs", "medications for opioid use disorder", "medication-assisted treatment", "opioid treatment program", "opioid treatment programs"],
+    ["AI", "artificial intelligence"],
+    ["EHR", "EMR", "electronic health record", "electronic health records", "electronic medical record"]
+  ]
+}

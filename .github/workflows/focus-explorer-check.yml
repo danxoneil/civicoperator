@@ -1,0 +1,43 @@
+name: Check RHTP Focus Area Explorer
+
+# The explorer at /work/rht/focus-areas/ is served straight from main by
+# GitHub Pages, like the rest of civicoperator.com, so this workflow only
+# checks; it never deploys or commits. It re-parses the committed CMS PDFs
+# (failing on any validation error), confirms the committed data/ and the
+# committed public folder match a fresh parse and build, and runs the tests.
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "state-spending-monitor/focus_explorer/**"
+      - "work/rht/focus-areas/**"
+      - ".github/workflows/focus-explorer-check.yml"
+  pull_request:
+    paths:
+      - "state-spending-monitor/focus_explorer/**"
+      - "work/rht/focus-areas/**"
+      - ".github/workflows/focus-explorer-check.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-24.04
+    defaults:
+      run:
+        working-directory: state-spending-monitor/focus_explorer
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Parse PDFs (fails on any validation error)
+        run: python scripts/parse.py
+      - name: Committed data matches a fresh parse
+        run: git diff --exit-code -- data/
+      - name: Tests (incl. committed public folder == fresh build, no overlay)
+        run: python -m pytest tests -q

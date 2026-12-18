@@ -1,0 +1,6 @@
+# Generated data is written with LF by scripts/parse.py on every OS; keep it
+# LF in checkouts too so CI can compare a fresh parse byte-for-byte.
+data/*.json text eol=lf
+data/*.csv text eol=lf
+data/*.txt text eol=lf
+data/raw/*.pdf binary
