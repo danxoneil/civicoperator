@@ -2,13 +2,13 @@ CMS topic 04.05 · Health System Innovation
 
 # Pharmacy Innovation
 
-3 subtopics in CMS focus area [Health System Innovation](../../health-system-innovation/); 20 states listed under at least one.
+CMS lists 20 states under the 3 subtopics of Pharmacy Innovation, a topic in focus area [Health System Innovation](../../health-system-innovation/). In the matrix below each row is a state and each column a subtopic; ✓ means CMS lists the state.
 
 ## Which states plan Pharmacy Innovation work under the Rural Health Transformation Program?
 
 CMS's State Focus Area Documents list 20 states under Pharmacy Innovation: Alaska, Florida, Idaho, Indiana, Iowa, Kentucky, Massachusetts, Minnesota, Montana, Nebraska, New Hampshire, New Jersey, North Dakota, Ohio, Oklahoma, Oregon, Texas, Utah, Vermont and Wisconsin.
 
-## States by subtopic
+## Which states CMS lists under each Pharmacy Innovation subtopic
 
 ✓CMS lists the state under this subtopicBlank: not listed
 

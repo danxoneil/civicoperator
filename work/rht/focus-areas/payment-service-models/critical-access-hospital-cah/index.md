@@ -2,13 +2,13 @@ CMS topic 03.03 · Payment & Service Models
 
 # Critical Access Hospital (CAH) Innovation/Rural Emergency Hospital (REH) Conversion
 
-5 subtopics in CMS focus area [Payment & Service Models](../../payment-service-models/); 31 states listed under at least one.
+CMS lists 31 states under the 5 subtopics of Critical Access Hospital (CAH) Innovation/Rural Emergency Hospital (REH) Conversion, a topic in focus area [Payment & Service Models](../../payment-service-models/). In the matrix below each row is a state and each column a subtopic; ✓ means CMS lists the state.
 
 ## Which states plan Critical Access Hospital (CAH) Innovation/Rural Emergency Hospital (REH) Conversion work under the Rural Health Transformation Program?
 
 CMS's State Focus Area Documents list 31 states under Critical Access Hospital (CAH) Innovation/Rural Emergency Hospital (REH) Conversion: Alabama, Alaska, Arkansas, Colorado, Georgia, Hawaii, Idaho, Illinois, Indiana, Kansas, Louisiana, Maine, Massachusetts, Michigan, Minnesota, Mississippi, Missouri, Montana, Nebraska, Nevada, New Hampshire, North Carolina, North Dakota, Ohio, Oklahoma, Oregon, South Carolina, South Dakota, Tennessee, Washington and Wyoming.
 
-## States by subtopic
+## Which states CMS lists under each Critical Access Hospital (CAH) Innovation/Rural Emergency Hospital (REH) Conversion subtopic
 
 ✓CMS lists the state under this subtopicBlank: not listed
 

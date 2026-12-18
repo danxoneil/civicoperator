@@ -2,13 +2,13 @@ CMS topic 06.05 · Technology
 
 # Patient Engagement Platforms
 
-2 subtopics in CMS focus area [Technology](../../technology/); 39 states listed under at least one.
+CMS lists 39 states under the 2 subtopics of Patient Engagement Platforms, a topic in focus area [Technology](../../technology/). In the matrix below each row is a state and each column a subtopic; ✓ means CMS lists the state.
 
 ## Which states plan Patient Engagement Platforms work under the Rural Health Transformation Program?
 
 CMS's State Focus Area Documents list 39 states under Patient Engagement Platforms: Alaska, Arkansas, California, Colorado, Connecticut, Delaware, Florida, Georgia, Hawaii, Idaho, Illinois, Kansas, Kentucky, Louisiana, Maine, Massachusetts, Michigan, Mississippi, Montana, Nebraska, Nevada, New Hampshire, New Jersey, New Mexico, North Carolina, North Dakota, Ohio, Oklahoma, Oregon, Pennsylvania, South Carolina, South Dakota, Tennessee, Texas, Utah, Virginia, Washington, West Virginia and Wisconsin.
 
-## States by subtopic
+## Which states CMS lists under each Patient Engagement Platforms subtopic
 
 ✓CMS lists the state under this subtopicBlank: not listed
 

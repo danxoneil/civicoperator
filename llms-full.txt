@@ -1033,7 +1033,7 @@ Source: https://www.civicoperator.com/work/rht/focus-areas/
 
 # CMS Rural Health Transformation Program State Focus Area Explorer Unofficial
 
-CMS's eight **State Focus Area Documents** list what every state planned for Budget Period 1 of the Rural Health Transformation Program, sorted into focus areas, topics and subtopics. This explorer puts them in one place: browse by state, by focus area or by activity, and read each state's CMS text word for word, linked to its page in the source PDF.
+[CMS's eight **State Focus Area Documents**](https://www.medicaid.gov/resources-for-states/rural-health/state-data-maps/state-focus-area-documents) list what every state planned for Budget Period 1 of the Rural Health Transformation Program, sorted into focus areas, topics and subtopics. This explorer puts them in one place: browse by state, by focus area or by activity, and read each state's CMS text word for word, linked to its page in the source PDF.
 
 2,328
 
@@ -1215,9 +1215,9 @@ CMS focus area 05
 
 # Accessible Care
 
-5 CMS topics and 18 subtopics; CMS lists 50 states under at least one. Source: [CMS PDF](https://www.medicaid.gov/resources-for-states/rural-health/rhtp-resources/RHTP_Focus_Areas_05_Accessible_Care.pdf).
+CMS lists 50 states under its 5 topics in Accessible Care. Each row below is a state and each column one of those topics; the number is how many of the topic's subtopics (18 in all) list the state. Source: [CMS PDF](https://www.medicaid.gov/resources-for-states/rural-health/rhtp-resources/RHTP_Focus_Areas_05_Accessible_Care.pdf).
 
-## States by topic
+## Which states CMS lists under each Accessible Care topic
 
 Subtopics listed1234+Blank: CMS does not list the state under that topic
 
@@ -1271,13 +1271,13 @@ CMS topic 05.01 · Accessible Care
 
 # Mobile Health
 
-4 subtopics in CMS focus area [Accessible Care](../../accessible-care/); 47 states listed under at least one.
+CMS lists 47 states under the 4 subtopics of Mobile Health, a topic in focus area [Accessible Care](../../accessible-care/). In the matrix below each row is a state and each column a subtopic; ✓ means CMS lists the state.
 
 ## Which states plan Mobile Health work under the Rural Health Transformation Program?
 
 CMS's State Focus Area Documents list 47 states under Mobile Health: Alabama, Alaska, Arizona, Arkansas, California, Colorado, Connecticut, Delaware, Florida, Georgia, Idaho, Illinois, Indiana, Iowa, Kansas, Kentucky, Louisiana, Maine, Maryland, Massachusetts, Michigan, Minnesota, Mississippi, Missouri, Montana, Nebraska, Nevada, New Hampshire, New Jersey, New Mexico, North Carolina, North Dakota, Ohio, Oklahoma, Oregon, Pennsylvania, Rhode Island, South Carolina, South Dakota, Tennessee, Texas, Utah, Vermont, Virginia, Washington, West Virginia and Wisconsin.
 
-## States by subtopic
+## Which states CMS lists under each Mobile Health subtopic
 
 ✓CMS lists the state under this subtopicBlank: not listed
 
@@ -1796,13 +1796,13 @@ CMS topic 05.02 · Accessible Care
 
 # Place-Based Care
 
-4 subtopics in CMS focus area [Accessible Care](../../accessible-care/); 31 states listed under at least one.
+CMS lists 31 states under the 4 subtopics of Place-Based Care, a topic in focus area [Accessible Care](../../accessible-care/). In the matrix below each row is a state and each column a subtopic; ✓ means CMS lists the state.
 
 ## Which states plan Place-Based Care work under the Rural Health Transformation Program?
 
 CMS's State Focus Area Documents list 31 states under Place-Based Care: Alaska, Arizona, Arkansas, Colorado, Delaware, Florida, Hawaii, Idaho, Illinois, Iowa, Kentucky, Louisiana, Maine, Maryland, Massachusetts, Michigan, Minnesota, Nebraska, New Hampshire, New Mexico, North Carolina, Oregon, Rhode Island, South Carolina, Tennessee, Utah, Vermont, Virginia, West Virginia, Wisconsin and Wyoming.
 
-## States by subtopic
+## Which states CMS lists under each Place-Based Care subtopic
 
 ✓CMS lists the state under this subtopicBlank: not listed
 
@@ -2225,13 +2225,13 @@ CMS topic 05.03 · Accessible Care
 
 # School-Based Programs
 
-3 subtopics in CMS focus area [Accessible Care](../../accessible-care/); 35 states listed under at least one.
+CMS lists 35 states under the 3 subtopics of School-Based Programs, a topic in focus area [Accessible Care](../../accessible-care/). In the matrix below each row is a state and each column a subtopic; ✓ means CMS lists the state.
 
 ## Which states plan School-Based Programs work under the Rural Health Transformation Program?
 
 CMS's State Focus Area Documents list 35 states under School-Based Programs: Alabama, Alaska, Arizona, Arkansas, California, Connecticut, Delaware, Georgia, Hawaii, Idaho, Illinois, Iowa, Kentucky, Louisiana, Maine, Maryland, Massachusetts, Michigan, Mississippi, Montana, Nevada, New Hampshire, New Mexico, New York, North Carolina, North Dakota, Ohio, Oklahoma, Oregon, Rhode Island, Tennessee, Utah, Washington, West Virginia and Wisconsin.
 
-## States by subtopic
+## Which states CMS lists under each School-Based Programs subtopic
 
 ✓CMS lists the state under this subtopicBlank: not listed
 
@@ -2573,13 +2573,13 @@ CMS topic 05.04 · Accessible Care
 
 # Telehealth / eConsults
 
-3 subtopics in CMS focus area [Accessible Care](../../accessible-care/); 49 states listed under at least one.
+CMS lists 49 states under the 3 subtopics of Telehealth / eConsults, a topic in focus area [Accessible Care](../../accessible-care/). In the matrix below each row is a state and each column a subtopic; ✓ means CMS lists the state.
 
 ## Which states plan Telehealth / eConsults work under the Rural Health Transformation Program?
 
 CMS's State Focus Area Documents list 49 states under Telehealth / eConsults: Alabama, Alaska, Arizona, Arkansas, California, Colorado, Connecticut, Delaware, Florida, Georgia, Hawaii, Idaho, Illinois, Indiana, Iowa, Kansas, Kentucky, Louisiana, Maine, Maryland, Massachusetts, Michigan, Minnesota, Mississippi, Missouri, Montana, Nebraska, Nevada, New Hampshire, New Jersey, New Mexico, New York, North Carolina, North Dakota, Ohio, Oklahoma, Oregon, Pennsylvania, South Carolina, South Dakota, Tennessee, Texas, Utah, Vermont, Virginia, Washington, West Virginia, Wisconsin and Wyoming.
 
-## States by subtopic
+## Which states CMS lists under each Telehealth / eConsults subtopic
 
 ✓CMS lists the state under this subtopicBlank: not listed
 
@@ -3083,13 +3083,13 @@ CMS topic 05.05 · Accessible Care
 
 # Transportation
 
-4 subtopics in CMS focus area [Accessible Care](../../accessible-care/); 33 states listed under at least one.
+CMS lists 33 states under the 4 subtopics of Transportation, a topic in focus area [Accessible Care](../../accessible-care/). In the matrix below each row is a state and each column a subtopic; ✓ means CMS lists the state.
 
 ## Which states plan Transportation work under the Rural Health Transformation Program?
 
 CMS's State Focus Area Documents list 33 states under Transportation: Alabama, Alaska, Arkansas, California, Colorado, Delaware, Georgia, Idaho, Illinois, Iowa, Kansas, Kentucky, Louisiana, Maine, Michigan, Mississippi, Missouri, Nevada, New Hampshire, New Mexico, North Dakota, Oklahoma, Oregon, Pennsylvania, Rhode Island, South Dakota, Tennessee, Texas, Utah, Vermont, Washington, West Virginia and Wyoming.
 
-## States by subtopic
+## Which states CMS lists under each Transportation subtopic
 
 ✓CMS lists the state under this subtopicBlank: not listed
 
@@ -3838,9 +3838,9 @@ CMS focus area 07
 
 # Disease Prevention & Care
 
-5 CMS topics and 23 subtopics; CMS lists 50 states under at least one. Source: [CMS PDF](https://www.medicaid.gov/resources-for-states/rural-health/rhtp-resources/RHTP_Focus_Areas_07_Disease_Prevention_Care.pdf).
+CMS lists 50 states under its 5 topics in Disease Prevention & Care. Each row below is a state and each column one of those topics; the number is how many of the topic's subtopics (23 in all) list the state. Source: [CMS PDF](https://www.medicaid.gov/resources-for-states/rural-health/rhtp-resources/RHTP_Focus_Areas_07_Disease_Prevention_Care.pdf).
 
-## States by topic
+## Which states CMS lists under each Disease Prevention & Care topic
 
 Subtopics listed1234+Blank: CMS does not list the state under that topic
 
@@ -3899,13 +3899,13 @@ CMS topic 07.01 · Disease Prevention & Care
 
 # Cancer Prevention & Treatment
 
-5 subtopics in CMS focus area [Disease Prevention & Care](../../disease-prevention-care/); 23 states listed under at least one.
+CMS lists 23 states under the 5 subtopics of Cancer Prevention & Treatment, a topic in focus area [Disease Prevention & Care](../../disease-prevention-care/). In the matrix below each row is a state and each column a subtopic; ✓ means CMS lists the state.
 
 ## Which states plan Cancer Prevention & Treatment work under the Rural Health Transformation Program?
 
 CMS's State Focus Area Documents list 23 states under Cancer Prevention & Treatment: Alabama, Alaska, Arizona, Delaware, Florida, Hawaii, Idaho, Indiana, Iowa, Kansas, Louisiana, Minnesota, Nevada, New Jersey, New Mexico, New York, North Carolina, North Dakota, Oklahoma, Pennsylvania, Rhode Island, South Dakota and Utah.
 
-## States by subtopic
+## Which states CMS lists under each Cancer Prevention & Treatment subtopic
 
 ✓CMS lists the state under this subtopicBlank: not listed
 
@@ -4331,13 +4331,13 @@ CMS topic 07.02 · Disease Prevention & Care
 
 # Chronic Disease
 
-5 subtopics in CMS focus area [Disease Prevention & Care](../../disease-prevention-care/); 50 states listed under at least one.
+CMS lists 50 states under the 5 subtopics of Chronic Disease, a topic in focus area [Disease Prevention & Care](../../disease-prevention-care/). In the matrix below each row is a state and each column a subtopic; ✓ means CMS lists the state.
 
 ## Which states plan Chronic Disease work under the Rural Health Transformation Program?
 
 CMS's State Focus Area Documents list 50 states under Chronic Disease: Alabama, Alaska, Arizona, Arkansas, California, Colorado, Connecticut, Delaware, Florida, Georgia, Hawaii, Idaho, Illinois, Indiana, Iowa, Kansas, Kentucky, Louisiana, Maine, Maryland, Massachusetts, Michigan, Minnesota, Mississippi, Missouri, Montana, Nebraska, Nevada, New Hampshire, New Jersey, New Mexico, New York, North Carolina, North Dakota, Ohio, Oklahoma, Oregon, Pennsylvania, Rhode Island, South Carolina, South Dakota, Tennessee, Texas, Utah, Vermont, Virginia, Washington, West Virginia, Wisconsin and Wyoming.
 
-## States by subtopic
+## Which states CMS lists under each Chronic Disease subtopic
 
 ✓CMS lists the state under this subtopicBlank: not listed
 
@@ -5177,13 +5177,13 @@ CMS topic 07.03 · Disease Prevention & Care
 
 # Dental Care
 
-4 subtopics in CMS focus area [Disease Prevention & Care](../../disease-prevention-care/); 42 states listed under at least one.
+CMS lists 42 states under the 4 subtopics of Dental Care, a topic in focus area [Disease Prevention & Care](../../disease-prevention-care/). In the matrix below each row is a state and each column a subtopic; ✓ means CMS lists the state.
 
 ## Which states plan Dental Care work under the Rural Health Transformation Program?
 
 CMS's State Focus Area Documents list 42 states under Dental Care: Alabama, Alaska, Arizona, Arkansas, California, Colorado, Connecticut, Delaware, Florida, Georgia, Hawaii, Idaho, Indiana, Iowa, Kansas, Kentucky, Maine, Maryland, Massachusetts, Michigan, Minnesota, Mississippi, Missouri, Montana, Nebraska, New Hampshire, New Mexico, New York, North Carolina, North Dakota, Ohio, Oklahoma, Oregon, Pennsylvania, Rhode Island, Tennessee, Utah, Vermont, Virginia, Washington, Wisconsin and Wyoming.
 
-## States by subtopic
+## Which states CMS lists under each Dental Care subtopic
 
 ✓CMS lists the state under this subtopicBlank: not listed
 
@@ -5672,13 +5672,13 @@ CMS topic 07.04 · Disease Prevention & Care
 
 # Infectious Disease
 
-5 subtopics in CMS focus area [Disease Prevention & Care](../../disease-prevention-care/); 10 states listed under at least one.
+CMS lists 10 states under the 5 subtopics of Infectious Disease, a topic in focus area [Disease Prevention & Care](../../disease-prevention-care/). In the matrix below each row is a state and each column a subtopic; ✓ means CMS lists the state.
 
 ## Which states plan Infectious Disease work under the Rural Health Transformation Program?
 
 CMS's State Focus Area Documents list 10 states under Infectious Disease: Alaska, Arizona, Delaware, Hawaii, Montana, Nebraska, New Jersey, North Dakota, Tennessee and Washington.
 
-## States by subtopic
+## Which states CMS lists under each Infectious Disease subtopic
 
 ✓CMS lists the state under this subtopicBlank: not listed
 
@@ -5960,13 +5960,13 @@ CMS topic 07.05 · Disease Prevention & Care
 
 # Primary Care
 
-4 subtopics in CMS focus area [Disease Prevention & Care](../../disease-prevention-care/); 49 states listed under at least one.
+CMS lists 49 states under the 4 subtopics of Primary Care, a topic in focus area [Disease Prevention & Care](../../disease-prevention-care/). In the matrix below each row is a state and each column a subtopic; ✓ means CMS lists the state.
 
 ## Which states plan Primary Care work under the Rural Health Transformation Program?
 
 CMS's State Focus Area Documents list 49 states under Primary Care: Alabama, Alaska, Arizona, Arkansas, California, Colorado, Connecticut, Delaware, Florida, Georgia, Hawaii, Idaho, Illinois, Indiana, Iowa, Kansas, Louisiana, Maine, Maryland, Massachusetts, Michigan, Minnesota, Mississippi, Missouri, Montana, Nebraska, Nevada, New Hampshire, New Jersey, New Mexico, New York, North Carolina, North Dakota, Ohio, Oklahoma, Oregon, Pennsylvania, Rhode Island, South Carolina, South Dakota, Tennessee, Texas, Utah, Vermont, Virginia, Washington, West Virginia, Wisconsin and Wyoming.
 
-## States by subtopic
+## Which states CMS lists under each Primary Care subtopic
 
 ✓CMS lists the state under this subtopicBlank: not listed
 
@@ -6515,9 +6515,9 @@ CMS focus area 08
 
 # Health Promotion
 
-3 CMS topics and 11 subtopics; CMS lists 50 states under at least one. Source: [CMS PDF](https://www.medicaid.gov/resources-for-states/rural-health/rhtp-resources/RHTP_Focus_Areas_08_Health_Promotion.pdf).
+CMS lists 50 states under its 3 topics in Health Promotion. Each row below is a state and each column one of those topics; the number is how many of the topic's subtopics (11 in all) list the state. Source: [CMS PDF](https://www.medicaid.gov/resources-for-states/rural-health/rhtp-resources/RHTP_Focus_Areas_08_Health_Promotion.pdf).
 
-## States by topic
+## Which states CMS lists under each Health Promotion topic
 
 Subtopics listed1234+Blank: CMS does not list the state under that topic
 
@@ -6558,13 +6558,13 @@ CMS topic 08.01 · Health Promotion
 
 # Healthy Eating and Farming
 
-3 subtopics in CMS focus area [Health Promotion](../../health-promotion/); 31 states listed under at least one.
+CMS lists 31 states under the 3 subtopics of Healthy Eating and Farming, a topic in focus area [Health Promotion](../../health-promotion/). In the matrix below each row is a state and each column a subtopic; ✓ means CMS lists the state.
 
 ## Which states plan Healthy Eating and Farming work under the Rural Health Transformation Program?
 
 CMS's State Focus Area Documents list 31 states under Healthy Eating and Farming: Alabama, Alaska, Arizona, Arkansas, Colorado, Connecticut, Delaware, Florida, Hawaii, Idaho, Indiana, Kentucky, Louisiana, Maine, Maryland, Massachusetts, Minnesota, Montana, Nebraska, New Hampshire, New Jersey, North Carolina, North Dakota, Ohio, Oklahoma, Oregon, Tennessee, Texas, Utah, Virginia and West Virginia.
 
-## States by subtopic
+## Which states CMS lists under each Healthy Eating and Farming subtopic
 
 ✓CMS lists the state under this subtopicBlank: not listed
 
@@ -6918,13 +6918,13 @@ CMS topic 08.02 · Health Promotion
 
 # Physical Activity
 
-3 subtopics in CMS focus area [Health Promotion](../../health-promotion/); 33 states listed under at least one.
+CMS lists 33 states under the 3 subtopics of Physical Activity, a topic in focus area [Health Promotion](../../health-promotion/). In the matrix below each row is a state and each column a subtopic; ✓ means CMS lists the state.
 
 ## Which states plan Physical Activity work under the Rural Health Transformation Program?
 
 CMS's State Focus Area Documents list 33 states under Physical Activity: Alabama, Alaska, Arizona, Arkansas, Connecticut, Delaware, Hawaii, Illinois, Indiana, Kansas, Kentucky, Louisiana, Michigan, Minnesota, Mississippi, Nebraska, Nevada, New Hampshire, New Jersey, New Mexico, North Carolina, North Dakota, Ohio, Oklahoma, Oregon, Pennsylvania, South Carolina, Tennessee, Texas, Utah, Virginia, West Virginia and Wyoming.
 
-## States by subtopic
+## Which states CMS lists under each Physical Activity subtopic
 
 ✓CMS lists the state under this subtopicBlank: not listed
 
@@ -7290,13 +7290,13 @@ CMS topic 08.03 · Health Promotion
 
 # Upstream Drivers of Health
 
-5 subtopics in CMS focus area [Health Promotion](../../health-promotion/); 46 states listed under at least one.
+CMS lists 46 states under the 5 subtopics of Upstream Drivers of Health, a topic in focus area [Health Promotion](../../health-promotion/). In the matrix below each row is a state and each column a subtopic; ✓ means CMS lists the state.
 
 ## Which states plan Upstream Drivers of Health work under the Rural Health Transformation Program?
 
 CMS's State Focus Area Documents list 46 states under Upstream Drivers of Health: Alabama, Alaska, Arizona, Arkansas, California, Colorado, Connecticut, Delaware, Florida, Georgia, Hawaii, Illinois, Indiana, Iowa, Kansas, Kentucky, Louisiana, Maryland, Massachusetts, Michigan, Minnesota, Mississippi, Missouri, Montana, Nebraska, New Hampshire, New Jersey, New Mexico, New York, North Carolina, North Dakota, Ohio, Oklahoma, Oregon, Pennsylvania, Rhode Island, South Carolina, South Dakota, Tennessee, Texas, Utah, Vermont, Virginia, Washington, West Virginia and Wisconsin.
 
-## States by subtopic
+## Which states CMS lists under each Upstream Drivers of Health subtopic
 
 ✓CMS lists the state under this subtopicBlank: not listed
 
@@ -7896,9 +7896,9 @@ CMS focus area 04
 
 # Health System Innovation
 
-5 CMS topics and 22 subtopics; CMS lists 50 states under at least one. Source: [CMS PDF](https://www.medicaid.gov/resources-for-states/rural-health/rhtp-resources/RHTP_Focus_Areas_04_Health_System_Innovation.pdf).
+CMS lists 50 states under its 5 topics in Health System Innovation. Each row below is a state and each column one of those topics; the number is how many of the topic's subtopics (22 in all) list the state. Source: [CMS PDF](https://www.medicaid.gov/resources-for-states/rural-health/rhtp-resources/RHTP_Focus_Areas_04_Health_System_Innovation.pdf).
 
-## States by topic
+## Which states CMS lists under each Health System Innovation topic
 
 Subtopics listed1234+Blank: CMS does not list the state under that topic
 
@@ -7956,13 +7956,13 @@ CMS topic 04.01 · Health System Innovation
 
 # Emergency Medical Services (EMS) Modernization
 
-4 subtopics in CMS focus area [Health System Innovation](../../health-system-innovation/); 47 states listed under at least one.
+CMS lists 47 states under the 4 subtopics of Emergency Medical Services (EMS) Modernization, a topic in focus area [Health System Innovation](../../health-system-innovation/). In the matrix below each row is a state and each column a subtopic; ✓ means CMS lists the state.
 
 ## Which states plan Emergency Medical Services (EMS) Modernization work under the Rural Health Transformation Program?
 
 CMS's State Focus Area Documents list 47 states under Emergency Medical Services (EMS) Modernization: Alabama, Alaska, Arkansas, Colorado, Connecticut, Florida, Georgia, Hawaii, Idaho, Illinois, Indiana, Iowa, Kansas, Kentucky, Louisiana, Maine, Maryland, Massachusetts, Michigan, Minnesota, Mississippi, Missouri, Montana, Nebraska, Nevada, New Hampshire, New Jersey, New Mexico, New York, North Carolina, North Dakota, Ohio, Oklahoma, Oregon, Pennsylvania, Rhode Island, South Carolina, South Dakota, Tennessee, Texas, Utah, Vermont, Virginia, Washington, West Virginia, Wisconsin and Wyoming.
 
-## States by subtopic
+## Which states CMS lists under each Emergency Medical Services (EMS) Modernization subtopic
 
 ✓CMS lists the state under this subtopicBlank: not listed
 
@@ -8553,13 +8553,13 @@ CMS topic 04.02 · Health System Innovation
 
 # Hospital Financial Stability
 
-5 subtopics in CMS focus area [Health System Innovation](../../health-system-innovation/); 42 states listed under at least one.
+CMS lists 42 states under the 5 subtopics of Hospital Financial Stability, a topic in focus area [Health System Innovation](../../health-system-innovation/). In the matrix below each row is a state and each column a subtopic; ✓ means CMS lists the state.
 
 ## Which states plan Hospital Financial Stability work under the Rural Health Transformation Program?
 
 CMS's State Focus Area Documents list 42 states under Hospital Financial Stability: Alabama, Alaska, Arizona, Arkansas, California, Colorado, Connecticut, Florida, Georgia, Hawaii, Idaho, Illinois, Iowa, Kansas, Louisiana, Maine, Maryland, Michigan, Minnesota, Mississippi, Montana, Nebraska, Nevada, New Hampshire, New Mexico, New York, North Carolina, North Dakota, Ohio, Oklahoma, Oregon, Rhode Island, South Carolina, South Dakota, Tennessee, Texas, Utah, Vermont, Washington, West Virginia, Wisconsin and Wyoming.
 
-## States by subtopic
+## Which states CMS lists under each Hospital Financial Stability subtopic
 
 ✓CMS lists the state under this subtopicBlank: not listed
 
@@ -9189,13 +9189,13 @@ CMS topic 04.03 · Health System Innovation
 
 # Medicaid Innovation
 
-5 subtopics in CMS focus area [Health System Innovation](../../health-system-innovation/); 35 states listed under at least one.
+CMS lists 35 states under the 5 subtopics of Medicaid Innovation, a topic in focus area [Health System Innovation](../../health-system-innovation/). In the matrix below each row is a state and each column a subtopic; ✓ means CMS lists the state.
 
 ## Which states plan Medicaid Innovation work under the Rural Health Transformation Program?
 
 CMS's State Focus Area Documents list 35 states under Medicaid Innovation: Alaska, Arizona, Colorado, Delaware, Florida, Georgia, Hawaii, Illinois, Indiana, Kansas, Kentucky, Louisiana, Maine, Maryland, Massachusetts, Michigan, Mississippi, Missouri, Montana, Nebraska, New Hampshire, New Jersey, New York, North Carolina, North Dakota, Ohio, Oklahoma, Oregon, South Dakota, Tennessee, Utah, Virginia, West Virginia, Wisconsin and Wyoming.
 
-## States by subtopic
+## Which states CMS lists under each Medicaid Innovation subtopic
 
 ✓CMS lists the state under this subtopicBlank: not listed
 
@@ -9699,13 +9699,13 @@ CMS topic 04.04 · Health System Innovation
 
 # Operational Efficiency
 
-5 subtopics in CMS focus area [Health System Innovation](../../health-system-innovation/); 45 states listed under at least one.
+CMS lists 45 states under the 5 subtopics of Operational Efficiency, a topic in focus area [Health System Innovation](../../health-system-innovation/). In the matrix below each row is a state and each column a subtopic; ✓ means CMS lists the state.
 
 ## Which states plan Operational Efficiency work under the Rural Health Transformation Program?
 
 CMS's State Focus Area Documents list 45 states under Operational Efficiency: Alabama, Alaska, Arizona, California, Colorado, Connecticut, Delaware, Florida, Hawaii, Idaho, Illinois, Indiana, Iowa, Kansas, Kentucky, Louisiana, Maine, Maryland, Michigan, Minnesota, Mississippi, Missouri, Montana, Nebraska, Nevada, New Hampshire, New Jersey, New Mexico, New York, North Carolina, North Dakota, Ohio, Oklahoma, Oregon, Rhode Island, South Carolina, South Dakota, Tennessee, Texas, Utah, Virginia, Washington, West Virginia, Wisconsin and Wyoming.
 
-## States by subtopic
+## Which states CMS lists under each Operational Efficiency subtopic
 
 ✓CMS lists the state under this subtopicBlank: not listed
 
@@ -10281,13 +10281,13 @@ CMS topic 04.05 · Health System Innovation
 
 # Pharmacy Innovation
 
-3 subtopics in CMS focus area [Health System Innovation](../../health-system-innovation/); 20 states listed under at least one.
+CMS lists 20 states under the 3 subtopics of Pharmacy Innovation, a topic in focus area [Health System Innovation](../../health-system-innovation/). In the matrix below each row is a state and each column a subtopic; ✓ means CMS lists the state.
 
 ## Which states plan Pharmacy Innovation work under the Rural Health Transformation Program?
 
 CMS's State Focus Area Documents list 20 states under Pharmacy Innovation: Alaska, Florida, Idaho, Indiana, Iowa, Kentucky, Massachusetts, Minnesota, Montana, Nebraska, New Hampshire, New Jersey, North Dakota, Ohio, Oklahoma, Oregon, Texas, Utah, Vermont and Wisconsin.
 
-## States by subtopic
+## Which states CMS lists under each Pharmacy Innovation subtopic
 
 ✓CMS lists the state under this subtopicBlank: not listed
 
@@ -10679,9 +10679,9 @@ CMS focus area 03
 
 # Payment & Service Models
 
-8 CMS topics and 35 subtopics; CMS lists 50 states under at least one. Source: [CMS PDF](https://www.medicaid.gov/resources-for-states/rural-health/rhtp-resources/RHTP_Focus_Areas_03_Payment_Service_Models.pdf).
+CMS lists 50 states under its 8 topics in Payment & Service Models. Each row below is a state and each column one of those topics; the number is how many of the topic's subtopics (35 in all) list the state. Source: [CMS PDF](https://www.medicaid.gov/resources-for-states/rural-health/rhtp-resources/RHTP_Focus_Areas_03_Payment_Service_Models.pdf).
 
-## States by topic
+## Which states CMS lists under each Payment & Service Models topic
 
 Subtopics listed1234+Blank: CMS does not list the state under that topic
 
@@ -10761,13 +10761,13 @@ CMS topic 03.01 · Payment & Service Models
 
 # Aging-in-Place/Home Visiting
 
-3 subtopics in CMS focus area [Payment & Service Models](../../payment-service-models/); 18 states listed under at least one.
+CMS lists 18 states under the 3 subtopics of Aging-in-Place/Home Visiting, a topic in focus area [Payment & Service Models](../../payment-service-models/). In the matrix below each row is a state and each column a subtopic; ✓ means CMS lists the state.
 
 ## Which states plan Aging-in-Place/Home Visiting work under the Rural Health Transformation Program?
 
 CMS's State Focus Area Documents list 18 states under Aging-in-Place/Home Visiting: Alaska, Connecticut, Delaware, Maine, Massachusetts, Michigan, Minnesota, Nebraska, New Hampshire, North Carolina, North Dakota, Oklahoma, Oregon, Pennsylvania, Rhode Island, Vermont, Washington and West Virginia.
 
-## States by subtopic
+## Which states CMS lists under each Aging-in-Place/Home Visiting subtopic
 
 ✓CMS lists the state under this subtopicBlank: not listed
 
@@ -11037,13 +11037,13 @@ CMS topic 03.02 · Payment & Service Models
 
 # Alternative Payment Models
 
-5 subtopics in CMS focus area [Payment & Service Models](../../payment-service-models/); 38 states listed under at least one.
+CMS lists 38 states under the 5 subtopics of Alternative Payment Models, a topic in focus area [Payment & Service Models](../../payment-service-models/). In the matrix below each row is a state and each column a subtopic; ✓ means CMS lists the state.
 
 ## Which states plan Alternative Payment Models work under the Rural Health Transformation Program?
 
 CMS's State Focus Area Documents list 38 states under Alternative Payment Models: Alaska, Arizona, California, Colorado, Connecticut, Delaware, Florida, Georgia, Hawaii, Illinois, Indiana, Kansas, Kentucky, Louisiana, Maine, Maryland, Massachusetts, Michigan, Minnesota, Mississippi, Missouri, Montana, Nebraska, Nevada, New Hampshire, North Carolina, North Dakota, Ohio, Oklahoma, Oregon, Rhode Island, South Dakota, Tennessee, Utah, Vermont, Virginia, Washington and West Virginia.
 
-## States by subtopic
+## Which states CMS lists under each Alternative Payment Models subtopic
 
 ✓CMS lists the state under this subtopicBlank: not listed
 
@@ -11607,13 +11607,13 @@ CMS topic 03.04 · Payment & Service Models
 
 # Certified Community Behavioral Health Clinics (CCBHCs)
 
-5 subtopics in CMS focus area [Payment & Service Models](../../payment-service-models/); 28 states listed under at least one.
+CMS lists 28 states under the 5 subtopics of Certified Community Behavioral Health Clinics (CCBHCs), a topic in focus area [Payment & Service Models](../../payment-service-models/). In the matrix below each row is a state and each column a subtopic; ✓ means CMS lists the state.
 
 ## Which states plan Certified Community Behavioral Health Clinics (CCBHCs) work under the Rural Health Transformation Program?
 
 CMS's State Focus Area Documents list 28 states under Certified Community Behavioral Health Clinics (CCBHCs): Alabama, Alaska, California, Colorado, Florida, Georgia, Hawaii, Illinois, Indiana, Kansas, Kentucky, Louisiana, Maine, Maryland, Michigan, Minnesota, Mississippi, Nebraska, New Hampshire, New Mexico, New York, North Carolina, North Dakota, Oklahoma, Oregon, South Dakota, Washington and Wisconsin.
 
-## States by subtopic
+## Which states CMS lists under each Certified Community Behavioral Health Clinics (CCBHCs) subtopic
 
 ✓CMS lists the state under this subtopicBlank: not listed
 
@@ -11997,13 +11997,13 @@ CMS topic 03.05 · Payment & Service Models
 
 # Clinically Integrated Networks (CINs) / Regionalized Care
 
-5 subtopics in CMS focus area [Payment & Service Models](../../payment-service-models/); 44 states listed under at least one.
+CMS lists 44 states under the 5 subtopics of Clinically Integrated Networks (CINs) / Regionalized Care, a topic in focus area [Payment & Service Models](../../payment-service-models/). In the matrix below each row is a state and each column a subtopic; ✓ means CMS lists the state.
 
 ## Which states plan Clinically Integrated Networks (CINs) / Regionalized Care work under the Rural Health Transformation Program?
 
 CMS's State Focus Area Documents list 44 states under Clinically Integrated Networks (CINs) / Regionalized Care: Alabama, Alaska, Arizona, Arkansas, California, Colorado, Connecticut, Florida, Georgia, Idaho, Illinois, Indiana, Iowa, Kansas, Kentucky, Louisiana, Maine, Massachusetts, Michigan, Minnesota, Mississippi, Nebraska, Nevada, New Hampshire, New Jersey, New Mexico, New York, North Carolina, North Dakota, Ohio, Oklahoma, Oregon, Pennsylvania, Rhode Island, South Dakota, Tennessee, Texas, Utah, Vermont, Virginia, Washington, West Virginia, Wisconsin and Wyoming.
 
-## States by subtopic
+## Which states CMS lists under each Clinically Integrated Networks (CINs) / Regionalized Care subtopic
 
 ✓CMS lists the state under this subtopicBlank: not listed
 
@@ -12549,13 +12549,13 @@ CMS topic 03.06 · Payment & Service Models
 
 # Community Paramedicine & Treat-in-Place
 
-5 subtopics in CMS focus area [Payment & Service Models](../../payment-service-models/); 39 states listed under at least one.
+CMS lists 39 states under the 5 subtopics of Community Paramedicine & Treat-in-Place, a topic in focus area [Payment & Service Models](../../payment-service-models/). In the matrix below each row is a state and each column a subtopic; ✓ means CMS lists the state.
 
 ## Which states plan Community Paramedicine & Treat-in-Place work under the Rural Health Transformation Program?
 
 CMS's State Focus Area Documents list 39 states under Community Paramedicine & Treat-in-Place: Alabama, Alaska, Arkansas, Colorado, Connecticut, Delaware, Florida, Georgia, Hawaii, Idaho, Illinois, Indiana, Kansas, Kentucky, Louisiana, Maine, Maryland, Michigan, Minnesota, Mississippi, Missouri, Montana, Nebraska, New Hampshire, New Jersey, New Mexico, North Carolina, North Dakota, Ohio, Oklahoma, Oregon, Pennsylvania, South Carolina, Tennessee, Utah, Vermont, Virginia, West Virginia and Wyoming.
 
-## States by subtopic
+## Which states CMS lists under each Community Paramedicine & Treat-in-Place subtopic
 
 ✓CMS lists the state under this subtopicBlank: not listed
 
@@ -13137,13 +13137,13 @@ CMS topic 03.03 · Payment & Service Models
 
 # Critical Access Hospital (CAH) Innovation/Rural Emergency Hospital (REH) Conversion
 
-5 subtopics in CMS focus area [Payment & Service Models](../../payment-service-models/); 31 states listed under at least one.
+CMS lists 31 states under the 5 subtopics of Critical Access Hospital (CAH) Innovation/Rural Emergency Hospital (REH) Conversion, a topic in focus area [Payment & Service Models](../../payment-service-models/). In the matrix below each row is a state and each column a subtopic; ✓ means CMS lists the state.
 
 ## Which states plan Critical Access Hospital (CAH) Innovation/Rural Emergency Hospital (REH) Conversion work under the Rural Health Transformation Program?
 
 CMS's State Focus Area Documents list 31 states under Critical Access Hospital (CAH) Innovation/Rural Emergency Hospital (REH) Conversion: Alabama, Alaska, Arkansas, Colorado, Georgia, Hawaii, Idaho, Illinois, Indiana, Kansas, Louisiana, Maine, Massachusetts, Michigan, Minnesota, Mississippi, Missouri, Montana, Nebraska, Nevada, New Hampshire, North Carolina, North Dakota, Ohio, Oklahoma, Oregon, South Carolina, South Dakota, Tennessee, Washington and Wyoming.
 
-## States by subtopic
+## Which states CMS lists under each Critical Access Hospital (CAH) Innovation/Rural Emergency Hospital (REH) Conversion subtopic
 
 ✓CMS lists the state under this subtopicBlank: not listed
 
@@ -13707,13 +13707,13 @@ CMS topic 03.07 · Payment & Service Models
 
 # Hub and Spoke Models of Care
 
-5 subtopics in CMS focus area [Payment & Service Models](../../payment-service-models/); 38 states listed under at least one.
+CMS lists 38 states under the 5 subtopics of Hub and Spoke Models of Care, a topic in focus area [Payment & Service Models](../../payment-service-models/). In the matrix below each row is a state and each column a subtopic; ✓ means CMS lists the state.
 
 ## Which states plan Hub and Spoke Models of Care work under the Rural Health Transformation Program?
 
 CMS's State Focus Area Documents list 38 states under Hub and Spoke Models of Care: Alabama, Alaska, Arizona, Arkansas, California, Connecticut, Delaware, Florida, Hawaii, Illinois, Indiana, Iowa, Kansas, Kentucky, Louisiana, Massachusetts, Michigan, Minnesota, Missouri, Montana, Nebraska, New Hampshire, New Jersey, New Mexico, New York, North Carolina, Ohio, Oklahoma, Oregon, Pennsylvania, Rhode Island, South Dakota, Tennessee, Vermont, Virginia, Washington, West Virginia and Wisconsin.
 
-## States by subtopic
+## Which states CMS lists under each Hub and Spoke Models of Care subtopic
 
 ✓CMS lists the state under this subtopicBlank: not listed
 
@@ -14235,13 +14235,13 @@ CMS topic 03.08 · Payment & Service Models
 
 # Program of All-Inclusive Care for the Elderly (PACE)
 
-2 subtopics in CMS focus area [Payment & Service Models](../../payment-service-models/); 9 states listed under at least one.
+CMS lists 9 states under the 2 subtopics of Program of All-Inclusive Care for the Elderly (PACE), a topic in focus area [Payment & Service Models](../../payment-service-models/). In the matrix below each row is a state and each column a subtopic; ✓ means CMS lists the state.
 
 ## Which states plan Program of All-Inclusive Care for the Elderly (PACE) work under the Rural Health Transformation Program?
 
 CMS's State Focus Area Documents list 9 states under Program of All-Inclusive Care for the Elderly (PACE): Connecticut, Kansas, Louisiana, Michigan, North Dakota, Oklahoma, Pennsylvania, Rhode Island and West Virginia.
 
-## States by subtopic
+## Which states CMS lists under each Program of All-Inclusive Care for the Elderly (PACE) subtopic
 
 ✓CMS lists the state under this subtopicBlank: not listed
 
@@ -14388,9 +14388,9 @@ CMS focus area 01
 
 # Population Health
 
-5 CMS topics and 21 subtopics; CMS lists 50 states under at least one. Source: [CMS PDF](https://www.medicaid.gov/resources-for-states/rural-health/rhtp-resources/RHTP_Focus_Areas_01_Population_Health.pdf).
+CMS lists 50 states under its 5 topics in Population Health. Each row below is a state and each column one of those topics; the number is how many of the topic's subtopics (21 in all) list the state. Source: [CMS PDF](https://www.medicaid.gov/resources-for-states/rural-health/rhtp-resources/RHTP_Focus_Areas_01_Population_Health.pdf).
 
-## States by topic
+## Which states CMS lists under each Population Health topic
 
 Subtopics listed1234+Blank: CMS does not list the state under that topic
 
@@ -14447,13 +14447,13 @@ CMS topic 01.01 · Population Health
 
 # Behavioral Health
 
-5 subtopics in CMS focus area [Population Health](../../population-health/); 49 states listed under at least one.
+CMS lists 49 states under the 5 subtopics of Behavioral Health, a topic in focus area [Population Health](../../population-health/). In the matrix below each row is a state and each column a subtopic; ✓ means CMS lists the state.
 
 ## Which states plan Behavioral Health work under the Rural Health Transformation Program?
 
 CMS's State Focus Area Documents list 49 states under Behavioral Health: Alabama, Alaska, Arizona, Arkansas, California, Colorado, Connecticut, Delaware, Florida, Georgia, Hawaii, Idaho, Illinois, Indiana, Iowa, Kansas, Kentucky, Louisiana, Maine, Maryland, Massachusetts, Michigan, Minnesota, Mississippi, Missouri, Montana, Nebraska, Nevada, New Hampshire, New Mexico, New York, North Carolina, North Dakota, Ohio, Oklahoma, Oregon, Pennsylvania, Rhode Island, South Carolina, South Dakota, Tennessee, Texas, Utah, Vermont, Virginia, Washington, West Virginia, Wisconsin and Wyoming.
 
-## States by subtopic
+## Which states CMS lists under each Behavioral Health subtopic
 
 ✓CMS lists the state under this subtopicBlank: not listed
 
@@ -15191,13 +15191,13 @@ CMS topic 01.02 · Population Health
 
 # Maternal Health
 
-5 subtopics in CMS focus area [Population Health](../../population-health/); 46 states listed under at least one.
+CMS lists 46 states under the 5 subtopics of Maternal Health, a topic in focus area [Population Health](../../population-health/). In the matrix below each row is a state and each column a subtopic; ✓ means CMS lists the state.
 
 ## Which states plan Maternal Health work under the Rural Health Transformation Program?
 
 CMS's State Focus Area Documents list 46 states under Maternal Health: Alabama, Alaska, Arizona, Arkansas, California, Colorado, Connecticut, Delaware, Florida, Georgia, Hawaii, Idaho, Illinois, Indiana, Iowa, Kansas, Kentucky, Louisiana, Maine, Massachusetts, Michigan, Minnesota, Mississippi, Missouri, Nebraska, Nevada, New Hampshire, New Jersey, New Mexico, New York, North Carolina, North Dakota, Ohio, Oklahoma, Oregon, Pennsylvania, Rhode Island, South Dakota, Tennessee, Texas, Utah, Virginia, Washington, West Virginia, Wisconsin and Wyoming.
 
-## States by subtopic
+## Which states CMS lists under each Maternal Health subtopic
 
 ✓CMS lists the state under this subtopicBlank: not listed
 
@@ -15881,13 +15881,13 @@ CMS topic 01.03 · Population Health
 
 # Pediatrics
 
-5 subtopics in CMS focus area [Population Health](../../population-health/); 26 states listed under at least one.
+CMS lists 26 states under the 5 subtopics of Pediatrics, a topic in focus area [Population Health](../../population-health/). In the matrix below each row is a state and each column a subtopic; ✓ means CMS lists the state.
 
 ## Which states plan Pediatrics work under the Rural Health Transformation Program?
 
 CMS's State Focus Area Documents list 26 states under Pediatrics: Alaska, Arizona, Delaware, Georgia, Hawaii, Idaho, Illinois, Indiana, Kansas, Kentucky, Massachusetts, Mississippi, Montana, Nebraska, New Mexico, New York, North Carolina, North Dakota, Ohio, Oregon, Rhode Island, South Dakota, Tennessee, Utah, Virginia and West Virginia.
 
-## States by subtopic
+## Which states CMS lists under each Pediatrics subtopic
 
 ✓CMS lists the state under this subtopicBlank: not listed
 
@@ -16319,13 +16319,13 @@ CMS topic 01.04 · Population Health
 
 # Tribal Health & Engagement
 
-4 subtopics in CMS focus area [Population Health](../../population-health/); 25 states listed under at least one.
+CMS lists 25 states under the 4 subtopics of Tribal Health & Engagement, a topic in focus area [Population Health](../../population-health/). In the matrix below each row is a state and each column a subtopic; ✓ means CMS lists the state.
 
 ## Which states plan Tribal Health & Engagement work under the Rural Health Transformation Program?
 
 CMS's State Focus Area Documents list 25 states under Tribal Health & Engagement: Alaska, Arizona, California, Colorado, Connecticut, Idaho, Maine, Michigan, Minnesota, Montana, Nebraska, Nevada, New Mexico, North Carolina, North Dakota, Oklahoma, Oregon, Rhode Island, South Dakota, Texas, Utah, Virginia, Washington, Wisconsin and Wyoming.
 
-## States by subtopic
+## Which states CMS lists under each Tribal Health & Engagement subtopic
 
 ✓CMS lists the state under this subtopicBlank: not listed
 
@@ -16682,13 +16682,13 @@ CMS topic 01.05 · Population Health
 
 # Veterans’ Health
 
-2 subtopics in CMS focus area [Population Health](../../population-health/); 6 states listed under at least one.
+CMS lists 6 states under the 2 subtopics of Veterans’ Health, a topic in focus area [Population Health](../../population-health/). In the matrix below each row is a state and each column a subtopic; ✓ means CMS lists the state.
 
 ## Which states plan Veterans’ Health work under the Rural Health Transformation Program?
 
 CMS's State Focus Area Documents list 6 states under Veterans’ Health: Alabama, Michigan, Nebraska, Nevada, Texas and Wisconsin.
 
-## States by subtopic
+## Which states CMS lists under each Veterans’ Health subtopic
 
 ✓CMS lists the state under this subtopicBlank: not listed
 
@@ -36545,9 +36545,9 @@ CMS focus area 06
 
 # Technology
 
-7 CMS topics and 26 subtopics; CMS lists 50 states under at least one. Source: [CMS PDF](https://www.medicaid.gov/resources-for-states/rural-health/rhtp-resources/RHTP_Focus_Areas_06_Technology.pdf).
+CMS lists 50 states under its 7 topics in Technology. Each row below is a state and each column one of those topics; the number is how many of the topic's subtopics (26 in all) list the state. Source: [CMS PDF](https://www.medicaid.gov/resources-for-states/rural-health/rhtp-resources/RHTP_Focus_Areas_06_Technology.pdf).
 
-## States by topic
+## Which states CMS lists under each Technology topic
 
 Subtopics listed1234+Blank: CMS does not list the state under that topic
 
@@ -36615,13 +36615,13 @@ CMS topic 06.01 · Technology
 
 # Artificial Intelligence (AI) Tools
 
-5 subtopics in CMS focus area [Technology](../../technology/); 40 states listed under at least one.
+CMS lists 40 states under the 5 subtopics of Artificial Intelligence (AI) Tools, a topic in focus area [Technology](../../technology/). In the matrix below each row is a state and each column a subtopic; ✓ means CMS lists the state.
 
 ## Which states plan Artificial Intelligence (AI) Tools work under the Rural Health Transformation Program?
 
 CMS's State Focus Area Documents list 40 states under Artificial Intelligence (AI) Tools: Alaska, Arkansas, Connecticut, Delaware, Florida, Georgia, Hawaii, Idaho, Illinois, Indiana, Iowa, Kansas, Kentucky, Louisiana, Maine, Maryland, Massachusetts, Michigan, Minnesota, Mississippi, Missouri, Nevada, New Hampshire, New Mexico, New York, North Carolina, North Dakota, Oklahoma, Oregon, Pennsylvania, South Carolina, South Dakota, Tennessee, Texas, Utah, Vermont, Virginia, Washington, West Virginia and Wisconsin.
 
-## States by subtopic
+## Which states CMS lists under each Artificial Intelligence (AI) Tools subtopic
 
 ✓CMS lists the state under this subtopicBlank: not listed
 
@@ -37377,13 +37377,13 @@ CMS topic 06.02 · Technology
 
 # Cybersecurity
 
-5 subtopics in CMS focus area [Technology](../../technology/); 35 states listed under at least one.
+CMS lists 35 states under the 5 subtopics of Cybersecurity, a topic in focus area [Technology](../../technology/). In the matrix below each row is a state and each column a subtopic; ✓ means CMS lists the state.
 
 ## Which states plan Cybersecurity work under the Rural Health Transformation Program?
 
 CMS's State Focus Area Documents list 35 states under Cybersecurity: Alabama, Alaska, Arizona, Arkansas, California, Colorado, Delaware, Florida, Georgia, Hawaii, Idaho, Illinois, Indiana, Louisiana, Maine, Massachusetts, Minnesota, Mississippi, Missouri, Nevada, New Hampshire, New Mexico, New York, North Dakota, Oklahoma, Oregon, South Carolina, Tennessee, Texas, Utah, Vermont, Virginia, Washington, West Virginia and Wisconsin.
 
-## States by subtopic
+## Which states CMS lists under each Cybersecurity subtopic
 
 ✓CMS lists the state under this subtopicBlank: not listed
 
@@ -37863,13 +37863,13 @@ CMS topic 06.03 · Technology
 
 # Electronic Health Record (EHR) Modernization
 
-5 subtopics in CMS focus area [Technology](../../technology/); 45 states listed under at least one.
+CMS lists 45 states under the 5 subtopics of Electronic Health Record (EHR) Modernization, a topic in focus area [Technology](../../technology/). In the matrix below each row is a state and each column a subtopic; ✓ means CMS lists the state.
 
 ## Which states plan Electronic Health Record (EHR) Modernization work under the Rural Health Transformation Program?
 
 CMS's State Focus Area Documents list 45 states under Electronic Health Record (EHR) Modernization: Alabama, Alaska, Arizona, California, Colorado, Connecticut, Delaware, Florida, Georgia, Hawaii, Idaho, Illinois, Indiana, Iowa, Kansas, Kentucky, Louisiana, Maine, Massachusetts, Michigan, Minnesota, Mississippi, Missouri, Montana, Nebraska, Nevada, New Hampshire, New Mexico, North Carolina, North Dakota, Ohio, Oklahoma, Oregon, Pennsylvania, Rhode Island, South Carolina, South Dakota, Tennessee, Texas, Utah, Vermont, Virginia, West Virginia, Wisconsin and Wyoming.
 
-## States by subtopic
+## Which states CMS lists under each Electronic Health Record (EHR) Modernization subtopic
 
 ✓CMS lists the state under this subtopicBlank: not listed
 
@@ -38499,13 +38499,13 @@ CMS topic 06.04 · Technology
 
 # Health Information Exchange (HIE) Connectivity & Data Sharing
 
-5 subtopics in CMS focus area [Technology](../../technology/); 47 states listed under at least one.
+CMS lists 47 states under the 5 subtopics of Health Information Exchange (HIE) Connectivity & Data Sharing, a topic in focus area [Technology](../../technology/). In the matrix below each row is a state and each column a subtopic; ✓ means CMS lists the state.
 
 ## Which states plan Health Information Exchange (HIE) Connectivity & Data Sharing work under the Rural Health Transformation Program?
 
 CMS's State Focus Area Documents list 47 states under Health Information Exchange (HIE) Connectivity & Data Sharing: Alabama, Alaska, Arizona, Arkansas, California, Colorado, Connecticut, Delaware, Florida, Georgia, Hawaii, Idaho, Illinois, Indiana, Iowa, Kansas, Kentucky, Louisiana, Maine, Maryland, Massachusetts, Michigan, Minnesota, Mississippi, Missouri, Montana, Nebraska, Nevada, New Hampshire, New Mexico, New York, North Carolina, North Dakota, Ohio, Oklahoma, Oregon, Pennsylvania, South Dakota, Tennessee, Texas, Utah, Vermont, Virginia, Washington, West Virginia, Wisconsin and Wyoming.
 
-## States by subtopic
+## Which states CMS lists under each Health Information Exchange (HIE) Connectivity & Data Sharing subtopic
 
 ✓CMS lists the state under this subtopicBlank: not listed
 
@@ -39087,13 +39087,13 @@ CMS topic 06.05 · Technology
 
 # Patient Engagement Platforms
 
-2 subtopics in CMS focus area [Technology](../../technology/); 39 states listed under at least one.
+CMS lists 39 states under the 2 subtopics of Patient Engagement Platforms, a topic in focus area [Technology](../../technology/). In the matrix below each row is a state and each column a subtopic; ✓ means CMS lists the state.
 
 ## Which states plan Patient Engagement Platforms work under the Rural Health Transformation Program?
 
 CMS's State Focus Area Documents list 39 states under Patient Engagement Platforms: Alaska, Arkansas, California, Colorado, Connecticut, Delaware, Florida, Georgia, Hawaii, Idaho, Illinois, Kansas, Kentucky, Louisiana, Maine, Massachusetts, Michigan, Mississippi, Montana, Nebraska, Nevada, New Hampshire, New Jersey, New Mexico, North Carolina, North Dakota, Ohio, Oklahoma, Oregon, Pennsylvania, South Carolina, South Dakota, Tennessee, Texas, Utah, Virginia, Washington, West Virginia and Wisconsin.
 
-## States by subtopic
+## Which states CMS lists under each Patient Engagement Platforms subtopic
 
 ✓CMS lists the state under this subtopicBlank: not listed
 
@@ -39414,13 +39414,13 @@ CMS topic 06.06 · Technology
 
 # Remote Patient Monitoring
 
-3 subtopics in CMS focus area [Technology](../../technology/); 48 states listed under at least one.
+CMS lists 48 states under the 3 subtopics of Remote Patient Monitoring, a topic in focus area [Technology](../../technology/). In the matrix below each row is a state and each column a subtopic; ✓ means CMS lists the state.
 
 ## Which states plan Remote Patient Monitoring work under the Rural Health Transformation Program?
 
 CMS's State Focus Area Documents list 48 states under Remote Patient Monitoring: Alabama, Alaska, Arizona, Arkansas, California, Colorado, Connecticut, Delaware, Florida, Hawaii, Idaho, Illinois, Indiana, Iowa, Kansas, Kentucky, Louisiana, Maine, Massachusetts, Michigan, Minnesota, Mississippi, Missouri, Montana, Nebraska, Nevada, New Hampshire, New Jersey, New Mexico, New York, North Carolina, North Dakota, Ohio, Oklahoma, Oregon, Pennsylvania, Rhode Island, South Carolina, South Dakota, Tennessee, Texas, Utah, Vermont, Virginia, Washington, West Virginia, Wisconsin and Wyoming.
 
-## States by subtopic
+## Which states CMS lists under each Remote Patient Monitoring subtopic
 
 ✓CMS lists the state under this subtopicBlank: not listed
 
@@ -39900,13 +39900,13 @@ CMS topic 06.07 · Technology
 
 # Rural Health Tech Catalyst Funding
 
-1 subtopic in CMS focus area [Technology](../../technology/); 8 states listed under at least one.
+CMS lists 8 states under the 1 subtopic of Rural Health Tech Catalyst Funding, a topic in focus area [Technology](../../technology/). In the matrix below each row is a state and each column a subtopic; ✓ means CMS lists the state.
 
 ## Which states plan Rural Health Tech Catalyst Funding work under the Rural Health Transformation Program?
 
 CMS's State Focus Area Documents list 8 states under Rural Health Tech Catalyst Funding: Delaware, Georgia, Louisiana, Massachusetts, Nebraska, South Carolina, Virginia and West Virginia.
 
-## States by subtopic
+## Which states CMS lists under each Rural Health Tech Catalyst Funding subtopic
 
 ✓CMS lists the state under this subtopicBlank: not listed
 
@@ -40008,9 +40008,9 @@ CMS focus area 02
 
 # Workforce
 
-5 CMS topics and 20 subtopics; CMS lists 50 states under at least one. Source: [CMS PDF](https://www.medicaid.gov/resources-for-states/rural-health/rhtp-resources/RHTP_Focus_Areas_02_Workforce.pdf).
+CMS lists 50 states under its 5 topics in Workforce. Each row below is a state and each column one of those topics; the number is how many of the topic's subtopics (20 in all) list the state. Source: [CMS PDF](https://www.medicaid.gov/resources-for-states/rural-health/rhtp-resources/RHTP_Focus_Areas_02_Workforce.pdf).
 
-## States by topic
+## Which states CMS lists under each Workforce topic
 
 Subtopics listed1234+Blank: CMS does not list the state under that topic
 
@@ -40066,13 +40066,13 @@ CMS topic 02.01 · Workforce
 
 # Community Health Workers (CHWs)
 
-5 subtopics in CMS focus area [Workforce](../../workforce/); 44 states listed under at least one.
+CMS lists 44 states under the 5 subtopics of Community Health Workers (CHWs), a topic in focus area [Workforce](../../workforce/). In the matrix below each row is a state and each column a subtopic; ✓ means CMS lists the state.
 
 ## Which states plan Community Health Workers (CHWs) work under the Rural Health Transformation Program?
 
 CMS's State Focus Area Documents list 44 states under Community Health Workers (CHWs): Alaska, Arizona, Arkansas, California, Colorado, Connecticut, Delaware, Florida, Hawaii, Idaho, Illinois, Indiana, Iowa, Kansas, Kentucky, Louisiana, Maine, Maryland, Massachusetts, Michigan, Minnesota, Mississippi, Missouri, Montana, Nebraska, Nevada, New Hampshire, New Jersey, New Mexico, New York, North Carolina, North Dakota, Ohio, Oklahoma, Oregon, Pennsylvania, Rhode Island, South Dakota, Tennessee, Texas, Utah, Washington, West Virginia and Wisconsin.
 
-## States by subtopic
+## Which states CMS lists under each Community Health Workers (CHWs) subtopic
 
 ✓CMS lists the state under this subtopicBlank: not listed
 
@@ -40714,13 +40714,13 @@ CMS topic 02.02 · Workforce
 
 # Early Career Exposure / High School Programs
 
-3 subtopics in CMS focus area [Workforce](../../workforce/); 45 states listed under at least one.
+CMS lists 45 states under the 3 subtopics of Early Career Exposure / High School Programs, a topic in focus area [Workforce](../../workforce/). In the matrix below each row is a state and each column a subtopic; ✓ means CMS lists the state.
 
 ## Which states plan Early Career Exposure / High School Programs work under the Rural Health Transformation Program?
 
 CMS's State Focus Area Documents list 45 states under Early Career Exposure / High School Programs: Alabama, Alaska, Arizona, Arkansas, California, Colorado, Connecticut, Delaware, Florida, Georgia, Hawaii, Idaho, Illinois, Indiana, Kansas, Kentucky, Louisiana, Maine, Maryland, Massachusetts, Michigan, Minnesota, Mississippi, Missouri, Montana, Nebraska, Nevada, New Hampshire, New Mexico, New York, North Carolina, North Dakota, Ohio, Oklahoma, Oregon, Pennsylvania, Rhode Island, Tennessee, Texas, Utah, Virginia, Washington, West Virginia, Wisconsin and Wyoming.
 
-## States by subtopic
+## Which states CMS lists under each Early Career Exposure / High School Programs subtopic
 
 ✓CMS lists the state under this subtopicBlank: not listed
 
@@ -41166,13 +41166,13 @@ CMS topic 02.03 · Workforce
 
 # Rural Residency Programs & Rural Graduate Medical Education (GME)
 
-4 subtopics in CMS focus area [Workforce](../../workforce/); 41 states listed under at least one.
+CMS lists 41 states under the 4 subtopics of Rural Residency Programs & Rural Graduate Medical Education (GME), a topic in focus area [Workforce](../../workforce/). In the matrix below each row is a state and each column a subtopic; ✓ means CMS lists the state.
 
 ## Which states plan Rural Residency Programs & Rural Graduate Medical Education (GME) work under the Rural Health Transformation Program?
 
 CMS's State Focus Area Documents list 41 states under Rural Residency Programs & Rural Graduate Medical Education (GME): Alabama, Alaska, Arizona, Arkansas, California, Connecticut, Delaware, Florida, Georgia, Hawaii, Idaho, Illinois, Indiana, Kansas, Kentucky, Louisiana, Maine, Massachusetts, Michigan, Minnesota, Mississippi, Missouri, Montana, Nevada, New Hampshire, New Mexico, North Carolina, North Dakota, Oklahoma, Oregon, Pennsylvania, Rhode Island, Tennessee, Texas, Utah, Vermont, Virginia, Washington, West Virginia, Wisconsin and Wyoming.
 
-## States by subtopic
+## Which states CMS lists under each Rural Residency Programs & Rural Graduate Medical Education (GME) subtopic
 
 ✓CMS lists the state under this subtopicBlank: not listed
 
@@ -41655,13 +41655,13 @@ CMS topic 02.04 · Workforce
 
 # Workforce Incentive Programs
 
-4 subtopics in CMS focus area [Workforce](../../workforce/); 49 states listed under at least one.
+CMS lists 49 states under the 4 subtopics of Workforce Incentive Programs, a topic in focus area [Workforce](../../workforce/). In the matrix below each row is a state and each column a subtopic; ✓ means CMS lists the state.
 
 ## Which states plan Workforce Incentive Programs work under the Rural Health Transformation Program?
 
 CMS's State Focus Area Documents list 49 states under Workforce Incentive Programs: Alabama, Alaska, Arizona, Arkansas, California, Colorado, Connecticut, Delaware, Florida, Georgia, Hawaii, Idaho, Illinois, Indiana, Iowa, Kansas, Kentucky, Louisiana, Maine, Maryland, Massachusetts, Michigan, Minnesota, Mississippi, Missouri, Montana, Nebraska, Nevada, New Hampshire, New Jersey, New Mexico, North Carolina, North Dakota, Ohio, Oklahoma, Oregon, Pennsylvania, Rhode Island, South Carolina, South Dakota, Tennessee, Texas, Utah, Vermont, Virginia, Washington, West Virginia, Wisconsin and Wyoming.
 
-## States by subtopic
+## Which states CMS lists under each Workforce Incentive Programs subtopic
 
 ✓CMS lists the state under this subtopicBlank: not listed
 
@@ -42258,13 +42258,13 @@ CMS topic 02.05 · Workforce
 
 # Workforce Training Programs
 
-4 subtopics in CMS focus area [Workforce](../../workforce/); 49 states listed under at least one.
+CMS lists 49 states under the 4 subtopics of Workforce Training Programs, a topic in focus area [Workforce](../../workforce/). In the matrix below each row is a state and each column a subtopic; ✓ means CMS lists the state.
 
 ## Which states plan Workforce Training Programs work under the Rural Health Transformation Program?
 
 CMS's State Focus Area Documents list 49 states under Workforce Training Programs: Alabama, Alaska, Arizona, Arkansas, California, Colorado, Connecticut, Delaware, Florida, Georgia, Hawaii, Idaho, Illinois, Indiana, Iowa, Kansas, Kentucky, Louisiana, Maine, Maryland, Massachusetts, Michigan, Minnesota, Mississippi, Montana, Nebraska, Nevada, New Hampshire, New Jersey, New Mexico, New York, North Carolina, North Dakota, Ohio, Oklahoma, Oregon, Pennsylvania, Rhode Island, South Carolina, South Dakota, Tennessee, Texas, Utah, Vermont, Virginia, Washington, West Virginia, Wisconsin and Wyoming.
 
-## States by subtopic
+## Which states CMS lists under each Workforce Training Programs subtopic
 
 ✓CMS lists the state under this subtopicBlank: not listed
 

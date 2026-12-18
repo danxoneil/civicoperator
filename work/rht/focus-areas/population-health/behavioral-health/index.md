@@ -2,13 +2,13 @@ CMS topic 01.01 · Population Health
 
 # Behavioral Health
 
-5 subtopics in CMS focus area [Population Health](../../population-health/); 49 states listed under at least one.
+CMS lists 49 states under the 5 subtopics of Behavioral Health, a topic in focus area [Population Health](../../population-health/). In the matrix below each row is a state and each column a subtopic; ✓ means CMS lists the state.
 
 ## Which states plan Behavioral Health work under the Rural Health Transformation Program?
 
 CMS's State Focus Area Documents list 49 states under Behavioral Health: Alabama, Alaska, Arizona, Arkansas, California, Colorado, Connecticut, Delaware, Florida, Georgia, Hawaii, Idaho, Illinois, Indiana, Iowa, Kansas, Kentucky, Louisiana, Maine, Maryland, Massachusetts, Michigan, Minnesota, Mississippi, Missouri, Montana, Nebraska, Nevada, New Hampshire, New Mexico, New York, North Carolina, North Dakota, Ohio, Oklahoma, Oregon, Pennsylvania, Rhode Island, South Carolina, South Dakota, Tennessee, Texas, Utah, Vermont, Virginia, Washington, West Virginia, Wisconsin and Wyoming.
 
-## States by subtopic
+## Which states CMS lists under each Behavioral Health subtopic
 
 ✓CMS lists the state under this subtopicBlank: not listed
 

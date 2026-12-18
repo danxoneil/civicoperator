@@ -2,13 +2,13 @@ CMS topic 03.01 · Payment & Service Models
 
 # Aging-in-Place/Home Visiting
 
-3 subtopics in CMS focus area [Payment & Service Models](../../payment-service-models/); 18 states listed under at least one.
+CMS lists 18 states under the 3 subtopics of Aging-in-Place/Home Visiting, a topic in focus area [Payment & Service Models](../../payment-service-models/). In the matrix below each row is a state and each column a subtopic; ✓ means CMS lists the state.
 
 ## Which states plan Aging-in-Place/Home Visiting work under the Rural Health Transformation Program?
 
 CMS's State Focus Area Documents list 18 states under Aging-in-Place/Home Visiting: Alaska, Connecticut, Delaware, Maine, Massachusetts, Michigan, Minnesota, Nebraska, New Hampshire, North Carolina, North Dakota, Oklahoma, Oregon, Pennsylvania, Rhode Island, Vermont, Washington and West Virginia.
 
-## States by subtopic
+## Which states CMS lists under each Aging-in-Place/Home Visiting subtopic
 
 ✓CMS lists the state under this subtopicBlank: not listed
 

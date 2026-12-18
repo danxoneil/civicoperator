@@ -2,13 +2,13 @@ CMS topic 03.04 · Payment & Service Models
 
 # Certified Community Behavioral Health Clinics (CCBHCs)
 
-5 subtopics in CMS focus area [Payment & Service Models](../../payment-service-models/); 28 states listed under at least one.
+CMS lists 28 states under the 5 subtopics of Certified Community Behavioral Health Clinics (CCBHCs), a topic in focus area [Payment & Service Models](../../payment-service-models/). In the matrix below each row is a state and each column a subtopic; ✓ means CMS lists the state.
 
 ## Which states plan Certified Community Behavioral Health Clinics (CCBHCs) work under the Rural Health Transformation Program?
 
 CMS's State Focus Area Documents list 28 states under Certified Community Behavioral Health Clinics (CCBHCs): Alabama, Alaska, California, Colorado, Florida, Georgia, Hawaii, Illinois, Indiana, Kansas, Kentucky, Louisiana, Maine, Maryland, Michigan, Minnesota, Mississippi, Nebraska, New Hampshire, New Mexico, New York, North Carolina, North Dakota, Oklahoma, Oregon, South Dakota, Washington and Wisconsin.
 
-## States by subtopic
+## Which states CMS lists under each Certified Community Behavioral Health Clinics (CCBHCs) subtopic
 
 ✓CMS lists the state under this subtopicBlank: not listed
 

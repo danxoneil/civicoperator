@@ -559,10 +559,12 @@ gtag('config', 'G-H2EB005NB5', {{ page_type: 'reference_tool' }});
                              f'<span class="n">{plural(len(s["entries"]), "state")}</span></li>')
             lists.append("</ul></section>")
         n_sub = sum(len(t["subs"]) for t in f["topics"])
-        lede = (f'<p class="lede">{plural(len(f["topics"]), "CMS topic")} and {plural(n_sub, "subtopic")}; CMS lists '
-                f'{n_states} states under at least one. Source: <a href="{esc(f["url"])}" rel="noopener">CMS PDF</a>.</p>')
+        lede = (f'<p class="lede">CMS lists {n_states} states under its {plural(len(f["topics"]), "topic")} in '
+                f'{esc(f["title"])}. Each row below is a state and each column one of those topics; the number is how many '
+                f'of the topic\'s subtopics ({n_sub} in all) list the state. '
+                f'Source: <a href="{esc(f["url"])}" rel="noopener">CMS PDF</a>.</p>')
         body = f"""
-    <h2 class="vh">States by topic</h2>
+    <h2 class="sr">Which states CMS lists under each {esc(f['title'])} topic</h2>
     {self.legend()}
     {self.matrix(rows, cols, f"States (rows) by CMS topic in {f['title']} (columns)", cell)}
     <h2 class="vh">Topics and subtopics</h2>
@@ -600,11 +602,12 @@ gtag('config', 'G-H2EB005NB5', {{ page_type: 'reference_tool' }});
         qa = self.qa([(f"Which states plan {tp['title']} work under the Rural Health Transformation Program?",
                        f"CMS's State Focus Area Documents list {plural(len(codes), 'state')} under {tp['title']}: "
                        + and_list([m.state[c]["name"] for c in codes]) + ".")], graph)
-        lede = (f'<p class="lede">{plural(len(tp["subs"]), "subtopic")} in CMS focus area '
-                f'<a href="{self.rel(cur, f["path"])}">{esc(f["title"])}</a>; {plural(len(codes), "state")} listed under at least one.</p>')
+        lede = (f'<p class="lede">CMS lists {plural(len(codes), "state")} under the {plural(len(tp["subs"]), "subtopic")} of '
+                f'{esc(tp["title"])}, a topic in focus area <a href="{self.rel(cur, f["path"])}">{esc(f["title"])}</a>. '
+                f'In the matrix below each row is a state and each column a subtopic; &#10003; means CMS lists the state.</p>')
         body = f"""
     {qa}
-    <h2 class="vh">States by subtopic</h2>
+    <h2 class="sr">Which states CMS lists under each {esc(tp['title'])} subtopic</h2>
     {self.legend('check')}
     {self.matrix(rows, cols, f"States (rows) by subtopic in {tp['title']} (columns)", cell, total_label="Subtopics")}
     <h2 class="vh">Subtopics</h2>

@@ -2,13 +2,13 @@ CMS topic 06.03 · Technology
 
 # Electronic Health Record (EHR) Modernization
 
-5 subtopics in CMS focus area [Technology](../../technology/); 45 states listed under at least one.
+CMS lists 45 states under the 5 subtopics of Electronic Health Record (EHR) Modernization, a topic in focus area [Technology](../../technology/). In the matrix below each row is a state and each column a subtopic; ✓ means CMS lists the state.
 
 ## Which states plan Electronic Health Record (EHR) Modernization work under the Rural Health Transformation Program?
 
 CMS's State Focus Area Documents list 45 states under Electronic Health Record (EHR) Modernization: Alabama, Alaska, Arizona, California, Colorado, Connecticut, Delaware, Florida, Georgia, Hawaii, Idaho, Illinois, Indiana, Iowa, Kansas, Kentucky, Louisiana, Maine, Massachusetts, Michigan, Minnesota, Mississippi, Missouri, Montana, Nebraska, Nevada, New Hampshire, New Mexico, North Carolina, North Dakota, Ohio, Oklahoma, Oregon, Pennsylvania, Rhode Island, South Carolina, South Dakota, Tennessee, Texas, Utah, Vermont, Virginia, West Virginia, Wisconsin and Wyoming.
 
-## States by subtopic
+## Which states CMS lists under each Electronic Health Record (EHR) Modernization subtopic
 
 ✓CMS lists the state under this subtopicBlank: not listed
 

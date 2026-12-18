@@ -2,9 +2,9 @@ CMS focus area 06
 
 # Technology
 
-7 CMS topics and 26 subtopics; CMS lists 50 states under at least one. Source: [CMS PDF](https://www.medicaid.gov/resources-for-states/rural-health/rhtp-resources/RHTP_Focus_Areas_06_Technology.pdf).
+CMS lists 50 states under its 7 topics in Technology. Each row below is a state and each column one of those topics; the number is how many of the topic's subtopics (26 in all) list the state. Source: [CMS PDF](https://www.medicaid.gov/resources-for-states/rural-health/rhtp-resources/RHTP_Focus_Areas_06_Technology.pdf).
 
-## States by topic
+## Which states CMS lists under each Technology topic
 
 Subtopics listed1234+Blank: CMS does not list the state under that topic
 

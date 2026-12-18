@@ -2,9 +2,9 @@ CMS focus area 08
 
 # Health Promotion
 
-3 CMS topics and 11 subtopics; CMS lists 50 states under at least one. Source: [CMS PDF](https://www.medicaid.gov/resources-for-states/rural-health/rhtp-resources/RHTP_Focus_Areas_08_Health_Promotion.pdf).
+CMS lists 50 states under its 3 topics in Health Promotion. Each row below is a state and each column one of those topics; the number is how many of the topic's subtopics (11 in all) list the state. Source: [CMS PDF](https://www.medicaid.gov/resources-for-states/rural-health/rhtp-resources/RHTP_Focus_Areas_08_Health_Promotion.pdf).
 
-## States by topic
+## Which states CMS lists under each Health Promotion topic
 
 Subtopics listed1234+Blank: CMS does not list the state under that topic
 

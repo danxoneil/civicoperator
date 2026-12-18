@@ -2,13 +2,13 @@ CMS topic 07.02 · Disease Prevention & Care
 
 # Chronic Disease
 
-5 subtopics in CMS focus area [Disease Prevention & Care](../../disease-prevention-care/); 50 states listed under at least one.
+CMS lists 50 states under the 5 subtopics of Chronic Disease, a topic in focus area [Disease Prevention & Care](../../disease-prevention-care/). In the matrix below each row is a state and each column a subtopic; ✓ means CMS lists the state.
 
 ## Which states plan Chronic Disease work under the Rural Health Transformation Program?
 
 CMS's State Focus Area Documents list 50 states under Chronic Disease: Alabama, Alaska, Arizona, Arkansas, California, Colorado, Connecticut, Delaware, Florida, Georgia, Hawaii, Idaho, Illinois, Indiana, Iowa, Kansas, Kentucky, Louisiana, Maine, Maryland, Massachusetts, Michigan, Minnesota, Mississippi, Missouri, Montana, Nebraska, Nevada, New Hampshire, New Jersey, New Mexico, New York, North Carolina, North Dakota, Ohio, Oklahoma, Oregon, Pennsylvania, Rhode Island, South Carolina, South Dakota, Tennessee, Texas, Utah, Vermont, Virginia, Washington, West Virginia, Wisconsin and Wyoming.
 
-## States by subtopic
+## Which states CMS lists under each Chronic Disease subtopic
 
 ✓CMS lists the state under this subtopicBlank: not listed
 

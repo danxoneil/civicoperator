@@ -2,13 +2,13 @@ CMS topic 06.02 · Technology
 
 # Cybersecurity
 
-5 subtopics in CMS focus area [Technology](../../technology/); 35 states listed under at least one.
+CMS lists 35 states under the 5 subtopics of Cybersecurity, a topic in focus area [Technology](../../technology/). In the matrix below each row is a state and each column a subtopic; ✓ means CMS lists the state.
 
 ## Which states plan Cybersecurity work under the Rural Health Transformation Program?
 
 CMS's State Focus Area Documents list 35 states under Cybersecurity: Alabama, Alaska, Arizona, Arkansas, California, Colorado, Delaware, Florida, Georgia, Hawaii, Idaho, Illinois, Indiana, Louisiana, Maine, Massachusetts, Minnesota, Mississippi, Missouri, Nevada, New Hampshire, New Mexico, New York, North Dakota, Oklahoma, Oregon, South Carolina, Tennessee, Texas, Utah, Vermont, Virginia, Washington, West Virginia and Wisconsin.
 
-## States by subtopic
+## Which states CMS lists under each Cybersecurity subtopic
 
 ✓CMS lists the state under this subtopicBlank: not listed
 

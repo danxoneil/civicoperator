@@ -2,13 +2,13 @@ CMS topic 06.06 · Technology
 
 # Remote Patient Monitoring
 
-3 subtopics in CMS focus area [Technology](../../technology/); 48 states listed under at least one.
+CMS lists 48 states under the 3 subtopics of Remote Patient Monitoring, a topic in focus area [Technology](../../technology/). In the matrix below each row is a state and each column a subtopic; ✓ means CMS lists the state.
 
 ## Which states plan Remote Patient Monitoring work under the Rural Health Transformation Program?
 
 CMS's State Focus Area Documents list 48 states under Remote Patient Monitoring: Alabama, Alaska, Arizona, Arkansas, California, Colorado, Connecticut, Delaware, Florida, Hawaii, Idaho, Illinois, Indiana, Iowa, Kansas, Kentucky, Louisiana, Maine, Massachusetts, Michigan, Minnesota, Mississippi, Missouri, Montana, Nebraska, Nevada, New Hampshire, New Jersey, New Mexico, New York, North Carolina, North Dakota, Ohio, Oklahoma, Oregon, Pennsylvania, Rhode Island, South Carolina, South Dakota, Tennessee, Texas, Utah, Vermont, Virginia, Washington, West Virginia, Wisconsin and Wyoming.
 
-## States by subtopic
+## Which states CMS lists under each Remote Patient Monitoring subtopic
 
 ✓CMS lists the state under this subtopicBlank: not listed
 

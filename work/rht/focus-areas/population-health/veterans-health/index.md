@@ -2,13 +2,13 @@ CMS topic 01.05 · Population Health
 
 # Veterans’ Health
 
-2 subtopics in CMS focus area [Population Health](../../population-health/); 6 states listed under at least one.
+CMS lists 6 states under the 2 subtopics of Veterans’ Health, a topic in focus area [Population Health](../../population-health/). In the matrix below each row is a state and each column a subtopic; ✓ means CMS lists the state.
 
 ## Which states plan Veterans’ Health work under the Rural Health Transformation Program?
 
 CMS's State Focus Area Documents list 6 states under Veterans’ Health: Alabama, Michigan, Nebraska, Nevada, Texas and Wisconsin.
 
-## States by subtopic
+## Which states CMS lists under each Veterans’ Health subtopic
 
 ✓CMS lists the state under this subtopicBlank: not listed
 

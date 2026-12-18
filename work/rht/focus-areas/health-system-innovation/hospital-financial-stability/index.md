@@ -2,13 +2,13 @@ CMS topic 04.02 · Health System Innovation
 
 # Hospital Financial Stability
 
-5 subtopics in CMS focus area [Health System Innovation](../../health-system-innovation/); 42 states listed under at least one.
+CMS lists 42 states under the 5 subtopics of Hospital Financial Stability, a topic in focus area [Health System Innovation](../../health-system-innovation/). In the matrix below each row is a state and each column a subtopic; ✓ means CMS lists the state.
 
 ## Which states plan Hospital Financial Stability work under the Rural Health Transformation Program?
 
 CMS's State Focus Area Documents list 42 states under Hospital Financial Stability: Alabama, Alaska, Arizona, Arkansas, California, Colorado, Connecticut, Florida, Georgia, Hawaii, Idaho, Illinois, Iowa, Kansas, Louisiana, Maine, Maryland, Michigan, Minnesota, Mississippi, Montana, Nebraska, Nevada, New Hampshire, New Mexico, New York, North Carolina, North Dakota, Ohio, Oklahoma, Oregon, Rhode Island, South Carolina, South Dakota, Tennessee, Texas, Utah, Vermont, Washington, West Virginia, Wisconsin and Wyoming.
 
-## States by subtopic
+## Which states CMS lists under each Hospital Financial Stability subtopic
 
 ✓CMS lists the state under this subtopicBlank: not listed
 

@@ -2,13 +2,13 @@ CMS topic 04.03 · Health System Innovation
 
 # Medicaid Innovation
 
-5 subtopics in CMS focus area [Health System Innovation](../../health-system-innovation/); 35 states listed under at least one.
+CMS lists 35 states under the 5 subtopics of Medicaid Innovation, a topic in focus area [Health System Innovation](../../health-system-innovation/). In the matrix below each row is a state and each column a subtopic; ✓ means CMS lists the state.
 
 ## Which states plan Medicaid Innovation work under the Rural Health Transformation Program?
 
 CMS's State Focus Area Documents list 35 states under Medicaid Innovation: Alaska, Arizona, Colorado, Delaware, Florida, Georgia, Hawaii, Illinois, Indiana, Kansas, Kentucky, Louisiana, Maine, Maryland, Massachusetts, Michigan, Mississippi, Missouri, Montana, Nebraska, New Hampshire, New Jersey, New York, North Carolina, North Dakota, Ohio, Oklahoma, Oregon, South Dakota, Tennessee, Utah, Virginia, West Virginia, Wisconsin and Wyoming.
 
-## States by subtopic
+## Which states CMS lists under each Medicaid Innovation subtopic
 
 ✓CMS lists the state under this subtopicBlank: not listed
 

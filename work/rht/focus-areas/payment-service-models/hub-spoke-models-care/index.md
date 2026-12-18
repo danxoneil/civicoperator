@@ -2,13 +2,13 @@ CMS topic 03.07 · Payment & Service Models
 
 # Hub and Spoke Models of Care
 
-5 subtopics in CMS focus area [Payment & Service Models](../../payment-service-models/); 38 states listed under at least one.
+CMS lists 38 states under the 5 subtopics of Hub and Spoke Models of Care, a topic in focus area [Payment & Service Models](../../payment-service-models/). In the matrix below each row is a state and each column a subtopic; ✓ means CMS lists the state.
 
 ## Which states plan Hub and Spoke Models of Care work under the Rural Health Transformation Program?
 
 CMS's State Focus Area Documents list 38 states under Hub and Spoke Models of Care: Alabama, Alaska, Arizona, Arkansas, California, Connecticut, Delaware, Florida, Hawaii, Illinois, Indiana, Iowa, Kansas, Kentucky, Louisiana, Massachusetts, Michigan, Minnesota, Missouri, Montana, Nebraska, New Hampshire, New Jersey, New Mexico, New York, North Carolina, Ohio, Oklahoma, Oregon, Pennsylvania, Rhode Island, South Dakota, Tennessee, Vermont, Virginia, Washington, West Virginia and Wisconsin.
 
-## States by subtopic
+## Which states CMS lists under each Hub and Spoke Models of Care subtopic
 
 ✓CMS lists the state under this subtopicBlank: not listed
 

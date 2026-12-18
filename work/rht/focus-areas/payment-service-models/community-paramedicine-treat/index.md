@@ -2,13 +2,13 @@ CMS topic 03.06 · Payment & Service Models
 
 # Community Paramedicine & Treat-in-Place
 
-5 subtopics in CMS focus area [Payment & Service Models](../../payment-service-models/); 39 states listed under at least one.
+CMS lists 39 states under the 5 subtopics of Community Paramedicine & Treat-in-Place, a topic in focus area [Payment & Service Models](../../payment-service-models/). In the matrix below each row is a state and each column a subtopic; ✓ means CMS lists the state.
 
 ## Which states plan Community Paramedicine & Treat-in-Place work under the Rural Health Transformation Program?
 
 CMS's State Focus Area Documents list 39 states under Community Paramedicine & Treat-in-Place: Alabama, Alaska, Arkansas, Colorado, Connecticut, Delaware, Florida, Georgia, Hawaii, Idaho, Illinois, Indiana, Kansas, Kentucky, Louisiana, Maine, Maryland, Michigan, Minnesota, Mississippi, Missouri, Montana, Nebraska, New Hampshire, New Jersey, New Mexico, North Carolina, North Dakota, Ohio, Oklahoma, Oregon, Pennsylvania, South Carolina, Tennessee, Utah, Vermont, Virginia, West Virginia and Wyoming.
 
-## States by subtopic
+## Which states CMS lists under each Community Paramedicine & Treat-in-Place subtopic
 
 ✓CMS lists the state under this subtopicBlank: not listed
 

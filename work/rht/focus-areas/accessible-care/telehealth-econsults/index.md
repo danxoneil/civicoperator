@@ -2,13 +2,13 @@ CMS topic 05.04 · Accessible Care
 
 # Telehealth / eConsults
 
-3 subtopics in CMS focus area [Accessible Care](../../accessible-care/); 49 states listed under at least one.
+CMS lists 49 states under the 3 subtopics of Telehealth / eConsults, a topic in focus area [Accessible Care](../../accessible-care/). In the matrix below each row is a state and each column a subtopic; ✓ means CMS lists the state.
 
 ## Which states plan Telehealth / eConsults work under the Rural Health Transformation Program?
 
 CMS's State Focus Area Documents list 49 states under Telehealth / eConsults: Alabama, Alaska, Arizona, Arkansas, California, Colorado, Connecticut, Delaware, Florida, Georgia, Hawaii, Idaho, Illinois, Indiana, Iowa, Kansas, Kentucky, Louisiana, Maine, Maryland, Massachusetts, Michigan, Minnesota, Mississippi, Missouri, Montana, Nebraska, Nevada, New Hampshire, New Jersey, New Mexico, New York, North Carolina, North Dakota, Ohio, Oklahoma, Oregon, Pennsylvania, South Carolina, South Dakota, Tennessee, Texas, Utah, Vermont, Virginia, Washington, West Virginia, Wisconsin and Wyoming.
 
-## States by subtopic
+## Which states CMS lists under each Telehealth / eConsults subtopic
 
 ✓CMS lists the state under this subtopicBlank: not listed
 

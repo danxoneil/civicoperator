@@ -2,13 +2,13 @@ CMS topic 01.02 · Population Health
 
 # Maternal Health
 
-5 subtopics in CMS focus area [Population Health](../../population-health/); 46 states listed under at least one.
+CMS lists 46 states under the 5 subtopics of Maternal Health, a topic in focus area [Population Health](../../population-health/). In the matrix below each row is a state and each column a subtopic; ✓ means CMS lists the state.
 
 ## Which states plan Maternal Health work under the Rural Health Transformation Program?
 
 CMS's State Focus Area Documents list 46 states under Maternal Health: Alabama, Alaska, Arizona, Arkansas, California, Colorado, Connecticut, Delaware, Florida, Georgia, Hawaii, Idaho, Illinois, Indiana, Iowa, Kansas, Kentucky, Louisiana, Maine, Massachusetts, Michigan, Minnesota, Mississippi, Missouri, Nebraska, Nevada, New Hampshire, New Jersey, New Mexico, New York, North Carolina, North Dakota, Ohio, Oklahoma, Oregon, Pennsylvania, Rhode Island, South Dakota, Tennessee, Texas, Utah, Virginia, Washington, West Virginia, Wisconsin and Wyoming.
 
-## States by subtopic
+## Which states CMS lists under each Maternal Health subtopic
 
 ✓CMS lists the state under this subtopicBlank: not listed
 

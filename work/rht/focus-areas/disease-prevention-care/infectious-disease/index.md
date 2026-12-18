@@ -2,13 +2,13 @@ CMS topic 07.04 · Disease Prevention & Care
 
 # Infectious Disease
 
-5 subtopics in CMS focus area [Disease Prevention & Care](../../disease-prevention-care/); 10 states listed under at least one.
+CMS lists 10 states under the 5 subtopics of Infectious Disease, a topic in focus area [Disease Prevention & Care](../../disease-prevention-care/). In the matrix below each row is a state and each column a subtopic; ✓ means CMS lists the state.
 
 ## Which states plan Infectious Disease work under the Rural Health Transformation Program?
 
 CMS's State Focus Area Documents list 10 states under Infectious Disease: Alaska, Arizona, Delaware, Hawaii, Montana, Nebraska, New Jersey, North Dakota, Tennessee and Washington.
 
-## States by subtopic
+## Which states CMS lists under each Infectious Disease subtopic
 
 ✓CMS lists the state under this subtopicBlank: not listed
 

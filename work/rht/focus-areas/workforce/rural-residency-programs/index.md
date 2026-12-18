@@ -2,13 +2,13 @@ CMS topic 02.03 · Workforce
 
 # Rural Residency Programs & Rural Graduate Medical Education (GME)
 
-4 subtopics in CMS focus area [Workforce](../../workforce/); 41 states listed under at least one.
+CMS lists 41 states under the 4 subtopics of Rural Residency Programs & Rural Graduate Medical Education (GME), a topic in focus area [Workforce](../../workforce/). In the matrix below each row is a state and each column a subtopic; ✓ means CMS lists the state.
 
 ## Which states plan Rural Residency Programs & Rural Graduate Medical Education (GME) work under the Rural Health Transformation Program?
 
 CMS's State Focus Area Documents list 41 states under Rural Residency Programs & Rural Graduate Medical Education (GME): Alabama, Alaska, Arizona, Arkansas, California, Connecticut, Delaware, Florida, Georgia, Hawaii, Idaho, Illinois, Indiana, Kansas, Kentucky, Louisiana, Maine, Massachusetts, Michigan, Minnesota, Mississippi, Missouri, Montana, Nevada, New Hampshire, New Mexico, North Carolina, North Dakota, Oklahoma, Oregon, Pennsylvania, Rhode Island, Tennessee, Texas, Utah, Vermont, Virginia, Washington, West Virginia, Wisconsin and Wyoming.
 
-## States by subtopic
+## Which states CMS lists under each Rural Residency Programs & Rural Graduate Medical Education (GME) subtopic
 
 ✓CMS lists the state under this subtopicBlank: not listed
 

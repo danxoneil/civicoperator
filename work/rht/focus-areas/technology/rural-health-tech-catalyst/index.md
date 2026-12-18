@@ -2,13 +2,13 @@ CMS topic 06.07 · Technology
 
 # Rural Health Tech Catalyst Funding
 
-1 subtopic in CMS focus area [Technology](../../technology/); 8 states listed under at least one.
+CMS lists 8 states under the 1 subtopic of Rural Health Tech Catalyst Funding, a topic in focus area [Technology](../../technology/). In the matrix below each row is a state and each column a subtopic; ✓ means CMS lists the state.
 
 ## Which states plan Rural Health Tech Catalyst Funding work under the Rural Health Transformation Program?
 
 CMS's State Focus Area Documents list 8 states under Rural Health Tech Catalyst Funding: Delaware, Georgia, Louisiana, Massachusetts, Nebraska, South Carolina, Virginia and West Virginia.
 
-## States by subtopic
+## Which states CMS lists under each Rural Health Tech Catalyst Funding subtopic
 
 ✓CMS lists the state under this subtopicBlank: not listed
 

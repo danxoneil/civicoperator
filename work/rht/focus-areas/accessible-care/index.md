@@ -2,9 +2,9 @@ CMS focus area 05
 
 # Accessible Care
 
-5 CMS topics and 18 subtopics; CMS lists 50 states under at least one. Source: [CMS PDF](https://www.medicaid.gov/resources-for-states/rural-health/rhtp-resources/RHTP_Focus_Areas_05_Accessible_Care.pdf).
+CMS lists 50 states under its 5 topics in Accessible Care. Each row below is a state and each column one of those topics; the number is how many of the topic's subtopics (18 in all) list the state. Source: [CMS PDF](https://www.medicaid.gov/resources-for-states/rural-health/rhtp-resources/RHTP_Focus_Areas_05_Accessible_Care.pdf).
 
-## States by topic
+## Which states CMS lists under each Accessible Care topic
 
 Subtopics listed1234+Blank: CMS does not list the state under that topic
 

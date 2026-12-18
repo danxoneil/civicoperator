@@ -2,9 +2,9 @@ CMS focus area 02
 
 # Workforce
 
-5 CMS topics and 20 subtopics; CMS lists 50 states under at least one. Source: [CMS PDF](https://www.medicaid.gov/resources-for-states/rural-health/rhtp-resources/RHTP_Focus_Areas_02_Workforce.pdf).
+CMS lists 50 states under its 5 topics in Workforce. Each row below is a state and each column one of those topics; the number is how many of the topic's subtopics (20 in all) list the state. Source: [CMS PDF](https://www.medicaid.gov/resources-for-states/rural-health/rhtp-resources/RHTP_Focus_Areas_02_Workforce.pdf).
 
-## States by topic
+## Which states CMS lists under each Workforce topic
 
 Subtopics listed1234+Blank: CMS does not list the state under that topic
 

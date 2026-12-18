@@ -2,13 +2,13 @@ CMS topic 07.01 · Disease Prevention & Care
 
 # Cancer Prevention & Treatment
 
-5 subtopics in CMS focus area [Disease Prevention & Care](../../disease-prevention-care/); 23 states listed under at least one.
+CMS lists 23 states under the 5 subtopics of Cancer Prevention & Treatment, a topic in focus area [Disease Prevention & Care](../../disease-prevention-care/). In the matrix below each row is a state and each column a subtopic; ✓ means CMS lists the state.
 
 ## Which states plan Cancer Prevention & Treatment work under the Rural Health Transformation Program?
 
 CMS's State Focus Area Documents list 23 states under Cancer Prevention & Treatment: Alabama, Alaska, Arizona, Delaware, Florida, Hawaii, Idaho, Indiana, Iowa, Kansas, Louisiana, Minnesota, Nevada, New Jersey, New Mexico, New York, North Carolina, North Dakota, Oklahoma, Pennsylvania, Rhode Island, South Dakota and Utah.
 
-## States by subtopic
+## Which states CMS lists under each Cancer Prevention & Treatment subtopic
 
 ✓CMS lists the state under this subtopicBlank: not listed
 

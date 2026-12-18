@@ -2,13 +2,13 @@ CMS topic 04.01 · Health System Innovation
 
 # Emergency Medical Services (EMS) Modernization
 
-4 subtopics in CMS focus area [Health System Innovation](../../health-system-innovation/); 47 states listed under at least one.
+CMS lists 47 states under the 4 subtopics of Emergency Medical Services (EMS) Modernization, a topic in focus area [Health System Innovation](../../health-system-innovation/). In the matrix below each row is a state and each column a subtopic; ✓ means CMS lists the state.
 
 ## Which states plan Emergency Medical Services (EMS) Modernization work under the Rural Health Transformation Program?
 
 CMS's State Focus Area Documents list 47 states under Emergency Medical Services (EMS) Modernization: Alabama, Alaska, Arkansas, Colorado, Connecticut, Florida, Georgia, Hawaii, Idaho, Illinois, Indiana, Iowa, Kansas, Kentucky, Louisiana, Maine, Maryland, Massachusetts, Michigan, Minnesota, Mississippi, Missouri, Montana, Nebraska, Nevada, New Hampshire, New Jersey, New Mexico, New York, North Carolina, North Dakota, Ohio, Oklahoma, Oregon, Pennsylvania, Rhode Island, South Carolina, South Dakota, Tennessee, Texas, Utah, Vermont, Virginia, Washington, West Virginia, Wisconsin and Wyoming.
 
-## States by subtopic
+## Which states CMS lists under each Emergency Medical Services (EMS) Modernization subtopic
 
 ✓CMS lists the state under this subtopicBlank: not listed
 

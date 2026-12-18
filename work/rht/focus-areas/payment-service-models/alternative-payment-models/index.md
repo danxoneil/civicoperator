@@ -2,13 +2,13 @@ CMS topic 03.02 · Payment & Service Models
 
 # Alternative Payment Models
 
-5 subtopics in CMS focus area [Payment & Service Models](../../payment-service-models/); 38 states listed under at least one.
+CMS lists 38 states under the 5 subtopics of Alternative Payment Models, a topic in focus area [Payment & Service Models](../../payment-service-models/). In the matrix below each row is a state and each column a subtopic; ✓ means CMS lists the state.
 
 ## Which states plan Alternative Payment Models work under the Rural Health Transformation Program?
 
 CMS's State Focus Area Documents list 38 states under Alternative Payment Models: Alaska, Arizona, California, Colorado, Connecticut, Delaware, Florida, Georgia, Hawaii, Illinois, Indiana, Kansas, Kentucky, Louisiana, Maine, Maryland, Massachusetts, Michigan, Minnesota, Mississippi, Missouri, Montana, Nebraska, Nevada, New Hampshire, North Carolina, North Dakota, Ohio, Oklahoma, Oregon, Rhode Island, South Dakota, Tennessee, Utah, Vermont, Virginia, Washington and West Virginia.
 
-## States by subtopic
+## Which states CMS lists under each Alternative Payment Models subtopic
 
 ✓CMS lists the state under this subtopicBlank: not listed
 

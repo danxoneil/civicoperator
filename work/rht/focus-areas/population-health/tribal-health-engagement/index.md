@@ -2,13 +2,13 @@ CMS topic 01.04 · Population Health
 
 # Tribal Health & Engagement
 
-4 subtopics in CMS focus area [Population Health](../../population-health/); 25 states listed under at least one.
+CMS lists 25 states under the 4 subtopics of Tribal Health & Engagement, a topic in focus area [Population Health](../../population-health/). In the matrix below each row is a state and each column a subtopic; ✓ means CMS lists the state.
 
 ## Which states plan Tribal Health & Engagement work under the Rural Health Transformation Program?
 
 CMS's State Focus Area Documents list 25 states under Tribal Health & Engagement: Alaska, Arizona, California, Colorado, Connecticut, Idaho, Maine, Michigan, Minnesota, Montana, Nebraska, Nevada, New Mexico, North Carolina, North Dakota, Oklahoma, Oregon, Rhode Island, South Dakota, Texas, Utah, Virginia, Washington, Wisconsin and Wyoming.
 
-## States by subtopic
+## Which states CMS lists under each Tribal Health & Engagement subtopic
 
 ✓CMS lists the state under this subtopicBlank: not listed
 

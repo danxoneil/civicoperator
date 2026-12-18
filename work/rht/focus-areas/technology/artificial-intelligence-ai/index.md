@@ -2,13 +2,13 @@ CMS topic 06.01 · Technology
 
 # Artificial Intelligence (AI) Tools
 
-5 subtopics in CMS focus area [Technology](../../technology/); 40 states listed under at least one.
+CMS lists 40 states under the 5 subtopics of Artificial Intelligence (AI) Tools, a topic in focus area [Technology](../../technology/). In the matrix below each row is a state and each column a subtopic; ✓ means CMS lists the state.
 
 ## Which states plan Artificial Intelligence (AI) Tools work under the Rural Health Transformation Program?
 
 CMS's State Focus Area Documents list 40 states under Artificial Intelligence (AI) Tools: Alaska, Arkansas, Connecticut, Delaware, Florida, Georgia, Hawaii, Idaho, Illinois, Indiana, Iowa, Kansas, Kentucky, Louisiana, Maine, Maryland, Massachusetts, Michigan, Minnesota, Mississippi, Missouri, Nevada, New Hampshire, New Mexico, New York, North Carolina, North Dakota, Oklahoma, Oregon, Pennsylvania, South Carolina, South Dakota, Tennessee, Texas, Utah, Vermont, Virginia, Washington, West Virginia and Wisconsin.
 
-## States by subtopic
+## Which states CMS lists under each Artificial Intelligence (AI) Tools subtopic
 
 ✓CMS lists the state under this subtopicBlank: not listed
 

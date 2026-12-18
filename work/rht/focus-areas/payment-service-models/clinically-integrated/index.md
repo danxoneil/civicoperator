@@ -2,13 +2,13 @@ CMS topic 03.05 · Payment & Service Models
 
 # Clinically Integrated Networks (CINs) / Regionalized Care
 
-5 subtopics in CMS focus area [Payment & Service Models](../../payment-service-models/); 44 states listed under at least one.
+CMS lists 44 states under the 5 subtopics of Clinically Integrated Networks (CINs) / Regionalized Care, a topic in focus area [Payment & Service Models](../../payment-service-models/). In the matrix below each row is a state and each column a subtopic; ✓ means CMS lists the state.
 
 ## Which states plan Clinically Integrated Networks (CINs) / Regionalized Care work under the Rural Health Transformation Program?
 
 CMS's State Focus Area Documents list 44 states under Clinically Integrated Networks (CINs) / Regionalized Care: Alabama, Alaska, Arizona, Arkansas, California, Colorado, Connecticut, Florida, Georgia, Idaho, Illinois, Indiana, Iowa, Kansas, Kentucky, Louisiana, Maine, Massachusetts, Michigan, Minnesota, Mississippi, Nebraska, Nevada, New Hampshire, New Jersey, New Mexico, New York, North Carolina, North Dakota, Ohio, Oklahoma, Oregon, Pennsylvania, Rhode Island, South Dakota, Tennessee, Texas, Utah, Vermont, Virginia, Washington, West Virginia, Wisconsin and Wyoming.
 
-## States by subtopic
+## Which states CMS lists under each Clinically Integrated Networks (CINs) / Regionalized Care subtopic
 
 ✓CMS lists the state under this subtopicBlank: not listed
 

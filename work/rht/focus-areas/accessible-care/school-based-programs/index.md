@@ -2,13 +2,13 @@ CMS topic 05.03 · Accessible Care
 
 # School-Based Programs
 
-3 subtopics in CMS focus area [Accessible Care](../../accessible-care/); 35 states listed under at least one.
+CMS lists 35 states under the 3 subtopics of School-Based Programs, a topic in focus area [Accessible Care](../../accessible-care/). In the matrix below each row is a state and each column a subtopic; ✓ means CMS lists the state.
 
 ## Which states plan School-Based Programs work under the Rural Health Transformation Program?
 
 CMS's State Focus Area Documents list 35 states under School-Based Programs: Alabama, Alaska, Arizona, Arkansas, California, Connecticut, Delaware, Georgia, Hawaii, Idaho, Illinois, Iowa, Kentucky, Louisiana, Maine, Maryland, Massachusetts, Michigan, Mississippi, Montana, Nevada, New Hampshire, New Mexico, New York, North Carolina, North Dakota, Ohio, Oklahoma, Oregon, Rhode Island, Tennessee, Utah, Washington, West Virginia and Wisconsin.
 
-## States by subtopic
+## Which states CMS lists under each School-Based Programs subtopic
 
 ✓CMS lists the state under this subtopicBlank: not listed
 

@@ -2,13 +2,13 @@ CMS topic 01.03 · Population Health
 
 # Pediatrics
 
-5 subtopics in CMS focus area [Population Health](../../population-health/); 26 states listed under at least one.
+CMS lists 26 states under the 5 subtopics of Pediatrics, a topic in focus area [Population Health](../../population-health/). In the matrix below each row is a state and each column a subtopic; ✓ means CMS lists the state.
 
 ## Which states plan Pediatrics work under the Rural Health Transformation Program?
 
 CMS's State Focus Area Documents list 26 states under Pediatrics: Alaska, Arizona, Delaware, Georgia, Hawaii, Idaho, Illinois, Indiana, Kansas, Kentucky, Massachusetts, Mississippi, Montana, Nebraska, New Mexico, New York, North Carolina, North Dakota, Ohio, Oregon, Rhode Island, South Dakota, Tennessee, Utah, Virginia and West Virginia.
 
-## States by subtopic
+## Which states CMS lists under each Pediatrics subtopic
 
 ✓CMS lists the state under this subtopicBlank: not listed
 

@@ -2,13 +2,13 @@ CMS topic 02.02 · Workforce
 
 # Early Career Exposure / High School Programs
 
-3 subtopics in CMS focus area [Workforce](../../workforce/); 45 states listed under at least one.
+CMS lists 45 states under the 3 subtopics of Early Career Exposure / High School Programs, a topic in focus area [Workforce](../../workforce/). In the matrix below each row is a state and each column a subtopic; ✓ means CMS lists the state.
 
 ## Which states plan Early Career Exposure / High School Programs work under the Rural Health Transformation Program?
 
 CMS's State Focus Area Documents list 45 states under Early Career Exposure / High School Programs: Alabama, Alaska, Arizona, Arkansas, California, Colorado, Connecticut, Delaware, Florida, Georgia, Hawaii, Idaho, Illinois, Indiana, Kansas, Kentucky, Louisiana, Maine, Maryland, Massachusetts, Michigan, Minnesota, Mississippi, Missouri, Montana, Nebraska, Nevada, New Hampshire, New Mexico, New York, North Carolina, North Dakota, Ohio, Oklahoma, Oregon, Pennsylvania, Rhode Island, Tennessee, Texas, Utah, Virginia, Washington, West Virginia, Wisconsin and Wyoming.
 
-## States by subtopic
+## Which states CMS lists under each Early Career Exposure / High School Programs subtopic
 
 ✓CMS lists the state under this subtopicBlank: not listed
 

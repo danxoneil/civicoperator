@@ -2,13 +2,13 @@ CMS topic 08.02 · Health Promotion
 
 # Physical Activity
 
-3 subtopics in CMS focus area [Health Promotion](../../health-promotion/); 33 states listed under at least one.
+CMS lists 33 states under the 3 subtopics of Physical Activity, a topic in focus area [Health Promotion](../../health-promotion/). In the matrix below each row is a state and each column a subtopic; ✓ means CMS lists the state.
 
 ## Which states plan Physical Activity work under the Rural Health Transformation Program?
 
 CMS's State Focus Area Documents list 33 states under Physical Activity: Alabama, Alaska, Arizona, Arkansas, Connecticut, Delaware, Hawaii, Illinois, Indiana, Kansas, Kentucky, Louisiana, Michigan, Minnesota, Mississippi, Nebraska, Nevada, New Hampshire, New Jersey, New Mexico, North Carolina, North Dakota, Ohio, Oklahoma, Oregon, Pennsylvania, South Carolina, Tennessee, Texas, Utah, Virginia, West Virginia and Wyoming.
 
-## States by subtopic
+## Which states CMS lists under each Physical Activity subtopic
 
 ✓CMS lists the state under this subtopicBlank: not listed
 

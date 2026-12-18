@@ -2,13 +2,13 @@ CMS topic 08.01 · Health Promotion
 
 # Healthy Eating and Farming
 
-3 subtopics in CMS focus area [Health Promotion](../../health-promotion/); 31 states listed under at least one.
+CMS lists 31 states under the 3 subtopics of Healthy Eating and Farming, a topic in focus area [Health Promotion](../../health-promotion/). In the matrix below each row is a state and each column a subtopic; ✓ means CMS lists the state.
 
 ## Which states plan Healthy Eating and Farming work under the Rural Health Transformation Program?
 
 CMS's State Focus Area Documents list 31 states under Healthy Eating and Farming: Alabama, Alaska, Arizona, Arkansas, Colorado, Connecticut, Delaware, Florida, Hawaii, Idaho, Indiana, Kentucky, Louisiana, Maine, Maryland, Massachusetts, Minnesota, Montana, Nebraska, New Hampshire, New Jersey, North Carolina, North Dakota, Ohio, Oklahoma, Oregon, Tennessee, Texas, Utah, Virginia and West Virginia.
 
-## States by subtopic
+## Which states CMS lists under each Healthy Eating and Farming subtopic
 
 ✓CMS lists the state under this subtopicBlank: not listed
 

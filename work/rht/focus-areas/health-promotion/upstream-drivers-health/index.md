@@ -2,13 +2,13 @@ CMS topic 08.03 · Health Promotion
 
 # Upstream Drivers of Health
 
-5 subtopics in CMS focus area [Health Promotion](../../health-promotion/); 46 states listed under at least one.
+CMS lists 46 states under the 5 subtopics of Upstream Drivers of Health, a topic in focus area [Health Promotion](../../health-promotion/). In the matrix below each row is a state and each column a subtopic; ✓ means CMS lists the state.
 
 ## Which states plan Upstream Drivers of Health work under the Rural Health Transformation Program?
 
 CMS's State Focus Area Documents list 46 states under Upstream Drivers of Health: Alabama, Alaska, Arizona, Arkansas, California, Colorado, Connecticut, Delaware, Florida, Georgia, Hawaii, Illinois, Indiana, Iowa, Kansas, Kentucky, Louisiana, Maryland, Massachusetts, Michigan, Minnesota, Mississippi, Missouri, Montana, Nebraska, New Hampshire, New Jersey, New Mexico, New York, North Carolina, North Dakota, Ohio, Oklahoma, Oregon, Pennsylvania, Rhode Island, South Carolina, South Dakota, Tennessee, Texas, Utah, Vermont, Virginia, Washington, West Virginia and Wisconsin.
 
-## States by subtopic
+## Which states CMS lists under each Upstream Drivers of Health subtopic
 
 ✓CMS lists the state under this subtopicBlank: not listed
 

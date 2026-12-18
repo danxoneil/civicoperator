@@ -2,13 +2,13 @@ CMS topic 03.08 · Payment & Service Models
 
 # Program of All-Inclusive Care for the Elderly (PACE)
 
-2 subtopics in CMS focus area [Payment & Service Models](../../payment-service-models/); 9 states listed under at least one.
+CMS lists 9 states under the 2 subtopics of Program of All-Inclusive Care for the Elderly (PACE), a topic in focus area [Payment & Service Models](../../payment-service-models/). In the matrix below each row is a state and each column a subtopic; ✓ means CMS lists the state.
 
 ## Which states plan Program of All-Inclusive Care for the Elderly (PACE) work under the Rural Health Transformation Program?
 
 CMS's State Focus Area Documents list 9 states under Program of All-Inclusive Care for the Elderly (PACE): Connecticut, Kansas, Louisiana, Michigan, North Dakota, Oklahoma, Pennsylvania, Rhode Island and West Virginia.
 
-## States by subtopic
+## Which states CMS lists under each Program of All-Inclusive Care for the Elderly (PACE) subtopic
 
 ✓CMS lists the state under this subtopicBlank: not listed
 

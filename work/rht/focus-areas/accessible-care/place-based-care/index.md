@@ -2,13 +2,13 @@ CMS topic 05.02 · Accessible Care
 
 # Place-Based Care
 
-4 subtopics in CMS focus area [Accessible Care](../../accessible-care/); 31 states listed under at least one.
+CMS lists 31 states under the 4 subtopics of Place-Based Care, a topic in focus area [Accessible Care](../../accessible-care/). In the matrix below each row is a state and each column a subtopic; ✓ means CMS lists the state.
 
 ## Which states plan Place-Based Care work under the Rural Health Transformation Program?
 
 CMS's State Focus Area Documents list 31 states under Place-Based Care: Alaska, Arizona, Arkansas, Colorado, Delaware, Florida, Hawaii, Idaho, Illinois, Iowa, Kentucky, Louisiana, Maine, Maryland, Massachusetts, Michigan, Minnesota, Nebraska, New Hampshire, New Mexico, North Carolina, Oregon, Rhode Island, South Carolina, Tennessee, Utah, Vermont, Virginia, West Virginia, Wisconsin and Wyoming.
 
-## States by subtopic
+## Which states CMS lists under each Place-Based Care subtopic
 
 ✓CMS lists the state under this subtopicBlank: not listed
 

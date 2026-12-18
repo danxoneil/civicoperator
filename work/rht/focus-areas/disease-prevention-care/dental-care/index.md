@@ -2,13 +2,13 @@ CMS topic 07.03 · Disease Prevention & Care
 
 # Dental Care
 
-4 subtopics in CMS focus area [Disease Prevention & Care](../../disease-prevention-care/); 42 states listed under at least one.
+CMS lists 42 states under the 4 subtopics of Dental Care, a topic in focus area [Disease Prevention & Care](../../disease-prevention-care/). In the matrix below each row is a state and each column a subtopic; ✓ means CMS lists the state.
 
 ## Which states plan Dental Care work under the Rural Health Transformation Program?
 
 CMS's State Focus Area Documents list 42 states under Dental Care: Alabama, Alaska, Arizona, Arkansas, California, Colorado, Connecticut, Delaware, Florida, Georgia, Hawaii, Idaho, Indiana, Iowa, Kansas, Kentucky, Maine, Maryland, Massachusetts, Michigan, Minnesota, Mississippi, Missouri, Montana, Nebraska, New Hampshire, New Mexico, New York, North Carolina, North Dakota, Ohio, Oklahoma, Oregon, Pennsylvania, Rhode Island, Tennessee, Utah, Vermont, Virginia, Washington, Wisconsin and Wyoming.
 
-## States by subtopic
+## Which states CMS lists under each Dental Care subtopic
 
 ✓CMS lists the state under this subtopicBlank: not listed
 

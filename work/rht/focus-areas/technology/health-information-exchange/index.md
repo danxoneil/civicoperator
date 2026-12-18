@@ -2,13 +2,13 @@ CMS topic 06.04 · Technology
 
 # Health Information Exchange (HIE) Connectivity & Data Sharing
 
-5 subtopics in CMS focus area [Technology](../../technology/); 47 states listed under at least one.
+CMS lists 47 states under the 5 subtopics of Health Information Exchange (HIE) Connectivity & Data Sharing, a topic in focus area [Technology](../../technology/). In the matrix below each row is a state and each column a subtopic; ✓ means CMS lists the state.
 
 ## Which states plan Health Information Exchange (HIE) Connectivity & Data Sharing work under the Rural Health Transformation Program?
 
 CMS's State Focus Area Documents list 47 states under Health Information Exchange (HIE) Connectivity & Data Sharing: Alabama, Alaska, Arizona, Arkansas, California, Colorado, Connecticut, Delaware, Florida, Georgia, Hawaii, Idaho, Illinois, Indiana, Iowa, Kansas, Kentucky, Louisiana, Maine, Maryland, Massachusetts, Michigan, Minnesota, Mississippi, Missouri, Montana, Nebraska, Nevada, New Hampshire, New Mexico, New York, North Carolina, North Dakota, Ohio, Oklahoma, Oregon, Pennsylvania, South Dakota, Tennessee, Texas, Utah, Vermont, Virginia, Washington, West Virginia, Wisconsin and Wyoming.
 
-## States by subtopic
+## Which states CMS lists under each Health Information Exchange (HIE) Connectivity & Data Sharing subtopic
 
 ✓CMS lists the state under this subtopicBlank: not listed
 
