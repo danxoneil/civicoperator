@@ -87,35 +87,4 @@ Entries per state: AK 53, AL 46, AR 36, AZ 34, CA 28, CO 68, CT 47, DE 39, FL 40
 repeated_text (similarity >= 0.8): 145 entries in 77 pairs
   of which repeat an earlier-keyed entry: 74
 
-Families used: 27 of 28 defined
-  Behavioral health                          entries  125  states 49
-  Maternal & child health                    entries  124  states 47
-  School-based care                          entries   37  states 35
-  Tribal & veterans health                   entries   41  states 26
-  Community health workers & navigation      entries   76  states 44
-  Workforce pipeline & training              entries  122  states 50
-  Residency & GME                            entries   55  states 41
-  Workforce incentives                       entries   74  states 49
-  Value-based payment & Medicaid             entries  116  states 42
-  Aging in place & PACE                      entries   35  states 20
-  Hospital stability & right-sizing          entries  202  states 49
-  Regional networks & hubs                   entries  148  states 50
-  Mobile health & community paramedicine     entries  163  states 49
-  EMS & transportation                       entries  116  states 49
-  Telehealth & remote monitoring             entries  124  states 50
-  EHR, HIE & data                            entries  140  states 49
-  AI & tech innovation funds                 entries  103  states 41
-  Cybersecurity                              entries   49  states 35
-  Patient engagement & digital access        entries   39  states 39
-  Pharmacy                                   entries   26  states 20
-  Primary care & chronic disease             entries  175  states 50
-  Cancer                                     entries   31  states 19
-  Dental                                     entries   42  states 35
-  Infectious disease                         entries   16  states 10
-  Food & nutrition                           entries   39  states 31
-  Physical activity                          entries   41  states 33
-  Upstream drivers & social care             entries   69  states 46
-  Program administration & evaluation        entries    0  states  0
-family_primary true: 1058
-
 ERRORS: 0

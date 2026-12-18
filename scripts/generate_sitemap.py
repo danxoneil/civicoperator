@@ -37,6 +37,8 @@ EXCLUDE_DIRS = {
 }
 
 REFRESH_RE = re.compile(r'http-equiv=["\']?refresh', re.IGNORECASE)
+# Pages that ask not to be indexed (e.g. the focus-area search and compare tools).
+NOINDEX_RE = re.compile(r'<meta\s+name=["\']robots["\']\s+content=["\'][^"\']*noindex', re.IGNORECASE)
 
 
 def is_redirect_stub(path: Path) -> bool:
@@ -45,7 +47,7 @@ def is_redirect_stub(path: Path) -> bool:
         head = path.read_text(encoding="utf-8", errors="ignore")[:2048]
     except OSError:
         return False
-    return bool(REFRESH_RE.search(head))
+    return bool(REFRESH_RE.search(head) or NOINDEX_RE.search(head))
 
 
 def url_for(rel: Path) -> str:

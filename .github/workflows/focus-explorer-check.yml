@@ -12,11 +12,13 @@ on:
     paths:
       - "state-spending-monitor/focus_explorer/**"
       - "work/rht/focus-areas/**"
+      - "scripts/generate_markdown.py"
       - ".github/workflows/focus-explorer-check.yml"
   pull_request:
     paths:
       - "state-spending-monitor/focus_explorer/**"
       - "work/rht/focus-areas/**"
+      - "scripts/generate_markdown.py"
       - ".github/workflows/focus-explorer-check.yml"
   workflow_dispatch:
 
