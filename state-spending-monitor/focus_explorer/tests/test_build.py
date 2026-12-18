@@ -121,3 +121,10 @@ def test_dev_build_renders_fake_overlay(tmp_path):
     build(out, "--dev-overlay", "--no-markdown")
     assert "devbanner" in (out / "index.html").read_text(encoding="utf-8")
     assert not (out / "data" / "overlay.json").exists()
+
+
+def test_home_states_dates_and_limits(site):
+    home = (site / "index.html").read_text(encoding="utf-8")
+    for text in ("Dates and limits", "September 25, 2026", "December 9, 2026", "December 18, 2026",
+                 "They are not awards, contracts or spending"):
+        assert text in home, text

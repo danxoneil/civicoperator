@@ -28,6 +28,8 @@ published here. --overlay PATH exists for a private build outside this repo;
 from __future__ import annotations
 
 import argparse
+import datetime
+import email.utils
 import html
 import json
 import re
@@ -44,6 +46,7 @@ SITE, DATA = ROOT / "site", ROOT / "data"
 PUBLIC_OUT = REPO / "work" / "rht" / "focus-areas"
 SITE_URL = "https://www.civicoperator.com"
 BASE_URL = f"{SITE_URL}/work/rht/focus-areas/"
+FIRST_PUBLISHED = "2026-12-18"                          # the explorer's first public build
 PROFILE_URL = "/work/rht/states/"                       # Civic Operator's state profiles
 
 NAME = "CMS Rural Health Transformation Program State Focus Area Explorer"
@@ -107,10 +110,19 @@ def anchor(key: str) -> str:
 
 
 # --------------------------------------------------------------------- model
+def long_date(iso: str) -> str:
+    """2026-09-25 -> September 25, 2026"""
+    d = datetime.date.fromisoformat(iso)
+    return f"{d.strftime('%B')} {d.day}, {d.year}"
+
+
 class Model:
     def __init__(self, doc: dict):
         self.as_of = doc["source"]["cms_as_of"]
         self.retrieved = doc["source"]["retrieved"]
+        # CMS prints no publication date; the PDFs' Last-Modified on medicaid.gov is the best evidence.
+        self.posted = max(email.utils.parsedate_to_datetime(f["last_modified"]).date()
+                          for f in doc["source"]["files"]).isoformat()
         self.index_url = doc["source"]["index"]
         self.note = doc["cms_note"]
         self.totals = doc["totals"]
@@ -416,23 +428,36 @@ gtag('config', 'G-H2EB005NB5', {{ page_type: 'reference_tool' }});
     <p><a href="{esc(m.index_url)}" rel="noopener">CMS's eight <strong>State Focus Area Documents</strong></a> list what every state planned for Budget Period 1 of the Rural Health Transformation Program, sorted into focus areas, topics and subtopics. This explorer puts them in one place: browse by state, by focus area or by activity, and read each state's CMS text word for word, linked to its page in the source PDF.</p>
   </div>
   {self.stats([(f"{t['entries']:,}", "state entries"), (len(m.states), "states"), (t['subtopics'], "subtopics"), (t['topics'], "CMS topics"), (t['focus_areas'], "focus areas")])}"""
+        mism = [x for x in m.subs if len(x["entries"]) != x["count"]]
+        mism_txt = "".join(
+            f' CMS\'s printed state count is off in {esc(x["title"])} (it prints {x["count"]} and lists '
+            f'{len(x["entries"])}); every listing is kept.' for x in mism)
+        dates = f"""
+    <section class="dates" aria-labelledby="dates-h">
+      <h2 id="dates-h">Dates and limits</h2>
+      <dl>
+        <div><dt>States' plans verified</dt><dd><strong>{long_date(m.as_of)}</strong>. This is CMS's own &ldquo;as of&rdquo; date: anything a state changed after it is not reflected.</dd></div>
+        <div><dt>CMS posted the documents</dt><dd><strong>{long_date(m.posted)}</strong>, on <a href="{esc(m.index_url)}" rel="noopener">medicaid.gov</a>. CMS prints no publication date; this is the date on CMS's files.</dd></div>
+        <div><dt>This explorer</dt><dd>Built from the PDFs as downloaded on <strong>{long_date(m.retrieved)}</strong> and first published {long_date(FIRST_PUBLISHED)}. If CMS revises the documents, this explorer lags until it is rebuilt.</dd></div>
+      </dl>
+      <p><strong>Limits.</strong> These are the plans states described for Budget Period 1, sorted by CMS. They are not awards, contracts or spending, and they say nothing about how much money goes to any activity. An entry means CMS lists a state under a subtopic; the same work often appears under several subtopics ({n_rep} entries repeat text), so count states and never add entries up.{mism_txt} Unofficial; not affiliated with CMS.</p>
+      <details><summary>CMS's note at the front of each document</summary>
+        <blockquote>{note}<p><small>Footnote: {esc(m.note['footnote'])}</small></p></blockquote>
+      </details>
+    </section>"""
         body = f"""
+    {dates}
     <h2 class="vh">Pick a state</h2>
     <p class="lede">Pick a state to read every CMS listing for it. States sit roughly where they are on the map; the number is how many of CMS's {t['subtopics']} subtopics list the state. To see which states share a focus area, use the <a href="{self.rel(cur, 'matrix/')}">Matrix</a>; to compare two or three states, <a href="{self.rel(cur, 'compare/')}">compare states</a>.</p>
-    {self.tilemap(cur)}
-    <details class="caveat">
-      <summary><strong>Read first:</strong> verified by states as of {esc(m.as_of)}. An entry is CMS's listing of a state under a subtopic, not a project or a dollar amount, and the same work can appear under several subtopics.</summary>
-      <p>CMS's note at the front of each State Focus Area Document, quoted in full:</p>
-      <blockquote>{note}<p><small>Footnote: {esc(m.note['footnote'])}</small></p></blockquote>
-      <p>{n_rep} entries repeat text the same state has under another subtopic, so never add entries up as if they were projects. Totals count states or topics.</p>
-    </details>"""
+    {self.tilemap(cur)}"""
         graph = [{"@type": "Dataset", "@id": BASE_URL + "#dataset", "name": NAME,
                   "description": ("Every state's listing in CMS's Rural Health Transformation Program State Focus Area "
                                   "Documents (Budget Period 1), quoted verbatim and organized by CMS focus area, topic and "
                                   "subtopic. Unofficial; not affiliated with CMS."),
                   "url": BASE_URL, "creator": {"@type": "Organization", "name": "Civic Operator LLC", "url": f"{SITE_URL}/"},
                   "isBasedOn": [f["url"] for f in m.fas], "spatialCoverage": "United States",
-                  "temporalCoverage": "2026", "dateModified": m.retrieved, "isAccessibleForFree": True,
+                  "temporalCoverage": "2026", "datePublished": FIRST_PUBLISHED, "dateModified": m.retrieved,
+                  "isAccessibleForFree": True,
                   "keywords": ["Rural Health Transformation Program", "RHTP", "CMS", "state focus areas"]
                   + [f["title"] for f in m.fas],
                   "variableMeasured": "CMS listing of a state under a focus-area subtopic"},
