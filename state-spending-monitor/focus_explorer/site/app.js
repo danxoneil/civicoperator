@@ -247,6 +247,10 @@ function filtered({ ignore = [] } = {}) {
 /* ------------------------------------------------------------ chrome */
 function buildChrome() {
   $$('[data-asof]').forEach((el) => { el.textContent = D.meta.cms_as_of; });
+  const t0 = D.meta.totals;
+  $('#stats').innerHTML = [[t0.entries.toLocaleString(), 'state entries'], [D.states.length, 'states'],
+    [t0.subtopics, 'subtopics'], [t0.topics, 'CMS topics'], [t0.focus_areas, 'focus areas']]
+    .map(([n, l]) => `<div class="stat"><div class="num">${n}</div><div class="lbl">${l}</div></div>`).join('');
   const n = D.meta.cms_note;
   $('#caveatBody').innerHTML = `
     <p>CMS's note at the front of each State Focus Area Document, quoted in full:</p>
