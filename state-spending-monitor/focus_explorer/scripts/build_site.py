@@ -413,7 +413,7 @@ gtag('config', 'G-H2EB005NB5', {{ page_type: 'reference_tool' }});
         n_rep = sum(1 for e in m.entries if e["rep"])
         note = "".join(f"<p>{esc(p)}</p>" for p in m.note["paragraphs"])
         lede = f"""<div class="intro">
-    <p>CMS's eight <strong>State Focus Area Documents</strong> list what every state planned for Budget Period 1 of the Rural Health Transformation Program, sorted into focus areas, topics and subtopics. This explorer puts them in one place: browse by state, by focus area or by activity, and read each state's CMS text word for word, linked to its page in the source PDF.</p>
+    <p><a href="{esc(m.index_url)}" rel="noopener">CMS's eight <strong>State Focus Area Documents</strong></a> list what every state planned for Budget Period 1 of the Rural Health Transformation Program, sorted into focus areas, topics and subtopics. This explorer puts them in one place: browse by state, by focus area or by activity, and read each state's CMS text word for word, linked to its page in the source PDF.</p>
   </div>
   {self.stats([(f"{t['entries']:,}", "state entries"), (len(m.states), "states"), (t['subtopics'], "subtopics"), (t['topics'], "CMS topics"), (t['focus_areas'], "focus areas")])}"""
         body = f"""

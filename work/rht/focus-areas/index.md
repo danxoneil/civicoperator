@@ -1,6 +1,6 @@
 # CMS Rural Health Transformation Program State Focus Area Explorer Unofficial
 
-CMS's eight **State Focus Area Documents** list what every state planned for Budget Period 1 of the Rural Health Transformation Program, sorted into focus areas, topics and subtopics. This explorer puts them in one place: browse by state, by focus area or by activity, and read each state's CMS text word for word, linked to its page in the source PDF.
+[CMS's eight **State Focus Area Documents**](https://www.medicaid.gov/resources-for-states/rural-health/state-data-maps/state-focus-area-documents) list what every state planned for Budget Period 1 of the Rural Health Transformation Program, sorted into focus areas, topics and subtopics. This explorer puts them in one place: browse by state, by focus area or by activity, and read each state's CMS text word for word, linked to its page in the source PDF.
 
 2,328
 
