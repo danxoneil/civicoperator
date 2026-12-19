@@ -18,7 +18,9 @@ Re-run whenever pages are added or removed (e.g. in the nightly state build).
 
 from __future__ import annotations
 
+import datetime
 import re
+import subprocess
 import sys
 from pathlib import Path
 
@@ -73,11 +75,52 @@ def collect(root: Path) -> list[str]:
     return sorted(urls, key=lambda u: (u != f"{BASE}/", u))
 
 
-def render(urls: list[str]) -> str:
+def _git(root: Path, *args: str) -> str:
+    return subprocess.run(["git", "-C", str(root), *args], capture_output=True,
+                          text=True, check=True).stdout
+
+
+def lastmod_by_url(root: Path) -> dict[str, str]:
+    """URL -> YYYY-MM-DD of the last commit that touched its .html file.
+
+    Crawlers (Google, Bing) use <lastmod> to decide what to recrawl first, and
+    distrust it when it is wrong, so it comes from git history, never from
+    "today". Files modified but not yet committed (the nightly build writes the
+    pages, then runs this, then commits) get today's date, since they are about
+    to be committed. Returns {} -- no <lastmod> at all -- outside git or in a
+    shallow clone, where every file would wrongly share one commit date.
+    """
+    try:
+        if _git(root, "rev-parse", "--is-shallow-repository").strip() != "false":
+            print("Shallow or unknown git history: writing sitemap without <lastmod>.")
+            return {}
+        log = _git(root, "log", "--format=%x00%cs", "--name-only", "--", "*.html")
+        dirty = _git(root, "status", "--porcelain", "--", "*.html")
+    except (OSError, subprocess.CalledProcessError):
+        print("git unavailable: writing sitemap without <lastmod>.")
+        return {}
+    dates: dict[str, str] = {}
+    current = ""
+    for line in log.splitlines():  # newest commit first, so keep the first date seen
+        if line.startswith("\x00"):
+            current = line[1:]
+        elif line.strip():
+            dates.setdefault(url_for(Path(line.strip())), current)
+    today = datetime.date.today().isoformat()
+    for line in dirty.splitlines():
+        path = line[3:].strip().strip('"')
+        if path:
+            dates[url_for(Path(path))] = today
+    return dates
+
+
+def render(urls: list[str], lastmod: dict[str, str] | None = None) -> str:
+    lastmod = lastmod or {}
     lines = ['<?xml version="1.0" encoding="UTF-8"?>',
              '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
     for u in urls:
-        lines.append(f"  <url><loc>{u}</loc></url>")
+        lm = f"<lastmod>{lastmod[u]}</lastmod>" if u in lastmod else ""
+        lines.append(f"  <url><loc>{u}</loc>{lm}</url>")
     lines.append("</urlset>")
     return "\n".join(lines) + "\n"
 
@@ -86,8 +129,10 @@ def main() -> int:
     root = Path(__file__).resolve().parent.parent
     urls = collect(root)
     out = root / "sitemap.xml"
-    out.write_text(render(urls), encoding="utf-8")
-    print(f"Wrote {out.relative_to(root)} with {len(urls)} URLs")
+    lastmod = lastmod_by_url(root)
+    out.write_text(render(urls, lastmod), encoding="utf-8")
+    print(f"Wrote {out.relative_to(root)} with {len(urls)} URLs "
+          f"({sum(u in lastmod for u in urls)} with <lastmod>)")
     return 0
 
 
