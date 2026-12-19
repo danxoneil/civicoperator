@@ -56,7 +56,7 @@ Federal award data
 
 Tracker dispatches
 
-32 dated briefs
+33 dated briefs
 
 ## Questions & answers
 
@@ -100,9 +100,11 @@ Eligibility runs on two tracks. **Direct-to-state contracts** go out as competit
 
 Track opportunities on the [MS RHTP Funding Opportunities](https://mississippirhtp.com/funding/) page and the [program hub](https://mississippirhtp.com).
 
-## Activity log · 32 dated briefs
+## Activity log · 33 dated briefs
 
 Chronology of official activity compiled from automated monitoring of state sources, with personal review and verification. Links to primary documents and related [Tracker analysis](https://www.ruralhealthtransformation.life/).
+
+2026-12-18[Mississippi‘s Graduate Medical Education (GME) Expansion Program Frequently Asked Questions close the door on staffing firms as named partners and on recruiting international clini](https://www.ruralhealthtransformation.life/p/texas-opens-rural-texas-strong-initiative#%C2%A7mississippi-s-graduate-medical-education-gme-expansion-program-frequently-asked-questions-close-the-door-on-staffing-firms-as-named-partners-and-on-recruiting-international-clinical-workers)
 
 2026-12-16[Mississippi posts its $2.85 million EMS Treat-in-Place Pilot Program NOFO](https://www.ruralhealthtransformation.life/p/vermont-opens-a-250000-comms-strategy#%C2%A7mississippi-posts-its-2-85-million-ems-treat-in-place-pilot-program-nofo)
 

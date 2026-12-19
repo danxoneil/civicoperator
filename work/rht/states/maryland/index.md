@@ -56,7 +56,7 @@ Federal award data
 
 Tracker dispatches
 
-22 dated briefs
+23 dated briefs
 
 ## What Maryland committed to measure
 
@@ -107,9 +107,11 @@ Eligibility runs on two tracks. **Direct-to-state contracts** go out as competit
 
 Track opportunities on the [RHTP procurement page](https://health.maryland.gov/pophealth/Pages/RHTP-Procurement.aspx), monitor the [program hub](https://health.maryland.gov/pophealth/Pages/Rural-Health-Transformation-Program.aspx), and route questions to [mdh.transformruralhealth@maryland.gov](mailto:mdh.transformruralhealth@maryland.gov).
 
-## Activity log · 22 dated briefs
+## Activity log · 23 dated briefs
 
 Chronology of official activity compiled from automated monitoring of state sources, with personal review and verification. Links to primary documents and related [Tracker analysis](https://www.ruralhealthtransformation.life/).
+
+2026-12-18[Maryland puts dollar figures on its Funding Opportunities: Maryland RHTP Budget Period 2 table, led by a $75.6 million MDH and HSCRC line](https://www.ruralhealthtransformation.life/p/texas-opens-rural-texas-strong-initiative#%C2%A7maryland-puts-dollar-figures-on-its-funding-opportunities-maryland-rhtp-budget-period-2-table-led-by-a-75-6-million-mdh-and-hscrc-line)
 
 2026-11-30[Maryland posts its Notice of Award Terms and Conditions (Budget Period 2) and sets a December 17 stakeholder webinar](https://www.ruralhealthtransformation.life/p/new-hampshires-foundation-for-healthy#%C2%A7maryland-posts-its-notice-of-award-terms-and-conditions-budget-period-2-and-sets-a-december-17-stakeholder-webinar)
 

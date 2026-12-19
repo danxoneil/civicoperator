@@ -58,7 +58,7 @@ Federal award data
 
 Tracker dispatches
 
-7 dated briefs
+8 dated briefs
 
 ## What Connecticut committed to measure
 
@@ -106,9 +106,11 @@ Track opportunities on the [DSS RHTP hub](https://portal.ct.gov/dss/rural-health
 
 [Connecticut DSS Rural Health Transformation Program →](https://portal.ct.gov/dss/rural-health-transformation-program)
 
-## Activity log · 7 dated briefs
+## Activity log · 8 dated briefs
 
 Chronology of official activity compiled from automated monitoring of state sources, with personal review and verification. Links to primary documents and related [Tracker analysis](https://www.ruralhealthtransformation.life/).
+
+2026-12-18[Connecticut‘s three health districts open six Mobile Integrated Health Pilot Program Operator and Mobile Clinic Pilot Program Operator RFPs, up to $25.9 million over five years](https://www.ruralhealthtransformation.life/p/texas-opens-rural-texas-strong-initiative#%C2%A7connecticut-s-three-health-districts-open-six-mobile-integrated-health-pilot-program-operator-and-mobile-clinic-pilot-program-operator-rfps-up-to-25-9-million-over-five-years)
 
 2026-12-14[Connecticut‘s Care Transformation & Stability Projects Fact Sheet and three others put $144.25 million of Year One against named collaborators](https://www.ruralhealthtransformation.life/p/washington-opens-rfqq-doh27-03c-rural#%C2%A7connecticut-s-care-transformation-and-stability-projects-fact-sheet-and-three-others-put-144-25-million-of-year-one-against-named-collaborators)
 

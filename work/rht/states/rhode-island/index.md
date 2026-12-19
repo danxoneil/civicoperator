@@ -58,7 +58,7 @@ Federal award data
 
 Tracker dispatches
 
-23 dated briefs
+24 dated briefs
 
 ## What Rhode Island committed to measure
 
@@ -117,9 +117,11 @@ Eligibility runs on two tracks. **Direct-to-state contracts** go out as competit
 
 Register on [Ocean State Procures](https://webprocure.proactiscloud.com/wp-web-public/en/#/bidboard/search?customerid=46) (search “rural health”), complete the state's [interest survey](https://surveys.health.ri.gov/redcap/surveys/?s=CNJ3ADLPD4MRHLP3), and watch the [RHTP hub](https://eohhs.ri.gov/initiatives/rural-health-transformation-grant) and its Rural Stakeholder Advisory Council.
 
-## Activity log · 23 dated briefs
+## Activity log · 24 dated briefs
 
 Chronology of official activity compiled from automated monitoring of state sources, with personal review and verification. Links to primary documents and related [Tracker analysis](https://www.ruralhealthtransformation.life/).
+
+2026-12-18[Rhode Island‘s Rural-Serving Provider Registry grows from 21 verified entries to 66](https://www.ruralhealthtransformation.life/p/texas-opens-rural-texas-strong-initiative#%C2%A7rhode-island-s-rural-serving-provider-registry-grows-from-21-verified-entries-to-66)
 
 2026-12-15[Rhode Island Health Center Association opens a Value-Based Care Transformation Partner RFP for eight community health centers, due February 5](https://www.ruralhealthtransformation.life/p/rhode-island-health-center-association#%C2%A7rhode-island-health-center-association-opens-a-value-based-care-transformation-partner-rfp-for-eight-community-health-centers-due-february-5)
 
