@@ -123,8 +123,12 @@ def test_dev_build_renders_fake_overlay(tmp_path):
     assert not (out / "data" / "overlay.json").exists()
 
 
-def test_home_states_dates_and_limits(site):
+def test_dates_and_limits_page(site):
     home = (site / "index.html").read_text(encoding="utf-8")
-    for text in ("Dates and limits", "September 25, 2026", "December 9, 2026", "December 18, 2026",
+    assert '<a href="dates/">Dates and limits</a>' in home
+    assert 'class="dates"' not in home
+    page = (site / "dates" / "index.html").read_text(encoding="utf-8")
+    for text in ("September 25, 2026", "December 9, 2026", "December 18, 2026",
                  "They are not awards, contracts or spending"):
-        assert text in home, text
+        assert text in page, text
+    assert "<details" not in page

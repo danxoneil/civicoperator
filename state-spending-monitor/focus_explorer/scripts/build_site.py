@@ -54,7 +54,7 @@ SHORT = "CMS Focus Areas"
 FOOTER = ("Built by the Rural Health Transformation Grant Tracker (<a href=\"https://ruralhealthtransformation.life\">"
           "ruralhealthtransformation.life</a>). Data: CMS State Focus Area Documents, verified by states as of "
           "2026-09-25. Not affiliated with CMS.")
-RESERVED = {"states", "activities", "about", "search", "compare", "data", "vendor"}
+RESERVED = {"states", "activities", "about", "search", "compare", "data", "vendor", "matrix", "dates"}
 
 # Rough geographic placement for the state picker: (row, column) on a 12-wide grid.
 TILE = {
@@ -422,32 +422,12 @@ gtag('config', 'G-H2EB005NB5', {{ page_type: 'reference_tool' }});
     def home(self):
         m, cur = self.m, ""
         t = m.totals
-        n_rep = sum(1 for e in m.entries if e["rep"])
-        note = "".join(f"<p>{esc(p)}</p>" for p in m.note["paragraphs"])
         lede = f"""<div class="intro">
-    <p><a href="{esc(m.index_url)}" rel="noopener">CMS's eight <strong>State Focus Area Documents</strong></a> list what every state planned for Budget Period 1 of the Rural Health Transformation Program, sorted into focus areas, topics and subtopics. This explorer puts them in one place: browse by state, by focus area or by activity, and read each state's CMS text word for word, linked to its page in the source PDF.</p>
+    <p><a href="{esc(m.index_url)}" rel="noopener">CMS's eight <strong>State Focus Area Documents</strong></a> list what every state planned for Budget Period 1 of the Rural Health Transformation Program, sorted into focus areas, topics and subtopics. This explorer puts them in one place: browse by state, by focus area or by activity, and read each state's CMS text word for word, linked to its page in the source PDF. <a href="{self.rel(cur, 'dates/')}">Dates and limits</a>.</p>
   </div>
   {self.stats([(f"{t['entries']:,}", "state entries"), (len(m.states), "states"), (t['subtopics'], "subtopics"), (t['topics'], "CMS topics"), (t['focus_areas'], "focus areas")])}"""
-        mism = [x for x in m.subs if len(x["entries"]) != x["count"]]
-        mism_txt = "".join(
-            f' CMS\'s printed state count is off in {esc(x["title"])} (it prints {x["count"]} and lists '
-            f'{len(x["entries"])}); every listing is kept.' for x in mism)
-        dates = f"""
-    <section class="dates" aria-labelledby="dates-h">
-      <h2 id="dates-h">Dates and limits</h2>
-      <dl>
-        <div><dt>States' plans verified</dt><dd><strong>{long_date(m.as_of)}</strong>. This is CMS's own &ldquo;as of&rdquo; date: anything a state changed after it is not reflected.</dd></div>
-        <div><dt>CMS posted the documents</dt><dd><strong>{long_date(m.posted)}</strong>, on <a href="{esc(m.index_url)}" rel="noopener">medicaid.gov</a>. CMS prints no publication date; this is the date on CMS's files.</dd></div>
-        <div><dt>This explorer</dt><dd>Built from the PDFs as downloaded on <strong>{long_date(m.retrieved)}</strong> and first published {long_date(FIRST_PUBLISHED)}. If CMS revises the documents, this explorer lags until it is rebuilt.</dd></div>
-      </dl>
-      <p><strong>Limits.</strong> These are the plans states described for Budget Period 1, sorted by CMS. They are not awards, contracts or spending, and they say nothing about how much money goes to any activity. An entry means CMS lists a state under a subtopic; the same work often appears under several subtopics ({n_rep} entries repeat text), so count states and never add entries up.{mism_txt} Unofficial; not affiliated with CMS.</p>
-      <details><summary>CMS's note at the front of each document</summary>
-        <blockquote>{note}<p><small>Footnote: {esc(m.note['footnote'])}</small></p></blockquote>
-      </details>
-    </section>"""
         body = f"""
-    {dates}
-    <h2 class="vh">Pick a state</h2>
+    <h2 class="sr">Pick a state</h2>
     <p class="lede">Pick a state to read every CMS listing for it. States sit roughly where they are on the map; the number is how many of CMS's {t['subtopics']} subtopics list the state. To see which states share a focus area, use the <a href="{self.rel(cur, 'matrix/')}">Matrix</a>; to compare two or three states, <a href="{self.rel(cur, 'compare/')}">compare states</a>.</p>
     {self.tilemap(cur)}"""
         graph = [{"@type": "Dataset", "@id": BASE_URL + "#dataset", "name": NAME,
@@ -468,6 +448,39 @@ gtag('config', 'G-H2EB005NB5', {{ page_type: 'reference_tool' }});
                                 f"topic and subtopic, quoted word for word. Unofficial; not affiliated with CMS."),
                    h1=NAME, badge=True, lede=lede, body=body, crumbs=[(SHORT, None)], graph=graph, nav="states",
                    wide=True, page_kind="home")
+
+    def dates(self):
+        m, cur = self.m, "dates/"
+        n_rep = sum(1 for e in m.entries if e["rep"])
+        note = "".join(f"<p>{esc(p)}</p>" for p in m.note["paragraphs"])
+        mism = [x for x in m.subs if len(x["entries"]) != x["count"]]
+        mism_li = "".join(
+            f'<li>CMS\'s printed state count is off in <a href="{self.rel(cur, x["path"])}">{esc(x["title"])}</a>: '
+            f'it prints {x["count"]} and lists {len(x["entries"])}. Every listing is kept.</li>' for x in mism)
+        body = f"""
+    <div class="about">
+    <h2>States' plans verified: {long_date(m.as_of)}</h2>
+    <p>This is CMS's own &ldquo;as of&rdquo; date, printed on every State Focus Area Document. Anything a state changed after it is not reflected here.</p>
+    <h2>CMS posted the documents: {long_date(m.posted)}</h2>
+    <p>CMS posted the eight documents on <a href="{esc(m.index_url)}" rel="noopener">medicaid.gov</a>. CMS prints no publication date; {long_date(m.posted)} is the date on CMS's files.</p>
+    <h2>This explorer: {long_date(FIRST_PUBLISHED)}</h2>
+    <p>Built from the PDFs as downloaded on {long_date(m.retrieved)} and first published {long_date(FIRST_PUBLISHED)}. If CMS revises the documents, this explorer lags until it is rebuilt.</p>
+    <h2>Limits</h2>
+    <ul>
+      <li>These are the plans states described for Budget Period 1, sorted by CMS. They are not awards, contracts or spending, and they say nothing about how much money goes to any activity.</li>
+      <li>An entry means CMS lists a state under a subtopic. The same work often appears under several subtopics ({n_rep} entries repeat text), so count states and never add entries up.</li>
+      {mism_li}
+      <li>Unofficial; not affiliated with CMS, HHS or Medicaid.gov. CMS's wording is quoted word for word.</li>
+    </ul>
+    <h2>CMS's note at the front of each document</h2>
+    <blockquote>{note}<p><small>Footnote: {esc(m.note['footnote'])}</small></p></blockquote>
+    <p>More on sources and keys: <a href="{self.rel(cur, 'about/')}">About the data</a>.</p>
+    </div>"""
+        self.write(cur, title="Dates and limits of CMS's RHTP State Focus Area Documents",
+                   description=(f"When CMS's Rural Health Transformation Program State Focus Area Documents were verified "
+                                f"({long_date(m.as_of)}) and posted ({long_date(m.posted)}), when this unofficial explorer was "
+                                f"built, and what the data does and does not show."),
+                   h1="Dates and limits", eyebrow=SHORT, body=body, crumbs=[(SHORT, ""), ("Dates and limits", None)])
 
     def matrix_index(self):
         m, cur = self.m, "matrix/"
@@ -756,6 +769,7 @@ gtag('config', 'G-H2EB005NB5', {{ page_type: 'reference_tool' }});
         m = self.m
         self.home()
         self.matrix_index()
+        self.dates()
         self.states_redirect()
         for s in m.states:
             self.state_page(s)
