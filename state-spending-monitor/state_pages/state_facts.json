@@ -9,7 +9,7 @@
   "tier_label": "federal HRSA default",
   "rural_geography": "Federal HRSA rural default",
   "obligated": 272174855.72,
-  "agency_name": "State of Alaska Department of Health"
+  "agency_name": "Alaska Department of Health"
  },
  "Arizona": {
   "tier_label": "own rural geography",
@@ -33,13 +33,13 @@
   "tier_label": "own rural geography",
   "rural_geography": "Uses its own rural definition",
   "obligated": 200105604.17,
-  "agency_name": "State of Colorado - Dept of Health Care Policy & Financing"
+  "agency_name": "Colorado Department of Health Care Policy & Financing"
  },
  "Connecticut": {
   "tier_label": "own rural geography",
   "rural_geography": "Uses its own rural definition",
   "obligated": 154249105.53,
-  "agency_name": "Department of Social Services Connecticut"
+  "agency_name": "Connecticut Department of Social Services"
  },
  "Delaware": {
   "tier_label": "federal HRSA default",
@@ -82,7 +82,7 @@
   "tier_label": "own rural geography",
   "rural_geography": "Uses its own rural definition",
   "obligated": 206927896.8,
-  "agency_name": "Indiana Family and Social Serv"
+  "agency_name": "Indiana Family and Social Services Administration"
  },
  "Iowa": {
   "tier_label": "federal HRSA default",
@@ -100,7 +100,7 @@
   "tier_label": "definition / list only",
   "rural_geography": "Defined rural county list",
   "obligated": 212905590.56,
-  "agency_name": "Health Services Kentucky Cabinet for"
+  "agency_name": "Kentucky Cabinet for Health and Family Services"
  },
  "Louisiana": {
   "tier_label": "own rural geography",
@@ -125,7 +125,7 @@
   "tier_label": "own rural geography",
   "rural_geography": "Uses its own rural definition",
   "obligated": 162005238.13,
-  "agency_name": "Commonwealth of Massachusetts Executive Office of Health and Human Services"
+  "agency_name": "Massachusetts Executive Office of Health and Human Services"
  },
  "Michigan": {
   "tier_label": "federal HRSA default",
@@ -149,13 +149,13 @@
   "tier_label": "own rural geography",
   "rural_geography": "Uses its own rural definition",
   "obligated": 216276817.66,
-  "agency_name": "Department of Social Services Misso"
+  "agency_name": "Missouri Department of Social Services"
  },
  "Montana": {
   "tier_label": "definition / list only",
   "rural_geography": "Defined rural county list",
   "obligated": 233509358.76,
-  "agency_name": "State of Montana Department of Health and Human Services"
+  "agency_name": "Montana Department of Public Health and Human Services"
  },
  "Nebraska": {
   "tier_label": "own rural geography",
@@ -191,7 +191,7 @@
   "tier_label": "definition / list only",
   "rural_geography": "Defined rural county list",
   "obligated": 212058207.8,
-  "agency_name": "NYS Department of Health"
+  "agency_name": "New York State Department of Health"
  },
  "North Carolina": {
   "tier_label": "definition / list only",
@@ -203,7 +203,7 @@
   "tier_label": "federal HRSA default",
   "rural_geography": "Federal HRSA rural default",
   "obligated": 198936969.55,
-  "agency_name": "North Dakota Department of Human Services"
+  "agency_name": "North Dakota Health and Human Services"
  },
  "Ohio": {
   "tier_label": "own rural geography",
@@ -227,7 +227,7 @@
   "tier_label": "definition / list only",
   "rural_geography": "Defined rural county list",
   "obligated": 193294053.98,
-  "agency_name": "PA Department of Human Services"
+  "agency_name": "Pennsylvania Department of Human Services"
  },
  "Rhode Island": {
   "tier_label": "definition / list only",
@@ -239,7 +239,7 @@
   "tier_label": "federal HRSA default",
   "rural_geography": "Federal HRSA rural default",
   "obligated": 200030252.32,
-  "agency_name": "Department of Health Human Services"
+  "agency_name": "South Carolina Department of Health and Human Services"
  },
  "South Dakota": {
   "tier_label": "federal HRSA default",
@@ -257,7 +257,7 @@
   "tier_label": "definition / list only",
   "rural_geography": "Defined rural county list",
   "obligated": 281319360.67,
-  "agency_name": "Health & Human Svc Commn TX"
+  "agency_name": "Texas Health and Human Services Commission"
  },
  "Utah": {
   "tier_label": "own rural geography",
@@ -269,36 +269,36 @@
   "tier_label": "federal HRSA default",
   "rural_geography": "Federal HRSA rural default",
   "obligated": 195053740.44,
-  "agency_name": "Human Services Vermont Agency of"
+  "agency_name": "Vermont Agency of Human Services"
  },
  "Virginia": {
   "tier_label": "definition / list only",
   "rural_geography": "Defined rural county list",
   "obligated": 189544888.14,
-  "agency_name": "VA Department of Medical Assistance Service"
+  "agency_name": "Virginia Department of Medical Assistance Services"
  },
  "Washington": {
   "tier_label": "federal HRSA default",
   "rural_geography": "Federal HRSA rural default",
   "obligated": 181257515.06,
-  "agency_name": "Health Care Authority"
+  "agency_name": "Washington State Health Care Authority"
  },
  "West Virginia": {
   "tier_label": "federal HRSA default",
   "rural_geography": "Federal HRSA rural default",
   "obligated": 199476098.72,
-  "agency_name": "West Virginia State Health Department"
+  "agency_name": "West Virginia Department of Health"
  },
  "Wisconsin": {
   "tier_label": "own rural geography",
   "rural_geography": "Uses its own rural definition",
   "obligated": 203670005.21,
-  "agency_name": "State of Wisconsin Department of Health Services"
+  "agency_name": "Wisconsin Department of Health Services"
  },
  "Wyoming": {
   "tier_label": "federal HRSA default",
   "rural_geography": "Federal HRSA rural default",
   "obligated": 205004742.95,
-  "agency_name": "Department of Health Wyoming"
+  "agency_name": "Wyoming Department of Health"
  }
 }
