@@ -79,6 +79,17 @@ KPIS        = {s["state"]: s for s in kpis_raw.get("states", []) if s.get("track
 # it lives in the paid Field Guide, not this public repo.
 FACTS_PATH  = os.path.join(HERE, "state_facts.json")
 state_facts = json.load(open(FACTS_PATH, encoding="utf-8")) if os.path.exists(FACTS_PATH) else {}
+# How many CMS State Focus Area subtopics list each state (one CSV row per state x
+# subtopic), so each profile can link to its own page in the Focus Area Explorer at
+# /work/rht/focus-areas/states/<slug>/. That page already links back here; this
+# closes the loop so search engines see the two as one state's paired pages.
+FOCUS_CSV   = os.path.join(HERE, "..", "focus_explorer", "data", "cms_activities.csv")
+FOCUS_N     = {}
+if os.path.exists(FOCUS_CSV):
+    import csv
+    with open(FOCUS_CSV, encoding="utf-8", newline="") as _fh:
+        for _r in csv.DictReader(_fh):
+            FOCUS_N[_r["State"]] = FOCUS_N.get(_r["State"], 0) + 1
 # weekly USASpending pull: obligated (committed) + outlaid (actually disbursed) per
 # state. Written by spending_monitor.py each Monday run; drives the /outlays/ page.
 OUTLAYS_PATH = os.path.join(HERE, "outlays.json")
@@ -503,7 +514,11 @@ def render_state(name, d):
     rg = (state_facts.get(name) or {}).get("rural_geography")
     rg_val = f'<a class="rowlink" href="/work/rht/states/rural-definitions/">{html.escape(rg)}</a>' if rg else None
     rg_rows = [("Rural geography", rg_val)] if rg and not any(k == "Rural geography" for k, _ in facts) else []
-    facts = list(facts) + ag_rows + rg_rows + [
+    fn = FOCUS_N.get(name)
+    focus_href = f"/work/rht/focus-areas/states/{sl}/"
+    fa_rows = [("CMS focus areas", f'<a class="rowlink" href="{focus_href}">Listed under {fn} CMS subtopics</a>')] if fn else []
+    focus_related = (f'<a href="{focus_href}">What CMS lists for {name}, by focus area &rarr;</a>' if fn else "")
+    facts = list(facts) + ag_rows + rg_rows + fa_rows + [
         ("Federal award data", f'<a href="{usa}" target="_blank" rel="noopener">{usa_label}</a>'),
         ("Tracker dispatches", f'{ndisp} dated {"brief" if ndisp==1 else "briefs"}'),
     ]
@@ -620,6 +635,7 @@ def render_state(name, d):
 {disp_block}
 <div class="st"><h2>Related</h2><p class="related">
 <a href="/work/rht/states/">&larr; All 50 state profiles</a>
+{focus_related}
 <a href="/work/rht/states/outlays/">Federal money disbursed by state &rarr;</a>
 <a href="/work/rht/states/rural-definitions/">How states define &ldquo;rural&rdquo; &rarr;</a>
 <a href="/work/rht/states/agencies/">Administering agencies by state &rarr;</a>

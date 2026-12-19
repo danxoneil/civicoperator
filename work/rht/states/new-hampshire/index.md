@@ -44,13 +44,17 @@ Rural geography
 
 [Uses its own rural definition](/work/rht/states/rural-definitions/)
 
+CMS focus areas
+
+[Listed under 64 CMS subtopics](/work/rht/focus-areas/states/new-hampshire/)
+
 Federal award data
 
 [View federal award](https://www.usaspending.gov/award/ASST_NON_RHTCMS332050_075/)
 
 Tracker dispatches
 
-23 dated briefs
+24 dated briefs
 
 ## What New Hampshire committed to measure
 
@@ -100,9 +104,11 @@ Eligibility runs on two tracks. **Direct-to-state contracts** go out as competit
 
 Watch the [GO-NORTH contracts & awards](https://www.gonorth.nh.gov/contracts-awards) and [apply-for-funds](https://www.gonorth.nh.gov/apply-funds) pages, and track the [DHHS RHTP hub](https://www.dhhs.nh.gov/programs-services/medicaid/rural-health-transformation-program).
 
-## Activity log · 23 dated briefs
+## Activity log · 24 dated briefs
 
 Chronology of official activity compiled from automated monitoring of state sources, with personal review and verification. Links to primary documents and related [Tracker analysis](https://www.ruralhealthtransformation.life/).
+
+2026-12-18[New Hampshire‘s Foundation for Healthy Communities re-issues its Home Health and Community Care RFA with two changes, still due January 7](https://www.ruralhealthtransformation.life/p/texas-opens-rural-texas-strong-initiative#%C2%A7new-hampshire-s-foundation-for-healthy-communities-re-issues-its-home-health-and-community-care-rfa-with-two-changes-still-due-january-7)
 
 2026-12-14[New Hampshire‘s Budget Period 2 Budget Narrative lists eight RFPs we haven’t seen posted, under a $204.3 million Year 2 award](https://www.ruralhealthtransformation.life/p/washington-opens-rfqq-doh27-03c-rural#%C2%A7new-hampshire-s-budget-period-2-budget-narrative-lists-eight-rfps-we-haven-t-seen-posted-under-a-204-3-million-year-2-award)
 
@@ -153,13 +159,14 @@ Chronology of official activity compiled from automated monitoring of state sour
 ## Related
 
 [← All 50 state profiles](/work/rht/states/)
+[What CMS lists for New Hampshire, by focus area →](/work/rht/focus-areas/states/new-hampshire/)
 [Federal money disbursed by state →](/work/rht/states/outlays/)
 [How states define “rural” →](/work/rht/states/rural-definitions/)
 [Administering agencies by state →](/work/rht/states/agencies/)
 [Methodology & sources →](/work/rht/states/methodology)
 [Newsletter analysis →](https://www.ruralhealthtransformation.life/)
 
-Independent reference profile compiled and maintained by **Civic Operator LLC** from primary sources (CMS, New Hampshire .gov program and procurement pages, the Governor's newsroom) and the Rural Health Transformation Grant Tracker. Official-source data and dispatch links refresh nightly; profiles are regenerated weekly from the latest reporting and changes reviewed before publication. Last reviewed 2026-12-18. · [Methodology & sources](/work/rht/states/methodology) · [All states](/work/rht/states)
+Independent reference profile compiled and maintained by **Civic Operator LLC** from primary sources (CMS, New Hampshire .gov program and procurement pages, the Governor's newsroom) and the Rural Health Transformation Grant Tracker. Official-source data and dispatch links refresh nightly; profiles are regenerated weekly from the latest reporting and changes reviewed before publication. Last reviewed 2026-12-19. · [Methodology & sources](/work/rht/states/methodology) · [All states](/work/rht/states)
 
 ---
 Source: https://www.civicoperator.com/work/rht/states/new-hampshire/

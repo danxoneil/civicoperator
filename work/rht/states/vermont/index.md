@@ -34,11 +34,15 @@ AHEAD Integration, Rural HIT, Workforce Housing
 
 Administering agency
 
-[Human Services Vermont Agency of](/work/rht/states/agencies/)
+[Vermont Agency of Human Services](/work/rht/states/agencies/)
 
 Rural geography
 
 [Federal HRSA rural default](/work/rht/states/rural-definitions/)
+
+CMS focus areas
+
+[Listed under 36 CMS subtopics](/work/rht/focus-areas/states/vermont/)
 
 Federal award data
 
@@ -46,7 +50,7 @@ Federal award data
 
 Tracker dispatches
 
-27 dated briefs
+28 dated briefs
 
 ## What Vermont committed to measure
 
@@ -94,9 +98,11 @@ Eligibility runs on two tracks. **Direct-to-state contracts** go out as competit
 
 [Vermont RHT hub →](https://healthcarereform.vermont.gov/hr1rural-health-transformation-fund) [Join the RHT list →](https://list.vermont.gov/mailman/listinfo/vt.rht)
 
-## Activity log · 27 dated briefs
+## Activity log · 28 dated briefs
 
 Chronology of official activity compiled from automated monitoring of state sources, with personal review and verification. Links to primary documents and related [Tracker analysis](https://www.ruralhealthtransformation.life/).
+
+2026-12-18[Vermont‘s Quarter 1 Report Summary puts Year 1 disbursements at $10 million of $195 million, and its December 9 deck lists the Year 2 competitive rounds](https://www.ruralhealthtransformation.life/p/texas-opens-rural-texas-strong-initiative#%C2%A7vermont-s-quarter-1-report-summary-puts-year-1-disbursements-at-10-million-of-195-million-and-its-december-9-deck-lists-the-year-2-competitive-rounds)
 
 2026-12-16[Vermont opens a $250,000 Comms Strategy, Content Development, and Digital Engagement Support for Vermont’s Rural Health Transformation Program RFP](https://www.ruralhealthtransformation.life/p/vermont-opens-a-250000-comms-strategy#%C2%A7vermont-opens-a-250-000-comms-strategy-content-development-and-digital-engagement-support-for-vermont-s-rural-health-transformation-program-rfp)
 
@@ -155,13 +161,14 @@ Chronology of official activity compiled from automated monitoring of state sour
 ## Related
 
 [← All 50 state profiles](/work/rht/states/)
+[What CMS lists for Vermont, by focus area →](/work/rht/focus-areas/states/vermont/)
 [Federal money disbursed by state →](/work/rht/states/outlays/)
 [How states define “rural” →](/work/rht/states/rural-definitions/)
 [Administering agencies by state →](/work/rht/states/agencies/)
 [Methodology & sources →](/work/rht/states/methodology)
 [Newsletter analysis →](https://www.ruralhealthtransformation.life/)
 
-Independent reference profile compiled and maintained by **Civic Operator LLC** from primary sources (CMS, Vermont .gov program and procurement pages, the Governor's newsroom) and the Rural Health Transformation Grant Tracker. Official-source data and dispatch links refresh nightly; profiles are regenerated weekly from the latest reporting and changes reviewed before publication. Last reviewed 2026-12-18. · [Methodology & sources](/work/rht/states/methodology) · [All states](/work/rht/states)
+Independent reference profile compiled and maintained by **Civic Operator LLC** from primary sources (CMS, Vermont .gov program and procurement pages, the Governor's newsroom) and the Rural Health Transformation Grant Tracker. Official-source data and dispatch links refresh nightly; profiles are regenerated weekly from the latest reporting and changes reviewed before publication. Last reviewed 2026-12-19. · [Methodology & sources](/work/rht/states/methodology) · [All states](/work/rht/states)
 
 ---
 Source: https://www.civicoperator.com/work/rht/states/vermont/

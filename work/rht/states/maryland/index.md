@@ -46,13 +46,17 @@ Rural geography
 
 [Uses its own rural definition](/work/rht/states/rural-definitions/)
 
+CMS focus areas
+
+[Listed under 27 CMS subtopics](/work/rht/focus-areas/states/maryland/)
+
 Federal award data
 
 [View federal award](https://www.usaspending.gov/award/ASST_NON_RHTCMS332066_075/)
 
 Tracker dispatches
 
-22 dated briefs
+23 dated briefs
 
 ## What Maryland committed to measure
 
@@ -103,9 +107,11 @@ Eligibility runs on two tracks. **Direct-to-state contracts** go out as competit
 
 Track opportunities on the [RHTP procurement page](https://health.maryland.gov/pophealth/Pages/RHTP-Procurement.aspx), monitor the [program hub](https://health.maryland.gov/pophealth/Pages/Rural-Health-Transformation-Program.aspx), and route questions to [mdh.transformruralhealth@maryland.gov](mailto:mdh.transformruralhealth@maryland.gov).
 
-## Activity log · 22 dated briefs
+## Activity log · 23 dated briefs
 
 Chronology of official activity compiled from automated monitoring of state sources, with personal review and verification. Links to primary documents and related [Tracker analysis](https://www.ruralhealthtransformation.life/).
+
+2026-12-18[Maryland puts dollar figures on its Funding Opportunities: Maryland RHTP Budget Period 2 table, led by a $75.6 million MDH and HSCRC line](https://www.ruralhealthtransformation.life/p/texas-opens-rural-texas-strong-initiative#%C2%A7maryland-puts-dollar-figures-on-its-funding-opportunities-maryland-rhtp-budget-period-2-table-led-by-a-75-6-million-mdh-and-hscrc-line)
 
 2026-11-30[Maryland posts its Notice of Award Terms and Conditions (Budget Period 2) and sets a December 17 stakeholder webinar](https://www.ruralhealthtransformation.life/p/new-hampshires-foundation-for-healthy#%C2%A7maryland-posts-its-notice-of-award-terms-and-conditions-budget-period-2-and-sets-a-december-17-stakeholder-webinar)
 
@@ -154,13 +160,14 @@ Chronology of official activity compiled from automated monitoring of state sour
 ## Related
 
 [← All 50 state profiles](/work/rht/states/)
+[What CMS lists for Maryland, by focus area →](/work/rht/focus-areas/states/maryland/)
 [Federal money disbursed by state →](/work/rht/states/outlays/)
 [How states define “rural” →](/work/rht/states/rural-definitions/)
 [Administering agencies by state →](/work/rht/states/agencies/)
 [Methodology & sources →](/work/rht/states/methodology)
 [Newsletter analysis →](https://www.ruralhealthtransformation.life/)
 
-Independent reference profile compiled and maintained by **Civic Operator LLC** from primary sources (CMS, Maryland .gov program and procurement pages, the Governor's newsroom) and the Rural Health Transformation Grant Tracker. Official-source data and dispatch links refresh nightly; profiles are regenerated weekly from the latest reporting and changes reviewed before publication. Last reviewed 2026-12-18. · [Methodology & sources](/work/rht/states/methodology) · [All states](/work/rht/states)
+Independent reference profile compiled and maintained by **Civic Operator LLC** from primary sources (CMS, Maryland .gov program and procurement pages, the Governor's newsroom) and the Rural Health Transformation Grant Tracker. Official-source data and dispatch links refresh nightly; profiles are regenerated weekly from the latest reporting and changes reviewed before publication. Last reviewed 2026-12-19. · [Methodology & sources](/work/rht/states/methodology) · [All states](/work/rht/states)
 
 ---
 Source: https://www.civicoperator.com/work/rht/states/maryland/

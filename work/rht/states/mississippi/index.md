@@ -46,13 +46,17 @@ Rural geography
 
 [Federal HRSA rural default](/work/rht/states/rural-definitions/)
 
+CMS focus areas
+
+[Listed under 34 CMS subtopics](/work/rht/focus-areas/states/mississippi/)
+
 Federal award data
 
 [View federal award](https://www.usaspending.gov/award/ASST_NON_RHTCMS332063_075/)
 
 Tracker dispatches
 
-32 dated briefs
+33 dated briefs
 
 ## Questions & answers
 
@@ -96,9 +100,11 @@ Eligibility runs on two tracks. **Direct-to-state contracts** go out as competit
 
 Track opportunities on the [MS RHTP Funding Opportunities](https://mississippirhtp.com/funding/) page and the [program hub](https://mississippirhtp.com).
 
-## Activity log · 32 dated briefs
+## Activity log · 33 dated briefs
 
 Chronology of official activity compiled from automated monitoring of state sources, with personal review and verification. Links to primary documents and related [Tracker analysis](https://www.ruralhealthtransformation.life/).
+
+2026-12-18[Mississippi‘s Graduate Medical Education (GME) Expansion Program Frequently Asked Questions close the door on staffing firms as named partners and on recruiting international clini](https://www.ruralhealthtransformation.life/p/texas-opens-rural-texas-strong-initiative#%C2%A7mississippi-s-graduate-medical-education-gme-expansion-program-frequently-asked-questions-close-the-door-on-staffing-firms-as-named-partners-and-on-recruiting-international-clinical-workers)
 
 2026-12-16[Mississippi posts its $2.85 million EMS Treat-in-Place Pilot Program NOFO](https://www.ruralhealthtransformation.life/p/vermont-opens-a-250000-comms-strategy#%C2%A7mississippi-posts-its-2-85-million-ems-treat-in-place-pilot-program-nofo)
 
@@ -167,13 +173,14 @@ Chronology of official activity compiled from automated monitoring of state sour
 ## Related
 
 [← All 50 state profiles](/work/rht/states/)
+[What CMS lists for Mississippi, by focus area →](/work/rht/focus-areas/states/mississippi/)
 [Federal money disbursed by state →](/work/rht/states/outlays/)
 [How states define “rural” →](/work/rht/states/rural-definitions/)
 [Administering agencies by state →](/work/rht/states/agencies/)
 [Methodology & sources →](/work/rht/states/methodology)
 [Newsletter analysis →](https://www.ruralhealthtransformation.life/)
 
-Independent reference profile compiled and maintained by **Civic Operator LLC** from primary sources (CMS, Mississippi .gov program and procurement pages, the Governor's newsroom) and the Rural Health Transformation Grant Tracker. Official-source data and dispatch links refresh nightly; profiles are regenerated weekly from the latest reporting and changes reviewed before publication. Last reviewed 2026-12-18. · [Methodology & sources](/work/rht/states/methodology) · [All states](/work/rht/states)
+Independent reference profile compiled and maintained by **Civic Operator LLC** from primary sources (CMS, Mississippi .gov program and procurement pages, the Governor's newsroom) and the Rural Health Transformation Grant Tracker. Official-source data and dispatch links refresh nightly; profiles are regenerated weekly from the latest reporting and changes reviewed before publication. Last reviewed 2026-12-19. · [Methodology & sources](/work/rht/states/methodology) · [All states](/work/rht/states)
 
 ---
 Source: https://www.civicoperator.com/work/rht/states/mississippi/

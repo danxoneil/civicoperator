@@ -48,6 +48,10 @@ Rural geography
 
 [Uses its own rural definition](/work/rht/states/rural-definitions/)
 
+CMS focus areas
+
+[Listed under 46 CMS subtopics](/work/rht/focus-areas/states/alabama/)
+
 Federal award data
 
 [View federal award](https://www.usaspending.gov/award/ASST_NON_RHTCMS332060_075/)
@@ -147,13 +151,14 @@ Chronology of official activity compiled from automated monitoring of state sour
 ## Related
 
 [← All 50 state profiles](/work/rht/states/)
+[What CMS lists for Alabama, by focus area →](/work/rht/focus-areas/states/alabama/)
 [Federal money disbursed by state →](/work/rht/states/outlays/)
 [How states define “rural” →](/work/rht/states/rural-definitions/)
 [Administering agencies by state →](/work/rht/states/agencies/)
 [Methodology & sources →](/work/rht/states/methodology)
 [Newsletter analysis →](https://www.ruralhealthtransformation.life/)
 
-Independent reference profile compiled and maintained by **Civic Operator LLC** from primary sources (CMS, Alabama .gov program and procurement pages, the Governor's newsroom) and the Rural Health Transformation Grant Tracker. Official-source data and dispatch links refresh nightly; profiles are regenerated weekly from the latest reporting and changes reviewed before publication. Last reviewed 2026-12-18. · [Methodology & sources](/work/rht/states/methodology) · [All states](/work/rht/states)
+Independent reference profile compiled and maintained by **Civic Operator LLC** from primary sources (CMS, Alabama .gov program and procurement pages, the Governor's newsroom) and the Rural Health Transformation Grant Tracker. Official-source data and dispatch links refresh nightly; profiles are regenerated weekly from the latest reporting and changes reviewed before publication. Last reviewed 2026-12-19. · [Methodology & sources](/work/rht/states/methodology) · [All states](/work/rht/states)
 
 ---
 Source: https://www.civicoperator.com/work/rht/states/alabama/

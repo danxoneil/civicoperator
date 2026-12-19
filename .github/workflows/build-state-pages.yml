@@ -25,6 +25,8 @@ on:
       - 'state-spending-monitor/state_pages/build.py'
       - 'state-spending-monitor/state_pages/rural_maps.json'
       - 'state-spending-monitor/state_pages/state_facts.json'
+      # per-state CMS subtopic counts on each profile ("CMS focus areas" row)
+      - 'state-spending-monitor/focus_explorer/data/cms_activities.csv'
 
 permissions:
   contents: write
@@ -38,6 +40,10 @@ jobs:
         working-directory: state-spending-monitor/state_pages
     steps:
       - uses: actions/checkout@v4
+        with:
+          # full history: generate_sitemap.py dates each <lastmod> from the last
+          # commit to that page, and omits <lastmod> entirely in a shallow clone
+          fetch-depth: 0
 
       - uses: actions/setup-python@v5
         with:

@@ -34,11 +34,15 @@ Health Equity, Infrastructure, Maternal Deserts
 
 Administering agency
 
-[Department of Human Services New Mexico](/work/rht/states/agencies/)
+[New Mexico Health Care Authority](/work/rht/states/agencies/)
 
 Rural geography
 
 [Uses its own rural definition](/work/rht/states/rural-definitions/)
+
+CMS focus areas
+
+[Listed under 37 CMS subtopics](/work/rht/focus-areas/states/new-mexico/)
 
 Federal award data
 
@@ -46,7 +50,7 @@ Federal award data
 
 Tracker dispatches
 
-29 dated briefs
+30 dated briefs
 
 ## What New Mexico committed to measure
 
@@ -101,9 +105,11 @@ Eligibility runs on two tracks. **Direct-to-state contracts** go out as competit
 
 Track the [HCA open-RFP portal](https://www.hca.nm.gov/lookingforinformation/open-rfps/), join the [RHTP updates and distribution list](https://forms.monday.com/forms/8e030d1aba2d00bf39f496544cea29ae?r=use1), and watch the [program hub](https://www.hca.nm.gov/rural-health-transformation-program/).
 
-## Activity log · 29 dated briefs
+## Activity log · 30 dated briefs
 
 Chronology of official activity compiled from automated monitoring of state sources, with personal review and verification. Links to primary documents and related [Tracker analysis](https://www.ruralhealthtransformation.life/).
+
+2026-12-18[New Mexico‘s December RHT Newsletter says four of six Healthy Horizons hub contracts are signed and 45 Rural Health Innovation Fund projects are approved](https://www.ruralhealthtransformation.life/p/texas-opens-rural-texas-strong-initiative#%C2%A7new-mexico-s-december-rht-newsletter-says-four-of-six-healthy-horizons-hub-contracts-are-signed-and-45-rural-health-innovation-fund-projects-are-approved)
 
 2026-12-15[New Mexico sets a Rural Health Transformation Program Webinar for Dec. 16, then one webinar per initiative January 19-28](https://www.ruralhealthtransformation.life/p/rhode-island-health-center-association#%C2%A7new-mexico-sets-a-rural-health-transformation-program-webinar-for-dec-16-then-one-webinar-per-initiative-january-19-28)
 
@@ -166,13 +172,14 @@ Chronology of official activity compiled from automated monitoring of state sour
 ## Related
 
 [← All 50 state profiles](/work/rht/states/)
+[What CMS lists for New Mexico, by focus area →](/work/rht/focus-areas/states/new-mexico/)
 [Federal money disbursed by state →](/work/rht/states/outlays/)
 [How states define “rural” →](/work/rht/states/rural-definitions/)
 [Administering agencies by state →](/work/rht/states/agencies/)
 [Methodology & sources →](/work/rht/states/methodology)
 [Newsletter analysis →](https://www.ruralhealthtransformation.life/)
 
-Independent reference profile compiled and maintained by **Civic Operator LLC** from primary sources (CMS, New Mexico .gov program and procurement pages, the Governor's newsroom) and the Rural Health Transformation Grant Tracker. Official-source data and dispatch links refresh nightly; profiles are regenerated weekly from the latest reporting and changes reviewed before publication. Last reviewed 2026-12-18. · [Methodology & sources](/work/rht/states/methodology) · [All states](/work/rht/states)
+Independent reference profile compiled and maintained by **Civic Operator LLC** from primary sources (CMS, New Mexico .gov program and procurement pages, the Governor's newsroom) and the Rural Health Transformation Grant Tracker. Official-source data and dispatch links refresh nightly; profiles are regenerated weekly from the latest reporting and changes reviewed before publication. Last reviewed 2026-12-19. · [Methodology & sources](/work/rht/states/methodology) · [All states](/work/rht/states)
 
 ---
 Source: https://www.civicoperator.com/work/rht/states/new-mexico/
