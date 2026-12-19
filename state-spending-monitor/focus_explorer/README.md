@@ -30,6 +30,7 @@ All under `/work/rht/focus-areas/`. The section nav calls it "CMS Focus Areas".
 | `<focus-area>/<topic>/` | Matrix: 50 states × that topic's subtopics (✓ = listed), then each subtopic's states. |
 | `activities/` | Table of contents: every subtopic with its state count. |
 | `<focus-area>/<topic>/<subtopic>/` | CMS definition and every state's text; anchor `#<state>`. 176 of these. |
+| `dates/` | Dates and limits: when states verified their plans, when CMS posted the PDFs, when this explorer was built, and what the data is not. Linked at the end of the home intro. |
 | `about/` | Source, caveats, method. |
 | `search/?q=&state=` | Client-side full-text search (MiniSearch). noindex. |
 | `compare/?s=CO,IA,NV` | Two or three states side by side. noindex. |

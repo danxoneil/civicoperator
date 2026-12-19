@@ -112,17 +112,6 @@ main > h2.vh:first-child { margin-top: 0; }
 .caveat { background: var(--cream); border: 1px solid #e4cdb4; border-radius: 10px; padding: 11px 16px; margin: 22px 0 0;
   font-size: .92rem; color: var(--body); max-width: 110ch; }
 .caveat summary { cursor: pointer; }
-.dates { background: #fff; border: 1px solid var(--line); border-left: 4px solid var(--gold); border-radius: 10px;
-  padding: 14px 20px 12px; margin: 22px 0 8px; max-width: 80rem; color: var(--body); font-size: .95rem; }
-.dates h2 { font-family: var(--head); font-weight: 700; font-size: 1.1rem; margin: 0 0 8px; color: var(--ink); }
-.dates dl { display: grid; grid-template-columns: repeat(auto-fit, minmax(17rem, 1fr)); gap: 10px 22px; margin: 0 0 10px; }
-.dates dt { font-family: var(--head); font-weight: 600; font-size: .7rem; letter-spacing: .05em; text-transform: uppercase; color: var(--warm); }
-.dates dd { margin: 3px 0 0; line-height: 1.45; }
-.dates dd strong { color: var(--ink); }
-.dates p { margin: 6px 0; line-height: 1.5; }
-.dates details { margin-top: 6px; font-size: .9rem; }
-.dates summary { cursor: pointer; color: var(--teal-d); font-weight: 600; }
-.dates blockquote { margin: .6rem 0; padding-left: .9rem; border-left: 3px solid var(--gold); }
 .caveat blockquote { margin: .7rem 0; padding-left: .9rem; border-left: 3px solid var(--gold); }
 .caveat p { margin: .45rem 0; }
 
@@ -299,6 +288,8 @@ table.cmp { border-collapse: collapse; width: 100%; font-size: .9rem; }
 
 /* about */
 .about { max-width: 82ch; color: var(--body); }
+.about ul { padding-left: 1.2rem; }
+.about li { margin: 6px 0; line-height: 1.5; }
 .about h2 { font-family: var(--head); font-weight: 600; font-size: 1.15rem; margin: 26px 0 6px; }
 .about blockquote { background: #fff; border-left: 3px solid var(--gold); border-radius: 0 10px 10px 0; margin: 8px 0; padding: 8px 16px; }
 .about table { border-collapse: collapse; font-size: .92rem; background: #fff; border: 1px solid var(--line); }
