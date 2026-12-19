@@ -49,5 +49,23 @@ Get the map first. A one-time, ranked **State Fit Brief** shows where your organ
 
 [See what's in a brief — $480](/work/rht/brief)
 
+## What clients and readers say
+
+Quoted from emails, subscription messages and a recorded public webinar. Names are withheld; each source is described by role.
+
+> “Dan O’Neil has been aggregating massive amounts of data on RHTP, with human-validated elements, so you’re not getting your standard AI-generated summaries… I really encourage you to take a look.”
+
+Former deputy director of a state Office of Rural Health Transformation, at a public RHTP Year 2 planning webinar · December 2026
+
+> “I appreciate the tool that you have created… We’ve been doing all of our data collection to this point by hand, and it’s just been an incredible lift for staff.”
+
+Leader, national rural health membership association · December 2026
+
+> “Thanks for this! I just wanted to let you know that we’ve officially submitted the [state] RFA!”
+
+CEO and co-founder, venture-backed digital health company, after an RHTP Verified Intelligence edition that led with that solicitation · October 2026
+
+[Read more from clients and readers (PDF)](/work/rht/references.pdf)
+
 ---
 Source: https://www.civicoperator.com/work/rht/

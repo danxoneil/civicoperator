@@ -98,6 +98,8 @@ Tell us what you sell and where you're trying to sell it. We'll tell you what th
 [Email us](mailto:danx@civicoperator.com?subject=RHTP%20Verified%20Intelligence)
 [Book a conversation](https://calendar.app.google/XruT8HoUjnKLCkwD8)
 
+[What clients and readers say (PDF)](/work/rht/references.pdf)
+
 [danx@civicoperator.com](mailto:danx@civicoperator.com)  ·  [(773) 960-6045](tel:+17739606045)
 
 ---

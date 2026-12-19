@@ -182,6 +182,8 @@ The only way in is the $480 Founding Member tier. Become one now, or book a conv
 [Become a Founding Member — $480](https://www.ruralhealthtransformation.life/subscribe)
 [Book a conversation](mailto:danx@civicoperator.com?subject=State%20Fit%20Brief%20Inquiry)
 
+[What clients and readers say (PDF)](/work/rht/references.pdf)
+
 Or reach me directly: [danx@civicoperator.com](mailto:danx@civicoperator.com)  ·  [(773) 960-6045](tel:+17739606045)
 
 ---
