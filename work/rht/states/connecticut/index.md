@@ -42,7 +42,7 @@ AHEAD Model Readiness, Health Equity Data
 
 Administering agency
 
-[Department of Social Services Connecticut](/work/rht/states/agencies/)
+[Connecticut Department of Social Services](/work/rht/states/agencies/)
 
 Rural geography
 

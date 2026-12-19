@@ -40,7 +40,7 @@ Talent Pipeline, EHR Upgrades, Regional Networks, Ambient AI, Social Care Referr
 
 Administering agency
 
-[Department of Social Services Misso](/work/rht/states/agencies/)
+[Missouri Department of Social Services](/work/rht/states/agencies/)
 
 Rural geography
 

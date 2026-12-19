@@ -38,7 +38,7 @@ Patients in Driver's Seat, RPM, Health Data Exchange
 
 Administering agency
 
-[Health & Human Svc Commn TX](/work/rht/states/agencies/)
+[Texas Health and Human Services Commission](/work/rht/states/agencies/)
 
 Rural geography
 

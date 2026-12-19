@@ -34,7 +34,7 @@ AHEAD Integration, Rural HIT, Workforce Housing
 
 Administering agency
 
-[Human Services Vermont Agency of](/work/rht/states/agencies/)
+[Vermont Agency of Human Services](/work/rht/states/agencies/)
 
 Rural geography
 

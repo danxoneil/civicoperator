@@ -44,7 +44,7 @@ Cardiac Access, Pediatric Telehealth, Rural Net
 
 Administering agency
 
-[Indiana Family and Social Serv](/work/rht/states/agencies/)
+[Indiana Family and Social Services Administration](/work/rht/states/agencies/)
 
 Rural geography
 

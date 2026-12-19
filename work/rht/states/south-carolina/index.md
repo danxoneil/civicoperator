@@ -42,7 +42,7 @@ Digital Regionalization, Maternal Care, Hubs, EMS Stabilization, CHW Expansion, 
 
 Administering agency
 
-[Department of Health Human Services](/work/rht/states/agencies/)
+[South Carolina Department of Health and Human Services](/work/rht/states/agencies/)
 
 Rural geography
 

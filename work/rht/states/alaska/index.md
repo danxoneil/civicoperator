@@ -42,7 +42,7 @@ Indigenous Traditional Healing, Mobile Specialist Teams
 
 Administering agency
 
-[State of Alaska Department of Health](/work/rht/states/agencies/)
+[Alaska Department of Health](/work/rht/states/agencies/)
 
 Rural geography
 

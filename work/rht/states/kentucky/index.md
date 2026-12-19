@@ -34,7 +34,7 @@ Vaccine Confidence, Primary Care Extension, SUD
 
 Administering agency
 
-[Health Services Kentucky Cabinet for](/work/rht/states/agencies/)
+[Kentucky Cabinet for Health and Family Services](/work/rht/states/agencies/)
 
 Rural geography
 

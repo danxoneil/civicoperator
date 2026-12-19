@@ -44,7 +44,7 @@ RHC Network, Quality Initiatives, Pharmacy Hubs
 
 Administering agency
 
-[State of Wisconsin Department of Health Services](/work/rht/states/agencies/)
+[Wisconsin Department of Health Services](/work/rht/states/agencies/)
 
 Rural geography
 

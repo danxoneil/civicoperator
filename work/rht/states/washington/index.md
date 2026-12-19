@@ -38,7 +38,7 @@ Integrated BH, CHC Model, Cybersecurity
 
 Administering agency
 
-[Health Care Authority](/work/rht/states/agencies/)
+[Washington State Health Care Authority](/work/rht/states/agencies/)
 
 Rural geography
 

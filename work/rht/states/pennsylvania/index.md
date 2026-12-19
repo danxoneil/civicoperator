@@ -40,7 +40,7 @@ Rural Budget expansion, HIT, EMS, Pharmacy
 
 Administering agency
 
-[PA Department of Human Services](/work/rht/states/agencies/)
+[Pennsylvania Department of Human Services](/work/rht/states/agencies/)
 
 Rural geography
 

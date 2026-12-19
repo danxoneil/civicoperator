@@ -38,7 +38,7 @@ Drone Med Delivery, Rural EMS, Critical Repair
 
 Administering agency
 
-[State of Montana Department of Health and Human Services](/work/rht/states/agencies/)
+[Montana Department of Public Health and Human Services](/work/rht/states/agencies/)
 
 Rural geography
 

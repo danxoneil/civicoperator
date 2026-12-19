@@ -34,7 +34,7 @@ Global Budget Pilots, Hospital Transition, HIT
 
 Administering agency
 
-[NYS Department of Health](/work/rht/states/agencies/)
+[New York State Department of Health](/work/rht/states/agencies/)
 
 Rural geography
 

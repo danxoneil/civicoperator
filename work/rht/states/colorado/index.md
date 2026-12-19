@@ -44,7 +44,7 @@ Provider Stabilization, Workforce Retention, Medicaid Alignment
 
 Administering agency
 
-[State of Colorado - Dept of Health Care Policy & Financing](/work/rht/states/agencies/)
+[Colorado Department of Health Care Policy & Financing](/work/rht/states/agencies/)
 
 Rural geography
 

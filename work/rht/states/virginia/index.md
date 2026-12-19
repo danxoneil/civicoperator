@@ -40,7 +40,7 @@ Clinical Transformation, Rural Residency, Mobile PC
 
 Administering agency
 
-[VA Department of Medical Assistance Service](/work/rht/states/agencies/)
+[Virginia Department of Medical Assistance Services](/work/rht/states/agencies/)
 
 Rural geography
 

@@ -38,7 +38,7 @@ EMS Sustainability, Tech Upgrades, Cardiac Care, Strengthen and Stabilize Rural 
 
 Administering agency
 
-[North Dakota Department of Human Services](/work/rht/states/agencies/)
+[North Dakota Health and Human Services](/work/rht/states/agencies/)
 
 Rural geography
 

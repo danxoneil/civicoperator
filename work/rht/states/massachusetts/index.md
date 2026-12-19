@@ -42,7 +42,7 @@ Workforce Housing, Pharmacy Access, Tele-ED
 
 Administering agency
 
-[Commonwealth of Massachusetts Executive Office of Health and Human Services](/work/rht/states/agencies/)
+[Massachusetts Executive Office of Health and Human Services](/work/rht/states/agencies/)
 
 Rural geography
 

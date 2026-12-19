@@ -38,7 +38,7 @@ Care Force, Apprenticeships, HIT Upgrades
 
 Administering agency
 
-[West Virginia State Health Department](/work/rht/states/agencies/)
+[West Virginia Department of Health](/work/rht/states/agencies/)
 
 Rural geography
 

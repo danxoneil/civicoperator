@@ -42,7 +42,7 @@ EMS Stabilization, Robotics, Pharmacy, High-Risk
 
 Administering agency
 
-[Department of Health Wyoming](/work/rht/states/agencies/)
+[Wyoming Department of Health](/work/rht/states/agencies/)
 
 Rural geography
 
