@@ -34,7 +34,7 @@ Health Equity, Infrastructure, Maternal Deserts
 
 Administering agency
 
-[Department of Human Services New Mexico](/work/rht/states/agencies/)
+[New Mexico Health Care Authority](/work/rht/states/agencies/)
 
 Rural geography
 

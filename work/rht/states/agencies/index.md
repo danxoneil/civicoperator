@@ -36,7 +36,7 @@ The designated lead agency running RHTP in each state (federal award recipient o
 | [Nevada](/work/rht/states/nevada/) | Nevada Health Authority | [Official hub](https://www.nvha.nv.gov/RHTP/) |
 | [New Hampshire](/work/rht/states/new-hampshire/) | New Hampshire Department of Health & Human Services | [Official hub](https://www.gonorth.nh.gov/cms) |
 | [New Jersey](/work/rht/states/new-jersey/) | New Jersey Department of Human Services | [Official hub](https://www.nj.gov/rural-health-transformation/) |
-| [New Mexico](/work/rht/states/new-mexico/) | Department of Human Services New Mexico | [Official hub](https://www.hca.nm.gov/about-us/news-updates) |
+| [New Mexico](/work/rht/states/new-mexico/) | New Mexico Health Care Authority | [Official hub](https://www.hca.nm.gov/about-us/news-updates) |
 | [New York](/work/rht/states/new-york/) | NYS Department of Health | [Official hub](https://health.ny.gov/facilities/transforming_rural_healthcare/) |
 | [North Carolina](/work/rht/states/north-carolina/) | North Carolina Department of Health & Human Services | [Official hub](https://www.ncdhhs.gov/divisions/office-rural-health/rural-health-transformation-program) |
 | [North Dakota](/work/rht/states/north-dakota/) | North Dakota Department of Human Services | [Official hub](https://www.hhs.nd.gov/rural-health-transformation) |
