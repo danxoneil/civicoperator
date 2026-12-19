@@ -5,13 +5,56 @@ Live at **<https://www.civicoperator.com/work/rht/focus-areas/>**.
 A static, unofficial browser for CMS's Rural Health Transformation Program
 (RHTP) **State Focus Area Documents**: eight PDFs describing what each state
 planned for Budget Period 1, organized by focus area › topic › subtopic, with
-one paragraph per state. There's no backend.
+one paragraph per state. Every view is a real static page (no backend), so
+search engines and AI answer engines can read all of it.
+
+Topics, subtopics and their grouping are CMS's own; nothing is re-categorized.
 
 Source: <https://www.medicaid.gov/resources-for-states/rural-health/state-data-maps/state-focus-area-documents>
 (verified by states as of 2026-09-25; PDFs retrieved 2026-12-18).
 
 Not affiliated with CMS. CMS wording is kept verbatim. Every entry links to its
 source PDF page.
+
+## Pages and URLs
+
+All under `/work/rht/focus-areas/`. The section nav calls it "CMS Focus Areas".
+
+| URL | What it is |
+|---|---|
+| `/` | Home: the state map (tile map, states roughly where they sit geographically), with each state's subtopic count. |
+| `states/<state>/` | Every listing for one state, by focus area › topic › subtopic. Anchors `#fa-FF`, `#t-FF-TT`, `#s-FF-TT-SS`. Links to compare. |
+| `states/` | Redirects to the home page (it was the state map before the map became the home page). |
+| `matrix/` | The 8 focus areas as boxes, each listing its topics with how many states CMS lists under each. |
+| `<focus-area>/` | Matrix: 50 states × that focus area's topics (number = subtopics listed), then its topics and subtopics. |
+| `<focus-area>/<topic>/` | Matrix: 50 states × that topic's subtopics (✓ = listed), then each subtopic's states. |
+| `activities/` | Table of contents: every subtopic with its state count. |
+| `<focus-area>/<topic>/<subtopic>/` | CMS definition and every state's text; anchor `#<state>`. 176 of these. |
+| `about/` | Source, caveats, method. |
+| `search/?q=&state=` | Client-side full-text search (MiniSearch). noindex. |
+| `compare/?s=CO,IA,NV` | Two or three states side by side. noindex. |
+
+Browse bar on every page: State · Matrix · Activity, plus the search box.
+Matrices have states as rows and only a handful of columns that share the full
+page width, so they need no scroll box: the page scrolls and the header row
+sticks. On phones the column headings turn sideways so the table still fits. There is deliberately no
+single 50 × 43 matrix; it needed a scroll window and was hard to read.
+Old single-page links (`#v=sub&key=…`, `#v=state&code=…`, etc.) redirect from
+the home page to the matching static page.
+
+For generative engine optimization (GEO), each indexable page has a JSON-LD
+`@graph` (WebPage + BreadcrumbList; Dataset, FAQPage, DefinedTerm or ItemList
+where they fit), a short Q&A block written from the data, a canonical URL, and
+an `index.md` Markdown companion. The companions are written by `build_site.py`
+itself (using the repo's `scripts/generate_markdown.py`, minus the matrices),
+because the nightly site job only commits Markdown for `work/rht/states`. The
+nightly sitemap and llms.txt generators pick the pages up; llms.txt lists them
+under "CMS focus areas, by state, topic and subtopic". Pages marked noindex are
+left out of both.
+
+Slugs are capped (topic 28 characters, subtopic 40, filler words dropped) so
+paths stay under Windows' 260-character limit. Changing a CMS title changes
+its slug, and therefore its URL.
 
 ## Where things live
 
@@ -26,16 +69,16 @@ state-spending-monitor/focus_explorer/
   data/raw/                  the 8 CMS PDFs + manifest.json (URL, size, sha256, Last-Modified, retrieval date)
   data/focus_areas.json      parsed output: focus areas > topics > subtopics > entries
   data/cms_activities.csv    one row per entry, for the Monday.com board load
-  data/families.json         CMS topic -> seller-facing search family (+ subtopic overrides)
   data/aliases.json          search synonym groups (editable)
   data/known_discrepancies.json  CMS count errors, checked by hand and allowlisted
   data/validation_report.txt the parser's report from the last run
   scripts/parse.py           PDFs -> JSON/CSV; exits non-zero on any validation failure
   scripts/changelog.py       diff a new parse against the last committed one
-  scripts/build_site.py      site/ + data -> work/rht/focus-areas/
+  scripts/build_site.py      data + site/ assets -> static pages in work/rht/focus-areas/
   scripts/make_fake_overlay.py  FAKE overlay for local UI work (gitignored output)
-  site/                      the explorer source (plain HTML/CSS/JS + vendored MiniSearch 7.2, MIT)
-  tests/                     pytest: totals, counts, spot checks, keys, families, build
+  site/                      shared assets: style.css, fonts.css, explorer.js (search, compare,
+                             old-link redirects), vendored MiniSearch 7.2 (MIT)
+  tests/                     pytest: totals, counts, spot checks, keys, build, links, JSON-LD
 work/rht/focus-areas/        the built, deployed site (generated; don't edit by hand)
 .github/workflows/focus-explorer-check.yml   CI checks (no deploy step; Pages serves main)
 ```
@@ -49,14 +92,18 @@ python scripts/parse.py                      # prints the validation report
 python scripts/build_site.py                 # rebuilds work/rht/focus-areas/
 python -m pytest tests -q
 # UI work with fake overlay data, outside the public folder:
-python scripts/build_site.py --dev-overlay --out dist-dev
-python -m http.server 8781 --directory dist-dev
+python scripts/build_site.py --dev-overlay --no-markdown --out dist-dev
+# preview from the repo root so the site-wide /css and nav links resolve:
+python -m http.server 8782 --directory ../..   # then open /work/rht/focus-areas/
 ```
 
-The site has to be served over HTTP (it fetches `data/*.json`); opening
-`index.html` from disk won't work. After changing anything in `site/` or
-`data/`, rerun `build_site.py` and commit `work/rht/focus-areas/` too; CI
-fails if the committed folder doesn't match a fresh build.
+Search and compare fetch `data/*.json`, so serve over HTTP rather than opening
+files from disk. After changing anything in `site/`, `data/` or
+`build_site.py`, rerun `build_site.py` and commit `work/rht/focus-areas/` too;
+CI fails if the committed HTML/JSON doesn't match a fresh build byte for byte
+(Markdown companions are only checked for presence, since their exact bytes
+depend on the markdownify version). `--no-markdown` skips the companions for
+quick local builds; don't commit a build made with it.
 
 ## What the parser checks
 
@@ -74,8 +121,8 @@ Aptos-Bold 11, body Aptos 11. It also:
 - requires every subtopic's parsed entry count to equal its printed
   "(K states)", unless the mismatch is listed in `known_discrepancies.json`;
   a listed mismatch that stops occurring is also an error;
-- requires totals of 8 / 43 / 176 / 2,328, unique entry keys, known state
-  names, and a family for every topic.
+- requires totals of 8 / 43 / 176 / 2,328, unique entry keys and known state
+  names.
 
 **Known CMS discrepancy.** 02.02.02 *Grow-Your-Own / Local Pipeline Models*
 prints "(14 states)" but lists 15 (AK, CA, CO, DE, ID, MT, ND, NE, NM, NV, OR,
@@ -96,12 +143,8 @@ title changed under the same key. If that happens, keep the old keys for
 existing subtopics and give new subtopics the next free number. Do that with an
 explicit key map in the parser, not by renumbering.
 
-Derived fields:
+Derived field:
 
-- `family`: from `families.json`; the topic's family unless the subtopic is
-  overridden.
-- `family_primary`: true on exactly one entry per state per family (the lowest
-  key). Use it to count states per family. Never sum entries.
 - `repeated_text`: true when the state's text is at least 80% similar (difflib
   ratio) to that state's text under another subtopic. 145 entries, 77 pairs.
   `repeats` lists the other keys.
@@ -115,11 +158,11 @@ Download the PDFs in a normal browser instead:
    file names.
 2. Update `data/raw/manifest.json`: `retrieved`, and each file's `size`,
    `sha256` and `last_modified`. If CMS changed the "verified as of" date,
-   update `CMS_AS_OF` in `scripts/parse.py` and the footer in `site/index.html`.
+   update `CMS_AS_OF` in `scripts/parse.py` and `FOOTER` in `scripts/build_site.py`.
 3. Run `python scripts/parse.py`. If it fails, read the report:
    - a count mismatch: check the PDF page by hand. If it's CMS's error,
      add it to `known_discrepancies.json`; otherwise fix the parser;
-   - an unmapped topic: add it to `families.json`;
+   - a new topic or subtopic: check the slugs it gets (`build_site.py` asserts they're unique);
    - expected totals: update `EXPECTED` in `parse.py` after you've verified the new numbers.
 4. Run `python scripts/changelog.py --out changelog-YYYY-MM.md` to see entries
    added or removed per state and subtopic, changed text (word diff), and
@@ -133,9 +176,9 @@ Download the PDFs in a normal browser instead:
 
 The explorer has a slot for per-entry tracker evidence: evidence (Awarded /
 Procured / Signaled / None found), RFP count, open dollars, next deadline and
-links. There's also a matrix "Colour by evidence" toggle and four extra CSV
-columns. Every overlay element stays hidden unless `data/overlay.json` sits
-next to `explorer.json` in the built site.
+links. When a build is given an overlay, matrix cells are coloured by evidence
+and entries carry an evidence line; the overlay is rendered into the HTML and
+never written out as a data file.
 
 **This repo is public and its `main` branch is the live site, so a real overlay
 must never be committed here.** RFP counts, open dollars and deadlines are the
@@ -146,13 +189,18 @@ this explorer follows the same rule. The safeguards:
 - `build_site.py` never includes an overlay by default, and refuses to
   write one into `work/rht/focus-areas/`;
 - `data/overlay.json` and `dev/` are gitignored;
-- `tests/test_build.py` fails if the committed public folder contains `overlay.json`.
+- `tests/test_build.py` fails if the public build contains any overlay file,
+  CSV or dev banner.
 
 An overlay-enabled edition belongs in a private build, for example for
 paying subscribers or client deliverables:
 `python scripts/build_site.py --overlay /path/to/overlay.json --out <private dir>`.
 
-Format, keyed by entry key:
+Families (seller-facing groupings of CMS topics) were dropped from the public
+site in Dec 2026 because they were our own categories, not CMS's. They're kept
+privately in the RHT repo.
+
+Overlay format, keyed by entry key:
 
 ```json
 {

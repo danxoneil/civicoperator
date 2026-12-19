@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Parse CMS's eight RHTP "State Focus Area Documents" into structured data.
 
-Reads   data/raw/*.pdf, data/raw/manifest.json, data/families.json
+Reads   data/raw/*.pdf, data/raw/manifest.json
 Writes  data/focus_areas.json, data/cms_activities.csv, data/validation_report.txt
 
 Exits non-zero (fails the build) when any check fails: a subtopic whose parsed
@@ -311,7 +311,6 @@ def parse_body(lines: list[Line], joiner: Joiner, pdf_name: str):
 # --------------------------------------------------------------------- main
 def main() -> int:
     manifest = json.loads((RAW / "manifest.json").read_text(encoding="utf-8"))
-    families_cfg = json.loads((DATA / "families.json").read_text(encoding="utf-8"))
     errors: list[str] = []
     report: list[str] = []
     toc_notes: list[str] = []
@@ -380,34 +379,6 @@ def main() -> int:
     for k in set(known) - known_hit:
         errors.append(f"known_discrepancies.json lists {k} but that mismatch no longer occurs as recorded")
 
-    # ---- families
-    topic_family = {norm_title(k): v for k, v in families_cfg["topics"].items()}
-    sub_family = {norm_title(k): v for k, v in families_cfg.get("subtopic_overrides", {}).items()}
-    fam_names = [f["name"] for f in families_cfg["families"]]
-    used_overrides = set()
-    for fa in focus_areas:
-        for t in fa["topics"]:
-            fam = topic_family.get(norm_title(t["title"])) or topic_family.get(norm_title(t["toc_title"] or ""))
-            if fam is None:
-                errors.append(f"unmapped topic {t['id']} {t['title']!r}")
-            elif fam not in fam_names:
-                errors.append(f"topic {t['title']!r} maps to unknown family {fam!r}")
-            t["family"] = fam
-            for st in t["subtopics"]:
-                ov = sub_family.get(norm_title(st["title"])) or sub_family.get(norm_title(st["toc_title"] or ""))
-                if ov:
-                    used_overrides.update({norm_title(st["title"]), norm_title(st["toc_title"] or "")})
-                    if ov not in fam_names:
-                        errors.append(f"override {st['title']!r} -> unknown family {ov!r}")
-                st["family"] = ov or fam
-                for e in st["entries"]:
-                    e["family"] = st["family"]
-    for k in set(sub_family) - used_overrides:
-        errors.append(f"subtopic override matched nothing: {k!r}")
-    for k in set(topic_family) - {norm_title(x) for fa in focus_areas for t in fa["topics"]
-                                  for x in (t["title"], t["toc_title"] or "")}:
-        errors.append(f"families.json topic matched nothing: {k!r}")
-
     entries = [(fa, t, st, e) for fa in focus_areas for t in fa["topics"]
                for st in t["subtopics"] for e in st["entries"]]
 
@@ -416,13 +387,6 @@ def main() -> int:
     for k, n in kc.items():
         if n > 1:
             errors.append(f"duplicate entry key {k}")
-
-    # ---- family_primary: lowest key per (state, family)
-    seen = set()
-    for *_, e in sorted(entries, key=lambda x: x[3]["key"]):
-        k = (e["state_code"], e["family"])
-        e["family_primary"] = k not in seen
-        seen.add(k)
 
     # ---- repeated_text
     by_state = defaultdict(list)
@@ -474,11 +438,10 @@ def main() -> int:
     with open(DATA / "cms_activities.csv", "w", newline="", encoding="utf-8") as fh:
         w = csv.writer(fh, lineterminator="\n")  # LF everywhere, so CI's drift check is byte-exact
         w.writerow(["CMS Key", "State", "State Code", "Focus Area", "CMS Topic", "CMS Subtopic",
-                    "Search Family", "Family Primary", "Repeated Text", "CMS Text",
+                    "Repeated Text", "CMS Text",
                     "CMS Definition", "CMS As-Of", "Source PDF"])
         for fa, t, st, e in entries:
             w.writerow([e["key"], e["state"], e["state_code"], fa["title"], t["title"], st["title"],
-                        e["family"], "Yes" if e["family_primary"] else "No",
                         "Yes" if e["repeated_text"] else "No", e["text"], st["definition"],
                         CMS_AS_OF, f"{fa['url']}#page={e['page']}"])
 
@@ -539,13 +502,6 @@ def main() -> int:
     R(f"repeated_text (similarity >= {REPEAT_THRESHOLD}): {nrep} entries in {len(pairs)} pairs")
     nonfirst = sum(1 for *_, e in entries if e["repeated_text"] and any(r < e["key"] for r in e["repeats"]))
     R(f"  of which repeat an earlier-keyed entry: {nonfirst}")
-    fam_counts = Counter(e["family"] for *_, e in entries)
-    R("")
-    R(f"Families used: {len(fam_counts)} of {len(fam_names)} defined")
-    for f in fam_names:
-        prim = sum(1 for *_, e in entries if e["family"] == f and e["family_primary"])
-        R(f"  {f:<42} entries {fam_counts.get(f, 0):>4}  states {prim:>2}")
-    R(f"family_primary true: {sum(1 for *_, e in entries if e['family_primary'])}")
     R("")
     R(f"ERRORS: {len(errors)}")
     for e in errors:

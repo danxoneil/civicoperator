@@ -1,2 +1,5 @@
 pymupdf==1.28.0
 pytest>=8
+# build_site.py writes index.md companions with the repo's scripts/generate_markdown.py
+beautifulsoup4==4.14.3
+markdownify==1.2.2

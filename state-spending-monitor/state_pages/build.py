@@ -183,6 +183,7 @@ NAV = """<header class="sitebar">
 SUBNAV = """<div class="rht-subnav">
   <a href="/work/rht">RHT</a>
   <a class="active" href="/work/rht/states">State profiles</a>
+  <a href="/work/rht/focus-areas/">CMS Focus Areas</a>
   <a href="https://www.ruralhealthtransformation.life/" target="_blank" rel="noopener">Newsletter</a>
   <a href="/work/rht/brief">Consulting</a>
   <a href="/work/rht/intelligence">Intelligence</a>

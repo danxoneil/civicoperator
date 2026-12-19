@@ -12,7 +12,6 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "scripts"))
 
 DATA = json.loads((ROOT / "data" / "focus_areas.json").read_text(encoding="utf-8"))
-FAMILIES = json.loads((ROOT / "data" / "families.json").read_text(encoding="utf-8"))
 KNOWN = {d["key"]: d for d in json.loads(
     (ROOT / "data" / "known_discrepancies.json").read_text(encoding="utf-8"))["count_mismatches"]}
 
@@ -75,29 +74,14 @@ def test_entry_keys_unique_and_well_formed():
             assert e["key"] == f"{st['key']}-{e['state_code']}"
 
 
-def test_every_topic_maps_to_a_family():
-    names = {f["name"] for f in FAMILIES["families"]}
-    assert len(names) == 28
-    for t in TOPICS:
-        assert t["family"] in names, t["title"]
+def test_no_private_families_in_public_data():
+    # Search families are a private seller-facing grouping (kept in the RHT repo).
+    assert not (ROOT / "data" / "families.json").exists()
     for e in ENTRIES:
-        assert e["family"] in names
-
-
-def test_subtopic_overrides():
-    for title in ["Mobile Cancer Screening Units", "Mobile & Teledentistry Access",
-                  "Mobile Care Units & Home-Based Care Delivery"]:
-        assert BY_TITLE[title]["family"] == "Mobile health & community paramedicine"
-
-
-def test_family_primary_exactly_one_per_state_family():
-    c = Counter((e["state_code"], e["family"]) for e in ENTRIES if e["family_primary"])
-    pairs = {(e["state_code"], e["family"]) for e in ENTRIES}
-    assert set(c) == pairs and all(v == 1 for v in c.values())
-    for (code, fam) in pairs:
-        keys = sorted(e["key"] for e in ENTRIES if e["state_code"] == code and e["family"] == fam)
-        prim = [e["key"] for e in ENTRIES if e["state_code"] == code and e["family"] == fam and e["family_primary"]]
-        assert prim == keys[:1]
+        assert "family" not in e and "family_primary" not in e
+    with open(ROOT / "data" / "cms_activities.csv", encoding="utf-8") as fh:
+        head = next(csv.reader(fh))
+    assert not any("Family" in h for h in head)
 
 
 def test_repeated_text_in_expected_range():
@@ -127,7 +111,7 @@ def test_csv_matches_json():
         rows = list(csv.DictReader(fh))
     assert len(rows) == len(ENTRIES)
     assert list(rows[0]) == ["CMS Key", "State", "State Code", "Focus Area", "CMS Topic", "CMS Subtopic",
-                             "Search Family", "Family Primary", "Repeated Text", "CMS Text",
+                             "Repeated Text", "CMS Text",
                              "CMS Definition", "CMS As-Of", "Source PDF"]
     assert all(r["CMS As-Of"] == "2026-09-25" for r in rows)
     assert all("#page=" in r["Source PDF"] for r in rows)

@@ -39,6 +39,8 @@ EXCLUDE_DIRS = {
 CLUSTER_SLUGS = {"agencies", "rural-definitions", "outlays", "methodology", "test-run-pilot"}
 
 REFRESH_RE = re.compile(r'http-equiv=["\']?refresh', re.IGNORECASE)
+# Pages that ask not to be indexed (e.g. the focus-area search and compare tools).
+NOINDEX_RE = re.compile(r'<meta\s+name=["\']robots["\']\s+content=["\'][^"\']*noindex', re.IGNORECASE)
 TITLE_RE = re.compile(r"<title[^>]*>(.*?)</title>", re.IGNORECASE | re.DOTALL)
 # The backreference matters: the attribute delimiter must close the match, or an
 # apostrophe inside a double-quoted description truncates it ("Arizona's" -> "Arizona").
@@ -64,12 +66,15 @@ NOTES = [
     "Figures are transcribed from state project narratives and CMS award "
     "documents; each state page cites its official .gov sources.",
     "State award amounts are CMS Year-1 obligated figures unless stated otherwise.",
+    "CMS focus area pages (/work/rht/focus-areas/) quote CMS's RHTP State Focus Area "
+    "Documents word for word; they are an unofficial reference, not affiliated with CMS.",
 ]
 
 
 def is_redirect_stub(path: Path) -> bool:
     try:
-        return bool(REFRESH_RE.search(path.read_text(encoding="utf-8", errors="ignore")[:2048]))
+        head = path.read_text(encoding="utf-8", errors="ignore")[:2048]
+        return bool(REFRESH_RE.search(head) or NOINDEX_RE.search(head))
     except OSError:
         return False
 
@@ -104,6 +109,8 @@ def section_for(rel: Path) -> str:
         if slug.endswith(".html"):
             return "Rural Health Transformation Program"
         return "RHTP cross-state reference" if slug in CLUSTER_SLUGS else "RHTP state profiles"
+    if parts.startswith("work/rht/focus-areas/"):
+        return "CMS focus areas, by state, topic and subtopic"
     if parts.startswith("work/rht"):
         return "Rural Health Transformation Program"
     return "Other pages"
@@ -115,6 +122,7 @@ SECTION_ORDER = [
     "Rural Health Transformation Program",
     "RHTP cross-state reference",
     "RHTP state profiles",
+    "CMS focus areas, by state, topic and subtopic",
     "Other pages",
 ]
 
