@@ -54,7 +54,7 @@ Federal award data
 
 Tracker dispatches
 
-24 dated briefs
+25 dated briefs
 
 ## What New Hampshire committed to measure
 
@@ -104,9 +104,11 @@ Eligibility runs on two tracks. **Direct-to-state contracts** go out as competit
 
 Watch the [GO-NORTH contracts & awards](https://www.gonorth.nh.gov/contracts-awards) and [apply-for-funds](https://www.gonorth.nh.gov/apply-funds) pages, and track the [DHHS RHTP hub](https://www.dhhs.nh.gov/programs-services/medicaid/rural-health-transformation-program).
 
-## Activity log · 24 dated briefs
+## Activity log · 25 dated briefs
 
 Chronology of official activity compiled from automated monitoring of state sources, with personal review and verification. Links to primary documents and related [Tracker analysis](https://www.ruralhealthtransformation.life/).
+
+2026-12-21[New Hampshire‘s Year 1 Progress Report to CMS names the hubs’ first vendors and 55 EMS transformation plans](https://www.ruralhealthtransformation.life/p/wyoming-puts-about-99-million-into#%C2%A7new-hampshire-s-year-1-progress-report-to-cms-names-the-hubs-first-vendors-and-55-ems-transformation-plans)
 
 2026-12-18[New Hampshire‘s Foundation for Healthy Communities re-issues its Home Health and Community Care RFA with two changes, still due January 7](https://www.ruralhealthtransformation.life/p/texas-opens-rural-texas-strong-initiative#%C2%A7new-hampshire-s-foundation-for-healthy-communities-re-issues-its-home-health-and-community-care-rfa-with-two-changes-still-due-january-7)
 
@@ -166,7 +168,7 @@ Chronology of official activity compiled from automated monitoring of state sour
 [Methodology & sources →](/work/rht/states/methodology)
 [Newsletter analysis →](https://www.ruralhealthtransformation.life/)
 
-Independent reference profile compiled and maintained by **Civic Operator LLC** from primary sources (CMS, New Hampshire .gov program and procurement pages, the Governor's newsroom) and the Rural Health Transformation Grant Tracker. Official-source data and dispatch links refresh nightly; profiles are regenerated weekly from the latest reporting and changes reviewed before publication. Last reviewed 2026-12-21. · [Methodology & sources](/work/rht/states/methodology) · [All states](/work/rht/states)
+Independent reference profile compiled and maintained by **Civic Operator LLC** from primary sources (CMS, New Hampshire .gov program and procurement pages, the Governor's newsroom) and the Rural Health Transformation Grant Tracker. Official-source data and dispatch links refresh nightly; profiles are regenerated weekly from the latest reporting and changes reviewed before publication. Last reviewed 2026-12-22. · [Methodology & sources](/work/rht/states/methodology) · [All states](/work/rht/states)
 
 ---
 Source: https://www.civicoperator.com/work/rht/states/new-hampshire/

@@ -50,7 +50,7 @@ Federal award data
 
 Tracker dispatches
 
-28 dated briefs
+29 dated briefs
 
 ## What Vermont committed to measure
 
@@ -98,9 +98,11 @@ Eligibility runs on two tracks. **Direct-to-state contracts** go out as competit
 
 [Vermont RHT hub →](https://healthcarereform.vermont.gov/hr1rural-health-transformation-fund) [Join the RHT list →](https://list.vermont.gov/mailman/listinfo/vt.rht)
 
-## Activity log · 28 dated briefs
+## Activity log · 29 dated briefs
 
 Chronology of official activity compiled from automated monitoring of state sources, with personal review and verification. Links to primary documents and related [Tracker analysis](https://www.ruralhealthtransformation.life/).
+
+2026-12-21[Vermont‘s RHT Year 1 Awards and Contracts page now names a recipient for every dollar of its $195,053,740 Year 1 obligation](https://www.ruralhealthtransformation.life/p/wyoming-puts-about-99-million-into#%C2%A7vermont-s-rht-year-1-awards-and-contracts-page-now-names-a-recipient-for-every-dollar-of-its-195-053-740-year-1-obligation)
 
 2026-12-18[Vermont‘s Quarter 1 Report Summary puts Year 1 disbursements at $10 million of $195 million, and its December 9 deck lists the Year 2 competitive rounds](https://www.ruralhealthtransformation.life/p/texas-opens-rural-texas-strong-initiative#%C2%A7vermont-s-quarter-1-report-summary-puts-year-1-disbursements-at-10-million-of-195-million-and-its-december-9-deck-lists-the-year-2-competitive-rounds)
 
@@ -168,7 +170,7 @@ Chronology of official activity compiled from automated monitoring of state sour
 [Methodology & sources →](/work/rht/states/methodology)
 [Newsletter analysis →](https://www.ruralhealthtransformation.life/)
 
-Independent reference profile compiled and maintained by **Civic Operator LLC** from primary sources (CMS, Vermont .gov program and procurement pages, the Governor's newsroom) and the Rural Health Transformation Grant Tracker. Official-source data and dispatch links refresh nightly; profiles are regenerated weekly from the latest reporting and changes reviewed before publication. Last reviewed 2026-12-21. · [Methodology & sources](/work/rht/states/methodology) · [All states](/work/rht/states)
+Independent reference profile compiled and maintained by **Civic Operator LLC** from primary sources (CMS, Vermont .gov program and procurement pages, the Governor's newsroom) and the Rural Health Transformation Grant Tracker. Official-source data and dispatch links refresh nightly; profiles are regenerated weekly from the latest reporting and changes reviewed before publication. Last reviewed 2026-12-22. · [Methodology & sources](/work/rht/states/methodology) · [All states](/work/rht/states)
 
 ---
 Source: https://www.civicoperator.com/work/rht/states/vermont/

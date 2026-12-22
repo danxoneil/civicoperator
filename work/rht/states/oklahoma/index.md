@@ -56,7 +56,7 @@ Federal award data
 
 Tracker dispatches
 
-39 dated briefs
+40 dated briefs
 
 ## What Oklahoma committed to measure
 
@@ -106,9 +106,11 @@ Track open opportunities on the [RHTP funding page](https://oklahoma.gov/health/
 
 [Oklahoma RHTP funding page →](https://oklahoma.gov/health/rhtp/rhtp-funding.html)
 
-## Activity log · 39 dated briefs
+## Activity log · 40 dated briefs
 
 Chronology of official activity compiled from automated monitoring of state sources, with personal review and verification. Links to primary documents and related [Tracker analysis](https://www.ruralhealthtransformation.life/).
+
+2026-12-21[Oklahoma posts RHTP funding dashboards, including a Year 1 Funding Overview](https://www.ruralhealthtransformation.life/p/wyoming-puts-about-99-million-into#%C2%A7oklahoma-posts-rhtp-funding-dashboards-including-a-year-1-funding-overview)
 
 2026-12-14[Oklahoma posts a Procurement Checklist – Subrecipients and two more Subrecipient Application Resources](https://www.ruralhealthtransformation.life/p/washington-opens-rfqq-doh27-03c-rural#%C2%A7oklahoma-posts-a-procurement-checklist-subrecipients-and-two-more-subrecipient-application-resources)
 
@@ -198,7 +200,7 @@ Chronology of official activity compiled from automated monitoring of state sour
 [Methodology & sources →](/work/rht/states/methodology)
 [Newsletter analysis →](https://www.ruralhealthtransformation.life/)
 
-Independent reference profile compiled and maintained by **Civic Operator LLC** from primary sources (CMS, Oklahoma .gov program and procurement pages, the Governor's newsroom) and the Rural Health Transformation Grant Tracker. Official-source data and dispatch links refresh nightly; profiles are regenerated weekly from the latest reporting and changes reviewed before publication. Last reviewed 2026-12-21. · [Methodology & sources](/work/rht/states/methodology) · [All states](/work/rht/states)
+Independent reference profile compiled and maintained by **Civic Operator LLC** from primary sources (CMS, Oklahoma .gov program and procurement pages, the Governor's newsroom) and the Rural Health Transformation Grant Tracker. Official-source data and dispatch links refresh nightly; profiles are regenerated weekly from the latest reporting and changes reviewed before publication. Last reviewed 2026-12-22. · [Methodology & sources](/work/rht/states/methodology) · [All states](/work/rht/states)
 
 ---
 Source: https://www.civicoperator.com/work/rht/states/oklahoma/
