@@ -58,7 +58,7 @@ Federal award data
 
 Tracker dispatches
 
-11 dated briefs
+13 dated briefs
 
 ## Questions & answers
 
@@ -102,9 +102,13 @@ Eligibility runs on two tracks. **Subgrants/subawards** flow to rural providers 
 
 [Wyoming RHTP hub →](https://health.wyo.gov/admin/rural-health-transformation-program/) [RFA application portal →](https://wyrhtp.submittable.com/submit)
 
-## Activity log · 11 dated briefs
+## Activity log · 13 dated briefs
 
 Chronology of official activity compiled from automated monitoring of state sources, with personal review and verification. Links to primary documents and related [Tracker analysis](https://www.ruralhealthtransformation.life/).
+
+2026-12-21[Wyoming posts the money for 4.3 Healthy Wyoming Community Grants: $2,591,204 across 35 to 40 awards, due January 29 at 5:00 p.m. MT](https://www.ruralhealthtransformation.life/p/wyoming-puts-about-99-million-into#%C2%A7wyoming-posts-the-money-for-4-3-healthy-wyoming-community-grants-2-591-204-across-35-to-40-awards-due-january-29-at-5-00-p-m-mt)
+
+2026-12-21[Wyoming puts about $9.9 million into three OB/L&D RFAs under its 2026 L&D Strategic Plan](https://www.ruralhealthtransformation.life/p/wyoming-puts-about-99-million-into#%C2%A7wyoming-puts-about-9-9-million-into-three-ob-l-and-d-rfas-under-its-2026-l-and-d-strategic-plan)
 
 2026-12-15[Wyoming opens 4.3 Healthy Wyoming Community Grants, due January 29, and reopens 2.3 Health Workforce Education Capacity-Building Funding RFA](https://www.ruralhealthtransformation.life/p/rhode-island-health-center-association#%C2%A7wyoming-opens-4-3-healthy-wyoming-community-grants-due-january-29-and-reopens-2-3-health-workforce-education-capacity-building-funding-rfa)
 
@@ -138,7 +142,7 @@ Chronology of official activity compiled from automated monitoring of state sour
 [Methodology & sources →](/work/rht/states/methodology)
 [Newsletter analysis →](https://www.ruralhealthtransformation.life/)
 
-Independent reference profile compiled and maintained by **Civic Operator LLC** from primary sources (CMS, Wyoming .gov program and procurement pages, the Governor's newsroom) and the Rural Health Transformation Grant Tracker. Official-source data and dispatch links refresh nightly; profiles are regenerated weekly from the latest reporting and changes reviewed before publication. Last reviewed 2026-12-21. · [Methodology & sources](/work/rht/states/methodology) · [All states](/work/rht/states)
+Independent reference profile compiled and maintained by **Civic Operator LLC** from primary sources (CMS, Wyoming .gov program and procurement pages, the Governor's newsroom) and the Rural Health Transformation Grant Tracker. Official-source data and dispatch links refresh nightly; profiles are regenerated weekly from the latest reporting and changes reviewed before publication. Last reviewed 2026-12-22. · [Methodology & sources](/work/rht/states/methodology) · [All states](/work/rht/states)
 
 ---
 Source: https://www.civicoperator.com/work/rht/states/wyoming/

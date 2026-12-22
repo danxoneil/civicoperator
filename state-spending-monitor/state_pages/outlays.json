@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-21",
+  "as_of": "2026-12-22",
   "source": "USASpending.gov",
   "program": "93.798 — Rural Health Transformation Program",
   "note": "obligated = federal funds committed to the state's cooperative agreement; outlaid = federal funds actually disbursed to date. Pulled weekly from USASpending.gov.",
@@ -15,7 +15,7 @@
       "fain": "RHTCMS332062",
       "obligated": 544828005.07,
       "outlaid": 6220629.09,
-      "award_last_modified": "2026-11-20",
+      "award_last_modified": "2026-12-21",
       "usaspending_url": "https://www.usaspending.gov/award/ASST_NON_RHTCMS332062_075/"
     },
     "Arizona": {
@@ -57,7 +57,7 @@
       "fain": "RHTCMS332053",
       "obligated": 317689484.86,
       "outlaid": 34349768.6,
-      "award_last_modified": "2026-11-20",
+      "award_last_modified": "2026-12-21",
       "usaspending_url": "https://www.usaspending.gov/award/ASST_NON_RHTCMS332053_075/"
     },
     "Florida": {
@@ -211,7 +211,7 @@
       "fain": "RHTCMS332089",
       "obligated": 289589030.28,
       "outlaid": 14641747.52,
-      "award_last_modified": "2026-12-07",
+      "award_last_modified": "2026-12-21",
       "usaspending_url": "https://www.usaspending.gov/award/ASST_NON_RHTCMS332089_075/"
     },
     "New Mexico": {
@@ -281,7 +281,7 @@
       "fain": "RHTCMS332056",
       "obligated": 396016285.44,
       "outlaid": 500523.25,
-      "award_last_modified": "2026-11-20",
+      "award_last_modified": "2026-12-21",
       "usaspending_url": "https://www.usaspending.gov/award/ASST_NON_RHTCMS332056_075/"
     },
     "South Dakota": {
