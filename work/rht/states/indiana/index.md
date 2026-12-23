@@ -60,7 +60,7 @@ Federal award data
 
 Tracker dispatches
 
-14 dated briefs
+15 dated briefs
 
 ## What Indiana committed to measure
 
@@ -110,9 +110,11 @@ Indiana maintains a self-service vendor intake list (add your firm via the state
 
 [Indiana IDOA opportunities →](https://www.in.gov/idoa/procurement/current-business-opportunities/) [Subscribe to GROW updates →](https://cloud.subscription.in.gov/signup?depid=546006748)
 
-## Activity log · 14 dated briefs
+## Activity log · 15 dated briefs
 
 Chronology of official activity compiled from automated monitoring of state sources, with personal review and verification. Links to primary documents and related [Tracker analysis](https://www.ruralhealthtransformation.life/).
+
+2026-12-22[Indiana awards Cartwheel Care nearly $638,000 in its Mental Healthcare Partnership for Indiana’s Rural Schools](https://www.ruralhealthtransformation.life/p/nevada-opens-its-workforce-recruitment#%C2%A7indiana-awards-cartwheel-care-nearly-638-000-in-its-mental-healthcare-partnership-for-indiana-s-rural-schools)
 
 2026-12-15[Indiana‘s federal subaward report names Patient Flow Innovations as the $3.19 million operator of its Medical Operations Coordination Center](https://www.ruralhealthtransformation.life/p/rhode-island-health-center-association#%C2%A7indiana-s-federal-subaward-report-names-patient-flow-innovations-as-the-3-19-million-operator-of-its-medical-operations-coordination-center)
 
@@ -152,7 +154,7 @@ Chronology of official activity compiled from automated monitoring of state sour
 [Methodology & sources →](/work/rht/states/methodology)
 [Newsletter analysis →](https://www.ruralhealthtransformation.life/)
 
-Independent reference profile compiled and maintained by **Civic Operator LLC** from primary sources (CMS, Indiana .gov program and procurement pages, the Governor's newsroom) and the Rural Health Transformation Grant Tracker. Official-source data and dispatch links refresh nightly; profiles are regenerated weekly from the latest reporting and changes reviewed before publication. Last reviewed 2026-12-22. · [Methodology & sources](/work/rht/states/methodology) · [All states](/work/rht/states)
+Independent reference profile compiled and maintained by **Civic Operator LLC** from primary sources (CMS, Indiana .gov program and procurement pages, the Governor's newsroom) and the Rural Health Transformation Grant Tracker. Official-source data and dispatch links refresh nightly; profiles are regenerated weekly from the latest reporting and changes reviewed before publication. Last reviewed 2026-12-23. · [Methodology & sources](/work/rht/states/methodology) · [All states](/work/rht/states)
 
 ---
 Source: https://www.civicoperator.com/work/rht/states/indiana/
