@@ -56,7 +56,7 @@ Federal award data
 
 Tracker dispatches
 
-27 dated briefs
+28 dated briefs
 
 ## What Missouri committed to measure
 
@@ -114,9 +114,11 @@ Eligibility runs on two tracks. **Direct-to-state contracts** can go out as comp
 
 Missouri does not run a single central RFP portal; watch the [ToRCH Care hub](https://mydss.mo.gov/mhd/rural-health) and DSS announcements, and direct questions to [ruralhealth@health.mo.gov](mailto:ruralhealth@health.mo.gov).
 
-## Activity log · 27 dated briefs
+## Activity log · 28 dated briefs
 
 Chronology of official activity compiled from automated monitoring of state sources, with personal review and verification. Links to primary documents and related [Tracker analysis](https://www.ruralhealthtransformation.life/).
+
+2026-12-23[Missouri‘s Inside the RHTP Newsletter, Issue #3, says its 27 Hubs put $15 million into 215+ local projects](https://www.ruralhealthtransformation.life/p/texas-opens-rural-texas-strong-initiative-a30#%C2%A7missouri-s-inside-the-rhtp-newsletter-issue-3-says-its-27-hubs-put-15-million-into-215-local-projects)
 
 2026-12-22[Missouri posts its Social Care Referral (SCR) Program FAQs: Unite Us is the platform, and DSS pays the licenses](https://www.ruralhealthtransformation.life/p/nevada-opens-its-workforce-recruitment#%C2%A7missouri-posts-its-social-care-referral-scr-program-faqs-unite-us-is-the-platform-and-dss-pays-the-licenses)
 
@@ -182,7 +184,7 @@ Chronology of official activity compiled from automated monitoring of state sour
 [Methodology & sources →](/work/rht/states/methodology)
 [Newsletter analysis →](https://www.ruralhealthtransformation.life/)
 
-Independent reference profile compiled and maintained by **Civic Operator LLC** from primary sources (CMS, Missouri .gov program and procurement pages, the Governor's newsroom) and the Rural Health Transformation Grant Tracker. Official-source data and dispatch links refresh nightly; profiles are regenerated weekly from the latest reporting and changes reviewed before publication. Last reviewed 2026-12-23. · [Methodology & sources](/work/rht/states/methodology) · [All states](/work/rht/states)
+Independent reference profile compiled and maintained by **Civic Operator LLC** from primary sources (CMS, Missouri .gov program and procurement pages, the Governor's newsroom) and the Rural Health Transformation Grant Tracker. Official-source data and dispatch links refresh nightly; profiles are regenerated weekly from the latest reporting and changes reviewed before publication. Last reviewed 2026-12-24. · [Methodology & sources](/work/rht/states/methodology) · [All states](/work/rht/states)
 
 ---
 Source: https://www.civicoperator.com/work/rht/states/missouri/
