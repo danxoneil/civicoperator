@@ -54,7 +54,7 @@ Federal award data
 
 Tracker dispatches
 
-41 dated briefs
+42 dated briefs
 
 ## Questions & answers
 
@@ -102,9 +102,11 @@ Track opportunities on the [KDHE RHTP hub](https://www.kdhe.ks.gov/2361/Rural-He
 
 [KDHE Rural Health Transformation Program →](https://www.kdhe.ks.gov/2361/Rural-Health-Transformation-Program)
 
-## Activity log · 41 dated briefs
+## Activity log · 42 dated briefs
 
 Chronology of official activity compiled from automated monitoring of state sources, with personal review and verification. Links to primary documents and related [Tracker analysis](https://www.ruralhealthtransformation.life/).
+
+2026-12-23[Kansas opens its $10 million Rural Provider Revenue Cycle Automation Solution Funding Opportunity, and the only solution is Jorie AI](https://www.ruralhealthtransformation.life/p/texas-opens-rural-texas-strong-initiative-a30#%C2%A7kansas-opens-its-10-million-rural-provider-revenue-cycle-automation-solution-funding-opportunity-and-the-only-solution-is-jorie-ai)
 
 2026-12-21[Kansas opens the Pathways to Integration Grant, $300,000 for local health department partnerships, due February 3](https://www.ruralhealthtransformation.life/p/wyoming-puts-about-99-million-into#%C2%A7kansas-opens-the-pathways-to-integration-grant-300-000-for-local-health-department-partnerships-due-february-3)
 
@@ -198,7 +200,7 @@ Chronology of official activity compiled from automated monitoring of state sour
 [Methodology & sources →](/work/rht/states/methodology)
 [Newsletter analysis →](https://www.ruralhealthtransformation.life/)
 
-Independent reference profile compiled and maintained by **Civic Operator LLC** from primary sources (CMS, Kansas .gov program and procurement pages, the Governor's newsroom) and the Rural Health Transformation Grant Tracker. Official-source data and dispatch links refresh nightly; profiles are regenerated weekly from the latest reporting and changes reviewed before publication. Last reviewed 2026-12-23. · [Methodology & sources](/work/rht/states/methodology) · [All states](/work/rht/states)
+Independent reference profile compiled and maintained by **Civic Operator LLC** from primary sources (CMS, Kansas .gov program and procurement pages, the Governor's newsroom) and the Rural Health Transformation Grant Tracker. Official-source data and dispatch links refresh nightly; profiles are regenerated weekly from the latest reporting and changes reviewed before publication. Last reviewed 2026-12-24. · [Methodology & sources](/work/rht/states/methodology) · [All states](/work/rht/states)
 
 ---
 Source: https://www.civicoperator.com/work/rht/states/kansas/
