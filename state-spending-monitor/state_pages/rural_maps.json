@@ -365,7 +365,7 @@
   "forhp_total": 33,
   "grain": "counties",
   "source_label": "hca.nm.gov",
-  "source_url": "https://www.hca.nm.gov/wp-content/uploads/RHT-Program_Regional-Map.png",
+  "source_url": "https://www.hca.nm.gov/sites/default/files/2026-12/RHT-Program_Regional-Map.png",
   "tier": "T1",
   "tier_label": "Publishes a rural map"
  },
