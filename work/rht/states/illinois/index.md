@@ -54,7 +54,7 @@ Federal award data
 
 Tracker dispatches
 
-3 dated briefs
+8 dated briefs
 
 ## Questions & answers
 
@@ -94,15 +94,25 @@ Eligibility runs on two tracks. **Direct-to-state contracts** and NOFOs (now in 
 
 Illinois has not yet stood up a single central RFP portal; watch the [HFS RHTP hub](https://hfs.illinois.gov/info/fedresctr/ruralhealthtp.html) for NOFO releases and direct questions to the IDPH Center for Rural Health at [dph.crh@illinois.gov](mailto:dph.crh@illinois.gov).
 
-## Activity log · 3 dated briefs
+## Activity log · 8 dated briefs
 
 Chronology of official activity compiled from automated monitoring of state sources, with personal review and verification. Links to primary documents and related [Tracker analysis](https://www.ruralhealthtransformation.life/).
 
+2026-11-12[CMS posts its State Programmatic Snapshots for Budget Period 2, and Illinois and Oregon each drop a policy commitment](https://www.ruralhealthtransformation.life/p/arkansass-baxter-health-opens-three#%C2%A7cms-posts-its-state-programmatic-snapshots-for-budget-period-2-and-illinois-and-oregon-each-drop-a-policy-commitment)
+
+2026-09-03[llinois: ICAHN opens the first door on its $50 million, and it’s for a vendor, not a hospital](https://www.ruralhealthtransformation.life/p/llinois-icahn-opens-the-first-door#%C2%A7llinois-icahn-opens-the-first-door-on-its-50-million-and-it-s-for-a-vendor-not-a-hospital)
+
+2026-09-03[What this says about the Illinois approach](https://www.ruralhealthtransformation.life/p/llinois-icahn-opens-the-first-door#%C2%A7what-this-says-about-the-illinois-approach)
+
 2026-06-19[Illinois passes budget including RHTP funds](https://www.ruralhealthtransformation.life/p/colorado-opens-rfa-portal-tennessee#%C2%A7illinois-passes-budget-including-rhtp-funds)
+
+2026-06-17[Legislation Watch: CA, IL, and the Blue RHT Pattern](https://www.ruralhealthtransformation.life/p/mississippi-opens-91m-across-three#%C2%A7legislation-watch-ca-il-and-the-blue-rht-pattern)
 
 2026-05-21[Illinois publishes Eligibility Criteria and Rurality Threshold Methodology and Eligible Hospitals](https://www.ruralhealthtransformation.life/p/alabama-timeline-illinois-hospital#%C2%A7illinois-publishes-eligibility-criteria-and-rurality-threshold-methodology-and-eligible-hospitals)
 
 2026-04-07[Illinois adds detailed presentation](https://www.ruralhealthtransformation.life/p/illinois-and-tennessee-add-deep-program#%C2%A7illinois-adds-detailed-presentation)
+
+2026-02-21[Iowa awards, Illinois narrative, and Kentucky program details](https://www.ruralhealthtransformation.life/p/iowa-award-illinois-narrative-and#%C2%A7illinois)
 
 ## Related
 
@@ -114,7 +124,7 @@ Chronology of official activity compiled from automated monitoring of state sour
 [Methodology & sources →](/work/rht/states/methodology)
 [Newsletter analysis →](https://www.ruralhealthtransformation.life/)
 
-Independent reference profile compiled and maintained by **Civic Operator LLC** from primary sources (CMS, Illinois .gov program and procurement pages, the Governor's newsroom) and the Rural Health Transformation Grant Tracker. Official-source data and dispatch links refresh nightly; profiles are regenerated weekly from the latest reporting and changes reviewed before publication. Last reviewed 2026-12-25. · [Methodology & sources](/work/rht/states/methodology) · [All states](/work/rht/states)
+Independent reference profile compiled and maintained by **Civic Operator LLC** from primary sources (CMS, Illinois .gov program and procurement pages, the Governor's newsroom) and the Rural Health Transformation Grant Tracker. Official-source data and dispatch links refresh nightly; profiles are regenerated weekly from the latest reporting and changes reviewed before publication. Last reviewed 2026-12-26. · [Methodology & sources](/work/rht/states/methodology) · [All states](/work/rht/states)
 
 ---
 Source: https://www.civicoperator.com/work/rht/states/illinois/

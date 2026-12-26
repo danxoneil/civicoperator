@@ -54,7 +54,7 @@ Federal award data
 
 Tracker dispatches
 
-19 dated briefs
+20 dated briefs
 
 ## What Nebraska committed to measure
 
@@ -100,7 +100,7 @@ Eligibility runs on two tracks. **Direct-to-state contracts and RFAs** are open 
 
 Track opportunities on the [Nebraska RHTP hub](https://dhhs.ne.gov/Pages/Rural-Health-Transformation.aspx) and the [RFA funding page](https://dhhs.ne.gov/Pages/DHHS-Releases-RFAs-for-RHTP-Funding-Opportunities.aspx), and direct questions to [dhhs.ruralhealth@nebraska.gov](mailto:dhhs.ruralhealth@nebraska.gov).
 
-## Activity log · 19 dated briefs
+## Activity log · 20 dated briefs
 
 Chronology of official activity compiled from automated monitoring of state sources, with personal review and verification. Links to primary documents and related [Tracker analysis](https://www.ruralhealthtransformation.life/).
 
@@ -130,6 +130,8 @@ Chronology of official activity compiled from automated monitoring of state sour
 
 2026-05-19[Nebraska updates their RFP timeline](https://www.ruralhealthtransformation.life/p/alaska-loi-notifications-drop-may#%C2%A7nebraska-updates-their-rfp-timeline)
 
+2026-05-07[Legislation watch: Alaska - Nebraska - Hawaii moving](https://www.ruralhealthtransformation.life/p/three-big-rfps-from-maryland-oklahoma#%C2%A7legislation-watch-alaska-nebraska-hawaii-moving)
+
 2026-04-10[Nebraska launches Workforce Incentive Program](https://www.ruralhealthtransformation.life/p/nebraska-workforce-incentive-program#%C2%A7nebraska-launches-workforce-incentive-program)
 
 2026-04-02[Nebraska is seeking applications for RHTP Health Care Advisory Regions](https://www.ruralhealthtransformation.life/p/pennsylvania-nebraska-and-washington#%C2%A7nebraska-is-seeking-applications-for-rhtp-health-care-advisory-regions)
@@ -152,7 +154,7 @@ Chronology of official activity compiled from automated monitoring of state sour
 [Methodology & sources →](/work/rht/states/methodology)
 [Newsletter analysis →](https://www.ruralhealthtransformation.life/)
 
-Independent reference profile compiled and maintained by **Civic Operator LLC** from primary sources (CMS, Nebraska .gov program and procurement pages, the Governor's newsroom) and the Rural Health Transformation Grant Tracker. Official-source data and dispatch links refresh nightly; profiles are regenerated weekly from the latest reporting and changes reviewed before publication. Last reviewed 2026-12-25. · [Methodology & sources](/work/rht/states/methodology) · [All states](/work/rht/states)
+Independent reference profile compiled and maintained by **Civic Operator LLC** from primary sources (CMS, Nebraska .gov program and procurement pages, the Governor's newsroom) and the Rural Health Transformation Grant Tracker. Official-source data and dispatch links refresh nightly; profiles are regenerated weekly from the latest reporting and changes reviewed before publication. Last reviewed 2026-12-26. · [Methodology & sources](/work/rht/states/methodology) · [All states](/work/rht/states)
 
 ---
 Source: https://www.civicoperator.com/work/rht/states/nebraska/

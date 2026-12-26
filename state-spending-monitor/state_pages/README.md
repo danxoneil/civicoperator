@@ -11,8 +11,11 @@ Each page has four layers:
    answered per state. Authored states render full prose; the rest render honest
    structured-derived answers that upgrade automatically once authored.
 3. **`FAQPage` JSON-LD** — machine-readable schema.org markup for answer engines.
-4. **Dispatch list** — every newsletter story that led with the state's name,
-   deep-linked with the Substack `§`-anchor into the exact section of the
+4. **Dispatch list** — every newsletter story about the state: headlines that
+   lead with its name (one-letter typos forgiven), headlines that name it
+   anywhere or by postal code ("Legislation Watch: CA, IL"), state-led
+   subheadings, and posts whose title names it (see `headline_states` in
+   `parse_dispatches.py`), deep-linked with the Substack `§`-anchor into the exact section of the
    (paywalled) brief. This is the auto-refreshing layer.
 
 ## Files

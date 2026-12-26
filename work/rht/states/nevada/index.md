@@ -54,7 +54,7 @@ Federal award data
 
 Tracker dispatches
 
-25 dated briefs
+26 dated briefs
 
 ## What Nevada committed to measure
 
@@ -107,7 +107,7 @@ Eligibility runs on two tracks, and Nevada has been unusually explicit about the
 
 [Nevada RHTP hub →](https://www.nvha.nv.gov/RHTP/)
 
-## Activity log · 25 dated briefs
+## Activity log · 26 dated briefs
 
 Chronology of official activity compiled from automated monitoring of state sources, with personal review and verification. Links to primary documents and related [Tracker analysis](https://www.ruralhealthtransformation.life/).
 
@@ -130,6 +130,8 @@ Chronology of official activity compiled from automated monitoring of state sour
 2026-09-18[Nevada‘s Budget Period 2 NCC Budget Narrative puts $174,803,558 into eight solicitations with published open dates](https://www.ruralhealthtransformation.life/p/nevadas-budget-period-2-budget-narrative#%C2%A7nevada-s-budget-period-2-ncc-budget-narrative-puts-174-803-558-into-eight-solicitations-with-published-open-dates)
 
 2026-09-18[Nevada‘s Annual Report-Year 1 shows 280 applications asking for $330.7 million, and one initiative still unlaunched](https://www.ruralhealthtransformation.life/p/nevadas-budget-period-2-budget-narrative#%C2%A7nevada-s-annual-report-year-1-shows-280-applications-asking-for-330-7-million-and-one-initiative-still-unlaunched)
+
+2026-08-07[Nevada discloses six Rural Health Outcomes Accelerator Program awards to the Pahrump Valley Times](https://www.ruralhealthtransformation.life/p/new-mexico-puts-out-22m-rooted-in#%C2%A7nevada-discloses-six-rural-health-outcomes-accelerator-program-awards-to-the-pahrump-valley-times)
 
 2026-07-31[Nevada awards more than $50 million to strengthen its rural healthcare workforce](https://www.ruralhealthtransformation.life/p/nevada-awards-more-than-50-million#%C2%A7nevada-awards-more-than-50-million-to-strengthen-its-rural-healthcare-workforce)
 
@@ -171,7 +173,7 @@ Chronology of official activity compiled from automated monitoring of state sour
 [Methodology & sources →](/work/rht/states/methodology)
 [Newsletter analysis →](https://www.ruralhealthtransformation.life/)
 
-Independent reference profile compiled and maintained by **Civic Operator LLC** from primary sources (CMS, Nevada .gov program and procurement pages, the Governor's newsroom) and the Rural Health Transformation Grant Tracker. Official-source data and dispatch links refresh nightly; profiles are regenerated weekly from the latest reporting and changes reviewed before publication. Last reviewed 2026-12-25. · [Methodology & sources](/work/rht/states/methodology) · [All states](/work/rht/states)
+Independent reference profile compiled and maintained by **Civic Operator LLC** from primary sources (CMS, Nevada .gov program and procurement pages, the Governor's newsroom) and the Rural Health Transformation Grant Tracker. Official-source data and dispatch links refresh nightly; profiles are regenerated weekly from the latest reporting and changes reviewed before publication. Last reviewed 2026-12-26. · [Methodology & sources](/work/rht/states/methodology) · [All states](/work/rht/states)
 
 ---
 Source: https://www.civicoperator.com/work/rht/states/nevada/

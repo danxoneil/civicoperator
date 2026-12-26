@@ -50,7 +50,7 @@ Federal award data
 
 Tracker dispatches
 
-30 dated briefs
+34 dated briefs
 
 ## What New Mexico committed to measure
 
@@ -105,7 +105,7 @@ Eligibility runs on two tracks. **Direct-to-state contracts** go out as competit
 
 Track the [HCA open-RFP portal](https://www.hca.nm.gov/lookingforinformation/open-rfps/), join the [RHTP updates and distribution list](https://forms.monday.com/forms/8e030d1aba2d00bf39f496544cea29ae?r=use1), and watch the [program hub](https://www.hca.nm.gov/rural-health-transformation-program/).
 
-## Activity log · 30 dated briefs
+## Activity log · 34 dated briefs
 
 Chronology of official activity compiled from automated monitoring of state sources, with personal review and verification. Links to primary documents and related [Tracker analysis](https://www.ruralhealthtransformation.life/).
 
@@ -137,6 +137,8 @@ Chronology of official activity compiled from automated monitoring of state sour
 
 2026-07-17[New Mexico posts 8 job openings](https://www.ruralhealthtransformation.life/p/montana-launches-4m-in-rural-ems#%C2%A7new-mexico-posts-8-job-openings)
 
+2026-07-10[New Mexico adds Cost Proposal Templates for Rural Health Innovation Fund](https://www.ruralhealthtransformation.life/p/michigan-opens-342m-in-rural-workforce#%C2%A7new-mexico-adds-cost-proposal-templates-for-rural-health-innovation-fund)
+
 2026-07-09[New Mexico’s RHIF Preproposal Deck Fills in the Numbers and the Calendar](https://www.ruralhealthtransformation.life/p/new-mexico-and-west-virginia-add#%C2%A7new-mexico-s-rhif-preproposal-deck-fills-in-the-numbers-and-the-calendar)
 
 2026-07-09[New Mexico Opens an Onsite Clinic RFP with an Optional Rural Mobile Component](https://www.ruralhealthtransformation.life/p/new-mexico-and-west-virginia-add#%C2%A7new-mexico-opens-an-onsite-clinic-rfp-with-an-optional-rural-mobile-component)
@@ -149,6 +151,10 @@ Chronology of official activity compiled from automated monitoring of state sour
 
 2026-06-16[New Mexico posts Rural Health Innovation Fund release date](https://www.ruralhealthtransformation.life/p/10-states-published-grant-opportunities#%C2%A7new-mexico-posts-rural-health-innovation-fund-release-date)
 
+2026-06-09[Get Ready: New Mexico’s $47M Rural Health Innovation Fund Opens June 15](https://www.ruralhealthtransformation.life/p/arkansas-launches-46m-pact-oklahoma#%C2%A7get-ready-new-mexico-s-47m-rural-health-innovation-fund-opens-june-15)
+
+2026-06-01[Coming soon in New Mexico: Healthy Horizons and Rural Health Innovation Fund](https://www.ruralhealthtransformation.life/p/kansas-posts-awards-and-rfa-north#%C2%A7coming-soon-in-new-mexico-healthy-horizons-and-rural-health-innovation-fund)
+
 2026-06-01[New Mexico posts amendment to Center for Rural Health Sustainability & Innovation (CRHSI), changes deadline to June 12, 2026](https://www.ruralhealthtransformation.life/p/kansas-posts-awards-and-rfa-north#%C2%A7new-mexico-posts-amendment-to-center-for-rural-health-sustainability-and-innovation-crhsi-changes-deadline-to-june-12-2026)
 
 2026-05-29[New Mexico flashes release dates, including Healthy Horizons on Monday](https://www.ruralhealthtransformation.life/p/west-virginia-rfp-1-webinar-today#%C2%A7new-mexico-flashes-release-dates-including-healthy-horizons-on-monday)
@@ -160,6 +166,8 @@ Chronology of official activity compiled from automated monitoring of state sour
 2026-05-12[New Mexico posts RHTP Webinar info](https://www.ruralhealthtransformation.life/p/nevada-publishes-27m-rhit-initiative#%C2%A7new-mexico-posts-rhtp-webinar-info)
 
 2026-05-11[New Mexico publishes two huge procurements: ASO and CRHSI](https://www.ruralhealthtransformation.life/p/nevada-out-with-30m-rfp-for-chronic#%C2%A7new-mexico-publishes-two-huge-procurements-aso-and-crhsi)
+
+2026-05-09[Mapping Federal Constraints: New Mexico’s Rural Health Transformation Architecture](https://www.ruralhealthtransformation.life/p/mapping-federal-constraints-new-mexicos)
 
 2026-05-08[New Mexico posts about vendor engagement on May 13](https://www.ruralhealthtransformation.life/p/alabama-gets-cms-approval-and-posts#%C2%A7new-mexico-posts-about-vendor-engagement-on-may-13)
 
@@ -179,7 +187,7 @@ Chronology of official activity compiled from automated monitoring of state sour
 [Methodology & sources →](/work/rht/states/methodology)
 [Newsletter analysis →](https://www.ruralhealthtransformation.life/)
 
-Independent reference profile compiled and maintained by **Civic Operator LLC** from primary sources (CMS, New Mexico .gov program and procurement pages, the Governor's newsroom) and the Rural Health Transformation Grant Tracker. Official-source data and dispatch links refresh nightly; profiles are regenerated weekly from the latest reporting and changes reviewed before publication. Last reviewed 2026-12-25. · [Methodology & sources](/work/rht/states/methodology) · [All states](/work/rht/states)
+Independent reference profile compiled and maintained by **Civic Operator LLC** from primary sources (CMS, New Mexico .gov program and procurement pages, the Governor's newsroom) and the Rural Health Transformation Grant Tracker. Official-source data and dispatch links refresh nightly; profiles are regenerated weekly from the latest reporting and changes reviewed before publication. Last reviewed 2026-12-26. · [Methodology & sources](/work/rht/states/methodology) · [All states](/work/rht/states)
 
 ---
 Source: https://www.civicoperator.com/work/rht/states/new-mexico/

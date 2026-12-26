@@ -50,7 +50,7 @@ Federal award data
 
 Tracker dispatches
 
-14 dated briefs
+16 dated briefs
 
 ## What New York committed to measure
 
@@ -103,7 +103,7 @@ Track opportunities on the [NYSDOH Transforming Rural Healthcare hub](https://he
 
 [NYSDOH Transforming Rural Healthcare →](https://health.ny.gov/facilities/transforming_rural_healthcare/)
 
-## Activity log · 14 dated briefs
+## Activity log · 16 dated briefs
 
 Chronology of official activity compiled from automated monitoring of state sources, with personal review and verification. Links to primary documents and related [Tracker analysis](https://www.ruralhealthtransformation.life/).
 
@@ -135,6 +135,10 @@ Chronology of official activity compiled from automated monitoring of state sour
 
 2026-06-12[New York releases $76M Rural Community Health Integration Guidance](https://www.ruralhealthtransformation.life/p/new-york-releases-76m-rural-community#%C2%A7new-york-releases-76m-rural-community-health-integration-guidance)
 
+2026-05-29[Legislation Watch: MO, NY, CA](https://www.ruralhealthtransformation.life/p/west-virginia-rfp-1-webinar-today#%C2%A7legislation-watch-mo-ny-ca)
+
+2026-05-28[Legislation Watch: TN, AK, NY, CA](https://www.ruralhealthtransformation.life/p/mississippi-posts-cms-award-oklahoma#%C2%A7legislation-watch-tn-ak-ny-ca)
+
 ## Related
 
 [← All 50 state profiles](/work/rht/states/)
@@ -145,7 +149,7 @@ Chronology of official activity compiled from automated monitoring of state sour
 [Methodology & sources →](/work/rht/states/methodology)
 [Newsletter analysis →](https://www.ruralhealthtransformation.life/)
 
-Independent reference profile compiled and maintained by **Civic Operator LLC** from primary sources (CMS, New York .gov program and procurement pages, the Governor's newsroom) and the Rural Health Transformation Grant Tracker. Official-source data and dispatch links refresh nightly; profiles are regenerated weekly from the latest reporting and changes reviewed before publication. Last reviewed 2026-12-25. · [Methodology & sources](/work/rht/states/methodology) · [All states](/work/rht/states)
+Independent reference profile compiled and maintained by **Civic Operator LLC** from primary sources (CMS, New York .gov program and procurement pages, the Governor's newsroom) and the Rural Health Transformation Grant Tracker. Official-source data and dispatch links refresh nightly; profiles are regenerated weekly from the latest reporting and changes reviewed before publication. Last reviewed 2026-12-26. · [Methodology & sources](/work/rht/states/methodology) · [All states](/work/rht/states)
 
 ---
 Source: https://www.civicoperator.com/work/rht/states/new-york/

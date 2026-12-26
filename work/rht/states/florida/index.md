@@ -52,7 +52,7 @@ Federal award data
 
 Tracker dispatches
 
-13 dated briefs
+14 dated briefs
 
 ## Questions & answers
 
@@ -103,7 +103,7 @@ Eligibility runs on two tracks. **Direct-to-state contracts** go out as competit
 
 Find and respond to solicitations on [MyFloridaMarketplace](https://vendor.myfloridamarketplace.com/search/bids) (search “RHTP”), and track updates on the [AHCA RHTP hub](https://ahca.myflorida.com/rural-health-transformation-program.html).
 
-## Activity log · 13 dated briefs
+## Activity log · 14 dated briefs
 
 Chronology of official activity compiled from automated monitoring of state sources, with personal review and verification. Links to primary documents and related [Tracker analysis](https://www.ruralhealthtransformation.life/).
 
@@ -112,6 +112,8 @@ Chronology of official activity compiled from automated monitoring of state sour
 2026-12-09[Florida‘s Year 2 Budget Narrative pays continuing subrecipients 75% of their Year 1 awards and puts $42.3 million into new competitive rounds](https://www.ruralhealthtransformation.life/p/floridas-year-2-budget-narrative#%C2%A7florida-s-year-2-budget-narrative-pays-continuing-subrecipients-75-of-their-year-1-awards-and-puts-42-3-million-into-new-competitive-rounds)
 
 2026-11-19[Florida‘s TA contractor ICF posts Connecting Grant Requirements to Your RHTP Award, its onboarding deck for subawardees, with eight named TA liaisons](https://www.ruralhealthtransformation.life/p/missouri-opens-the-digital-backbone#%C2%A7florida-s-ta-contractor-icf-posts-connecting-grant-requirements-to-your-rhtp-award-its-onboarding-deck-for-subawardees-with-eight-named-ta-liaisons)
+
+2026-10-26[CMS puts Florida at $193.7 million to 45 organizations in press release](https://www.ruralhealthtransformation.life/p/virginias-thomas-jefferson-planning#%C2%A7cms-puts-florida-at-193-7-million-to-45-organizations-in-press-release)
 
 2026-10-16[Florida posts its Year 1 Annual Report: $10.2 million obligated by July 31, against $188.2 million in intents to award](https://www.ruralhealthtransformation.life/p/rhode-islands-health-center-association#%C2%A7florida-posts-its-year-1-annual-report-10-2-million-obligated-by-july-31-against-188-2-million-in-intents-to-award)
 
@@ -143,7 +145,7 @@ Chronology of official activity compiled from automated monitoring of state sour
 [Methodology & sources →](/work/rht/states/methodology)
 [Newsletter analysis →](https://www.ruralhealthtransformation.life/)
 
-Independent reference profile compiled and maintained by **Civic Operator LLC** from primary sources (CMS, Florida .gov program and procurement pages, the Governor's newsroom) and the Rural Health Transformation Grant Tracker. Official-source data and dispatch links refresh nightly; profiles are regenerated weekly from the latest reporting and changes reviewed before publication. Last reviewed 2026-12-25. · [Methodology & sources](/work/rht/states/methodology) · [All states](/work/rht/states)
+Independent reference profile compiled and maintained by **Civic Operator LLC** from primary sources (CMS, Florida .gov program and procurement pages, the Governor's newsroom) and the Rural Health Transformation Grant Tracker. Official-source data and dispatch links refresh nightly; profiles are regenerated weekly from the latest reporting and changes reviewed before publication. Last reviewed 2026-12-26. · [Methodology & sources](/work/rht/states/methodology) · [All states](/work/rht/states)
 
 ---
 Source: https://www.civicoperator.com/work/rht/states/florida/

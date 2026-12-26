@@ -50,7 +50,7 @@ Federal award data
 
 Tracker dispatches
 
-6 dated briefs
+9 dated briefs
 
 ## What Delaware committed to measure
 
@@ -105,7 +105,7 @@ Eligibility runs on two tracks. **Direct-to-state contracts** go out as competit
 
 Track and respond to opportunities on the [Delaware bids portal](https://bids.delaware.gov) and follow the [RHTP hub](https://dhss.delaware.gov/dph/rural-health-transformation-program/).
 
-## Activity log · 6 dated briefs
+## Activity log · 9 dated briefs
 
 Chronology of official activity compiled from automated monitoring of state sources, with personal review and verification. Links to primary documents and related [Tracker analysis](https://www.ruralhealthtransformation.life/).
 
@@ -114,6 +114,12 @@ Chronology of official activity compiled from automated monitoring of state sour
 2026-10-20[Delaware puts more than $1 million into two first-year medical student awards and an expected 61 GME housing and relocation awards](https://www.ruralhealthtransformation.life/p/california-opens-the-uci-calrht-tnt#%C2%A7delaware-puts-more-than-1-million-into-two-first-year-medical-student-awards-and-an-expected-61-gme-housing-and-relocation-awards)
 
 2026-09-25[Delaware awards $22.69 million to its three FQHCs](https://www.ruralhealthtransformation.life/p/arkansas-awards-5468506884-in-year#%C2%A7delaware-awards-22-69-million-to-its-three-fqhcs)
+
+2026-06-23[Legislation Watch: CA and DE](https://www.ruralhealthtransformation.life/p/west-virginia-opens-worksite-clinic#%C2%A7legislation-watch-ca-and-de)
+
+2026-06-23[Deep Dive: Delaware](https://www.ruralhealthtransformation.life/p/west-virginia-opens-worksite-clinic#%C2%A7deep-dive-delaware)
+
+2026-06-20[Legislation Watch: Delaware legislates two RHT programs](https://www.ruralhealthtransformation.life/p/utah-reopens-rise-22-vemont-is-back#%C2%A7legislation-watch-delaware-legislates-two-rht-programs)
 
 2026-05-15[Delaware moves diabetes pilot RFP forward with enabling legislation](https://www.ruralhealthtransformation.life/p/wv-posts-16m-match-rfp-for-upskilling#%C2%A7delaware-moves-diabetes-pilot-rfp-forward-with-enabling-legislation)
 
@@ -131,7 +137,7 @@ Chronology of official activity compiled from automated monitoring of state sour
 [Methodology & sources →](/work/rht/states/methodology)
 [Newsletter analysis →](https://www.ruralhealthtransformation.life/)
 
-Independent reference profile compiled and maintained by **Civic Operator LLC** from primary sources (CMS, Delaware .gov program and procurement pages, the Governor's newsroom) and the Rural Health Transformation Grant Tracker. Official-source data and dispatch links refresh nightly; profiles are regenerated weekly from the latest reporting and changes reviewed before publication. Last reviewed 2026-12-25. · [Methodology & sources](/work/rht/states/methodology) · [All states](/work/rht/states)
+Independent reference profile compiled and maintained by **Civic Operator LLC** from primary sources (CMS, Delaware .gov program and procurement pages, the Governor's newsroom) and the Rural Health Transformation Grant Tracker. Official-source data and dispatch links refresh nightly; profiles are regenerated weekly from the latest reporting and changes reviewed before publication. Last reviewed 2026-12-26. · [Methodology & sources](/work/rht/states/methodology) · [All states](/work/rht/states)
 
 ---
 Source: https://www.civicoperator.com/work/rht/states/delaware/

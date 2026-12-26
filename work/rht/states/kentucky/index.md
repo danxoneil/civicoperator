@@ -50,7 +50,7 @@ Federal award data
 
 Tracker dispatches
 
-16 dated briefs
+18 dated briefs
 
 ## What Kentucky committed to measure
 
@@ -100,7 +100,7 @@ Track open opportunities on the [Request for Applications page](https://ruralhea
 
 [Kentucky RHTP funding opportunities →](https://ruralhealthplan.ky.gov/Pages/Request_For_Applications.aspx)
 
-## Activity log · 16 dated briefs
+## Activity log · 18 dated briefs
 
 Chronology of official activity compiled from automated monitoring of state sources, with personal review and verification. Links to primary documents and related [Tracker analysis](https://www.ruralhealthtransformation.life/).
 
@@ -132,9 +132,13 @@ Chronology of official activity compiled from automated monitoring of state sour
 
 2026-05-05[Kentucky publishes RHT $10M Opportunity to Establish or Expand Accredited Dental Hygiene Programs RFA](https://www.ruralhealthtransformation.life/p/montana-advisory-and-rfi-michigans#%C2%A7kentucky-publishes-rht-10m-opportunity-to-establish-or-expand-accredited-dental-hygiene-programs-rfa)
 
+2026-04-24[Legislation Watch: Kentucky and Missouri move forward](https://www.ruralhealthtransformation.life/p/pennsylvania-pushes-a-25m-time-sensitive#%C2%A7legislation-watch-kentucky-and-missouri-move-forward)
+
 2026-03-20[Kentucky adds to nav and refers to their approved plan](https://www.ruralhealthtransformation.life/p/california-faq-kentucky-plan-approval#%C2%A7kentucky-adds-to-nav-and-refers-to-their-approved-plan)
 
 2026-02-24[Kentucky added award details](https://www.ruralhealthtransformation.life/p/florida-webinar-on-youtube-new-details#%C2%A7kentucky-added-award-details)
+
+2026-02-21[Iowa awards, Illinois narrative, and Kentucky program details](https://www.ruralhealthtransformation.life/p/iowa-award-illinois-narrative-and#%C2%A7kentucky)
 
 ## Related
 
@@ -146,7 +150,7 @@ Chronology of official activity compiled from automated monitoring of state sour
 [Methodology & sources →](/work/rht/states/methodology)
 [Newsletter analysis →](https://www.ruralhealthtransformation.life/)
 
-Independent reference profile compiled and maintained by **Civic Operator LLC** from primary sources (CMS, Kentucky .gov program and procurement pages, the Governor's newsroom) and the Rural Health Transformation Grant Tracker. Official-source data and dispatch links refresh nightly; profiles are regenerated weekly from the latest reporting and changes reviewed before publication. Last reviewed 2026-12-25. · [Methodology & sources](/work/rht/states/methodology) · [All states](/work/rht/states)
+Independent reference profile compiled and maintained by **Civic Operator LLC** from primary sources (CMS, Kentucky .gov program and procurement pages, the Governor's newsroom) and the Rural Health Transformation Grant Tracker. Official-source data and dispatch links refresh nightly; profiles are regenerated weekly from the latest reporting and changes reviewed before publication. Last reviewed 2026-12-26. · [Methodology & sources](/work/rht/states/methodology) · [All states](/work/rht/states)
 
 ---
 Source: https://www.civicoperator.com/work/rht/states/kentucky/

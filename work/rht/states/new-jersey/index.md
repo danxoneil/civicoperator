@@ -56,7 +56,7 @@ Federal award data
 
 Tracker dispatches
 
-3 dated briefs
+6 dated briefs
 
 ## Questions & answers
 
@@ -98,7 +98,7 @@ Track open opportunities on the state's grant directory and the program hub.
 
 [NJ DOH Grant Programs Directory →](https://healthapps.nj.gov/noticeofgrant/noticegrants.aspx)
 
-## Activity log · 3 dated briefs
+## Activity log · 6 dated briefs
 
 Chronology of official activity compiled from automated monitoring of state sources, with personal review and verification. Links to primary documents and related [Tracker analysis](https://www.ruralhealthtransformation.life/).
 
@@ -106,7 +106,13 @@ Chronology of official activity compiled from automated monitoring of state sour
 
 2026-08-01[New Jersey awards $83M across 103 rural health projects](https://www.ruralhealthtransformation.life/p/new-jersey-awards-83m-across-103#%C2%A7new-jersey-awards-83m-across-103-rural-health-projects)
 
+2026-07-03[Legislation Watch: Appropriate New Jersey Appropriation](https://www.ruralhealthtransformation.life/p/new-york-extends-rchi-deadline-and#%C2%A7legislation-watch-appropriate-new-jersey-appropriation)
+
+2026-07-01[Legislation Watch: MO, NJ, CA](https://www.ruralhealthtransformation.life/p/wyoming-published-their-rht-application#%C2%A7legislation-watch-mo-nj-ca)
+
 2026-04-10[New Jersey publishes RFA for Doula Integration in Rural New Jersey](https://www.ruralhealthtransformation.life/p/nebraska-workforce-incentive-program#%C2%A7new-jersey-publishes-rfa-for-doula-integration-in-rural-new-jersey)
+
+2026-02-21[New Jersey posts RFA, and Utah and Wyoming advance implementation](https://www.ruralhealthtransformation.life/p/new-jersey-posts-rfa-and-utah-and#%C2%A7new-jersey)
 
 ## Related
 
@@ -118,7 +124,7 @@ Chronology of official activity compiled from automated monitoring of state sour
 [Methodology & sources →](/work/rht/states/methodology)
 [Newsletter analysis →](https://www.ruralhealthtransformation.life/)
 
-Independent reference profile compiled and maintained by **Civic Operator LLC** from primary sources (CMS, New Jersey .gov program and procurement pages, the Governor's newsroom) and the Rural Health Transformation Grant Tracker. Official-source data and dispatch links refresh nightly; profiles are regenerated weekly from the latest reporting and changes reviewed before publication. Last reviewed 2026-12-25. · [Methodology & sources](/work/rht/states/methodology) · [All states](/work/rht/states)
+Independent reference profile compiled and maintained by **Civic Operator LLC** from primary sources (CMS, New Jersey .gov program and procurement pages, the Governor's newsroom) and the Rural Health Transformation Grant Tracker. Official-source data and dispatch links refresh nightly; profiles are regenerated weekly from the latest reporting and changes reviewed before publication. Last reviewed 2026-12-26. · [Methodology & sources](/work/rht/states/methodology) · [All states](/work/rht/states)
 
 ---
 Source: https://www.civicoperator.com/work/rht/states/new-jersey/

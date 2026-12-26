@@ -56,7 +56,7 @@ Federal award data
 
 Tracker dispatches
 
-28 dated briefs
+32 dated briefs
 
 ## What Missouri committed to measure
 
@@ -114,7 +114,7 @@ Eligibility runs on two tracks. **Direct-to-state contracts** can go out as comp
 
 Missouri does not run a single central RFP portal; watch the [ToRCH Care hub](https://mydss.mo.gov/mhd/rural-health) and DSS announcements, and direct questions to [ruralhealth@health.mo.gov](mailto:ruralhealth@health.mo.gov).
 
-## Activity log · 28 dated briefs
+## Activity log · 32 dated briefs
 
 Chronology of official activity compiled from automated monitoring of state sources, with personal review and verification. Links to primary documents and related [Tracker analysis](https://www.ruralhealthtransformation.life/).
 
@@ -172,6 +172,14 @@ Chronology of official activity compiled from automated monitoring of state sour
 
 2026-07-17[Missouri publishes Digital Backbone slides and roadshow updates](https://www.ruralhealthtransformation.life/p/montana-launches-4m-in-rural-ems#%C2%A7missouri-publishes-digital-backbone-slides-and-roadshow-updates)
 
+2026-07-01[Legislation Watch: MO, NJ, CA](https://www.ruralhealthtransformation.life/p/wyoming-published-their-rht-application#%C2%A7legislation-watch-mo-nj-ca)
+
+2026-05-29[Legislation Watch: MO, NY, CA](https://www.ruralhealthtransformation.life/p/west-virginia-rfp-1-webinar-today#%C2%A7legislation-watch-mo-ny-ca)
+
+2026-04-29[Legislation Watch in MI and MO](https://www.ruralhealthtransformation.life/p/details-on-californias-2336m-rht#%C2%A7legislation-watch-in-mi-and-mo)
+
+2026-04-24[Legislation Watch: Kentucky and Missouri move forward](https://www.ruralhealthtransformation.life/p/pennsylvania-pushes-a-25m-time-sensitive#%C2%A7legislation-watch-kentucky-and-missouri-move-forward)
+
 2026-03-25[Missouri appoints Joseph Miller head of RHT](https://www.ruralhealthtransformation.life/p/alaska-preliminary-loi-summary-colorado#%C2%A7missouri-appoints-joseph-miller-head-of-rht)
 
 ## Related
@@ -184,7 +192,7 @@ Chronology of official activity compiled from automated monitoring of state sour
 [Methodology & sources →](/work/rht/states/methodology)
 [Newsletter analysis →](https://www.ruralhealthtransformation.life/)
 
-Independent reference profile compiled and maintained by **Civic Operator LLC** from primary sources (CMS, Missouri .gov program and procurement pages, the Governor's newsroom) and the Rural Health Transformation Grant Tracker. Official-source data and dispatch links refresh nightly; profiles are regenerated weekly from the latest reporting and changes reviewed before publication. Last reviewed 2026-12-25. · [Methodology & sources](/work/rht/states/methodology) · [All states](/work/rht/states)
+Independent reference profile compiled and maintained by **Civic Operator LLC** from primary sources (CMS, Missouri .gov program and procurement pages, the Governor's newsroom) and the Rural Health Transformation Grant Tracker. Official-source data and dispatch links refresh nightly; profiles are regenerated weekly from the latest reporting and changes reviewed before publication. Last reviewed 2026-12-26. · [Methodology & sources](/work/rht/states/methodology) · [All states](/work/rht/states)
 
 ---
 Source: https://www.civicoperator.com/work/rht/states/missouri/

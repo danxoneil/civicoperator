@@ -54,7 +54,7 @@ Federal award data
 
 Tracker dispatches
 
-32 dated briefs
+33 dated briefs
 
 ## Questions & answers
 
@@ -102,7 +102,7 @@ Track opportunities on the [NC RHTP Grant Opportunities](https://www.ncdhhs.gov/
 
 [Sign up for the NC RHTP newsletter →](https://ncdhhs.us4.list-manage.com/subscribe?u=58ec19aaea4630b1baad0e5e4&id=10ae728a96)
 
-## Activity log · 32 dated briefs
+## Activity log · 33 dated briefs
 
 Chronology of official activity compiled from automated monitoring of state sources, with personal review and verification. Links to primary documents and related [Tracker analysis](https://www.ruralhealthtransformation.life/).
 
@@ -148,6 +148,8 @@ Chronology of official activity compiled from automated monitoring of state sour
 
 2026-07-10[North Carolina publishes Minority Diabetes Prevention Program Funding Opportunity](https://www.ruralhealthtransformation.life/p/michigan-opens-342m-in-rural-workforce#%C2%A7north-carolina-publishes-minority-diabetes-prevention-program-funding-opportunity)
 
+2026-07-09[Legislation Watch: NC, MI](https://www.ruralhealthtransformation.life/p/new-mexico-and-west-virginia-add#%C2%A7legislation-watch-nc-mi)
+
 2026-07-07[North Carolina adds $105 and 10 days to North Carolina Minority Diabetes Prevention Program (NC MDPP) RFA](https://www.ruralhealthtransformation.life/p/west-virginia-posts-health-to-prosperity#%C2%A7north-carolina-adds-105-and-10-days-to-north-carolina-minority-diabetes-prevention-program-nc-mdpp-rfa)
 
 2026-06-26[North Carolina: analysis of Wednesday June 24 webinar](https://www.ruralhealthtransformation.life/p/new-rural-clinical-rotations-expansion#%C2%A7north-carolina-analysis-of-wednesday-june-24-webinar)
@@ -180,7 +182,7 @@ Chronology of official activity compiled from automated monitoring of state sour
 [Methodology & sources →](/work/rht/states/methodology)
 [Newsletter analysis →](https://www.ruralhealthtransformation.life/)
 
-Independent reference profile compiled and maintained by **Civic Operator LLC** from primary sources (CMS, North Carolina .gov program and procurement pages, the Governor's newsroom) and the Rural Health Transformation Grant Tracker. Official-source data and dispatch links refresh nightly; profiles are regenerated weekly from the latest reporting and changes reviewed before publication. Last reviewed 2026-12-25. · [Methodology & sources](/work/rht/states/methodology) · [All states](/work/rht/states)
+Independent reference profile compiled and maintained by **Civic Operator LLC** from primary sources (CMS, North Carolina .gov program and procurement pages, the Governor's newsroom) and the Rural Health Transformation Grant Tracker. Official-source data and dispatch links refresh nightly; profiles are regenerated weekly from the latest reporting and changes reviewed before publication. Last reviewed 2026-12-26. · [Methodology & sources](/work/rht/states/methodology) · [All states](/work/rht/states)
 
 ---
 Source: https://www.civicoperator.com/work/rht/states/north-carolina/

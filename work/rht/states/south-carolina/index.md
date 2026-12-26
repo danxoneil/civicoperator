@@ -58,7 +58,7 @@ Federal award data
 
 Tracker dispatches
 
-12 dated briefs
+13 dated briefs
 
 ## What South Carolina committed to measure
 
@@ -110,7 +110,7 @@ Eligibility runs on two tracks. **Direct-to-state contracts** go out as competit
 
 Track opportunities on the [SCDHHS grants portal](https://scdhhs.gov/resources/grants) and the [RHT hub](https://scorh.net/rural-health-transformation-fund/), subscribe to [Office of Rural Health updates](https://public.govdelivery.com/accounts/ORHA/subscriber/new?topic_id=ORHA_209), and direct questions to [grants@scdhhs.gov](mailto:grants@scdhhs.gov).
 
-## Activity log · 12 dated briefs
+## Activity log · 13 dated briefs
 
 Chronology of official activity compiled from automated monitoring of state sources, with personal review and verification. Links to primary documents and related [Tracker analysis](https://www.ruralhealthtransformation.life/).
 
@@ -130,6 +130,8 @@ Chronology of official activity compiled from automated monitoring of state sour
 
 2026-05-01[South Carolina’s Subrecipient Approach](https://www.ruralhealthtransformation.life/p/4-new-rfps-in-north-dakota-south#%C2%A7south-carolina-s-subrecipient-approach)
 
+2026-05-01[Application details, scoring rubric, and compliance rules for pending South Carolina RFPs](https://www.ruralhealthtransformation.life/p/4-new-rfps-in-north-dakota-south#%C2%A7application-details-scoring-rubric-and-compliance-rules-for-pending-south-carolina-rfps)
+
 2026-04-18[South Carolina adds RHT Funding Forecast](https://www.ruralhealthtransformation.life/p/indiana-prohibits-sub-recipients#%C2%A7south-carolina-adds-rht-funding-forecast)
 
 2026-04-14[South Carolina publishes Updated Budget Narrative](https://www.ruralhealthtransformation.life/p/south-carolina-publishes-updated#%C2%A7south-carolina-publishes-updated-budget-narrative)
@@ -148,7 +150,7 @@ Chronology of official activity compiled from automated monitoring of state sour
 [Methodology & sources →](/work/rht/states/methodology)
 [Newsletter analysis →](https://www.ruralhealthtransformation.life/)
 
-Independent reference profile compiled and maintained by **Civic Operator LLC** from primary sources (CMS, South Carolina .gov program and procurement pages, the Governor's newsroom) and the Rural Health Transformation Grant Tracker. Official-source data and dispatch links refresh nightly; profiles are regenerated weekly from the latest reporting and changes reviewed before publication. Last reviewed 2026-12-25. · [Methodology & sources](/work/rht/states/methodology) · [All states](/work/rht/states)
+Independent reference profile compiled and maintained by **Civic Operator LLC** from primary sources (CMS, South Carolina .gov program and procurement pages, the Governor's newsroom) and the Rural Health Transformation Grant Tracker. Official-source data and dispatch links refresh nightly; profiles are regenerated weekly from the latest reporting and changes reviewed before publication. Last reviewed 2026-12-26. · [Methodology & sources](/work/rht/states/methodology) · [All states](/work/rht/states)
 
 ---
 Source: https://www.civicoperator.com/work/rht/states/south-carolina/

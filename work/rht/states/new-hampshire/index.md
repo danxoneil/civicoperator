@@ -54,7 +54,7 @@ Federal award data
 
 Tracker dispatches
 
-26 dated briefs
+28 dated briefs
 
 ## What New Hampshire committed to measure
 
@@ -104,7 +104,7 @@ Eligibility runs on two tracks. **Direct-to-state contracts** go out as competit
 
 Watch the [GO-NORTH contracts & awards](https://www.gonorth.nh.gov/contracts-awards) and [apply-for-funds](https://www.gonorth.nh.gov/apply-funds) pages, and track the [DHHS RHTP hub](https://www.dhhs.nh.gov/programs-services/medicaid/rural-health-transformation-program).
 
-## Activity log · 26 dated briefs
+## Activity log · 28 dated briefs
 
 Chronology of official activity compiled from automated monitoring of state sources, with personal review and verification. Links to primary documents and related [Tracker analysis](https://www.ruralhealthtransformation.life/).
 
@@ -154,6 +154,10 @@ Chronology of official activity compiled from automated monitoring of state sour
 
 2026-06-27[New Hampshire publishes Augmented and Virtual Reality (AR/VR) Hardware, Software & Training RFP](https://www.ruralhealthtransformation.life/p/utahs-webinar-from-yesterday-revealed#%C2%A7new-hampshire-publishes-augmented-and-virtual-reality-ar-vr-hardware-software-and-training-rfp)
 
+2026-06-12[In the news: MS and NH](https://www.ruralhealthtransformation.life/p/new-york-releases-76m-rural-community#%C2%A7in-the-news-ms-and-nh)
+
+2026-04-17[New Hampshire Deep Dive: Inside the $204M GO-NORTH Model](https://www.ruralhealthtransformation.life/p/new-hampshire-deep-dive-inside-the)
+
 2026-04-15[New Hampshire’s GO-NORTH program releases its first RFP: Evaluation Services for Rural Health Transformation Grant](https://www.ruralhealthtransformation.life/p/new-hampshire-issue-new-25m-evaluation#%C2%A7new-hampshire-s-go-north-program-releases-its-first-rfp-evaluation-services-for-rural-health-transformation-grant)
 
 2026-03-27[New Hampshire launches Governor’s Office of New Opportunities & Rural Transformational Health](https://www.ruralhealthtransformation.life/p/minnesota-rfp-new-hampshire-go-north#%C2%A7new-hampshire-launches-governor-s-office-of-new-opportunities-and-rural-transformational-health)
@@ -170,7 +174,7 @@ Chronology of official activity compiled from automated monitoring of state sour
 [Methodology & sources →](/work/rht/states/methodology)
 [Newsletter analysis →](https://www.ruralhealthtransformation.life/)
 
-Independent reference profile compiled and maintained by **Civic Operator LLC** from primary sources (CMS, New Hampshire .gov program and procurement pages, the Governor's newsroom) and the Rural Health Transformation Grant Tracker. Official-source data and dispatch links refresh nightly; profiles are regenerated weekly from the latest reporting and changes reviewed before publication. Last reviewed 2026-12-25. · [Methodology & sources](/work/rht/states/methodology) · [All states](/work/rht/states)
+Independent reference profile compiled and maintained by **Civic Operator LLC** from primary sources (CMS, New Hampshire .gov program and procurement pages, the Governor's newsroom) and the Rural Health Transformation Grant Tracker. Official-source data and dispatch links refresh nightly; profiles are regenerated weekly from the latest reporting and changes reviewed before publication. Last reviewed 2026-12-26. · [Methodology & sources](/work/rht/states/methodology) · [All states](/work/rht/states)
 
 ---
 Source: https://www.civicoperator.com/work/rht/states/new-hampshire/

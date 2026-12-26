@@ -58,7 +58,7 @@ Federal award data
 
 Tracker dispatches
 
-16 dated briefs
+18 dated briefs
 
 ## What Alabama committed to measure
 
@@ -112,7 +112,7 @@ Eligibility runs on two tracks. **Direct-to-state contracts** are awarded compet
 
 [ARHTP hub →](https://alabamarhtp.com/) [ADECA Funding Opportunities →](https://adeca.alabama.gov/about/funding-opportunities/)
 
-## Activity log · 16 dated briefs
+## Activity log · 18 dated briefs
 
 Chronology of official activity compiled from automated monitoring of state sources, with personal review and verification. Links to primary documents and related [Tracker analysis](https://www.ruralhealthtransformation.life/).
 
@@ -148,6 +148,10 @@ Chronology of official activity compiled from automated monitoring of state sour
 
 2026-05-08[Alabama gets CMS approval and posts a launch timeline](https://www.ruralhealthtransformation.life/p/alabama-gets-cms-approval-and-posts#%C2%A7alabama-gets-cms-approval-and-posts-a-launch-timeline)
 
+2026-04-10[Alabama delivers on RHT](https://www.ruralhealthtransformation.life/p/nebraska-workforce-incentive-program#%C2%A7alabama-delivers-on-rht)
+
+2026-04-08[Wisconsin sets Advisory Committee, Vermont RFP, Colorado Advisory meeting, Big Legislative Moves in Alabama and Iowa](https://www.ruralhealthtransformation.life/p/wisconsin-sets-advisory-committee)
+
 ## Related
 
 [← All 50 state profiles](/work/rht/states/)
@@ -158,7 +162,7 @@ Chronology of official activity compiled from automated monitoring of state sour
 [Methodology & sources →](/work/rht/states/methodology)
 [Newsletter analysis →](https://www.ruralhealthtransformation.life/)
 
-Independent reference profile compiled and maintained by **Civic Operator LLC** from primary sources (CMS, Alabama .gov program and procurement pages, the Governor's newsroom) and the Rural Health Transformation Grant Tracker. Official-source data and dispatch links refresh nightly; profiles are regenerated weekly from the latest reporting and changes reviewed before publication. Last reviewed 2026-12-25. · [Methodology & sources](/work/rht/states/methodology) · [All states](/work/rht/states)
+Independent reference profile compiled and maintained by **Civic Operator LLC** from primary sources (CMS, Alabama .gov program and procurement pages, the Governor's newsroom) and the Rural Health Transformation Grant Tracker. Official-source data and dispatch links refresh nightly; profiles are regenerated weekly from the latest reporting and changes reviewed before publication. Last reviewed 2026-12-26. · [Methodology & sources](/work/rht/states/methodology) · [All states](/work/rht/states)
 
 ---
 Source: https://www.civicoperator.com/work/rht/states/alabama/

@@ -54,7 +54,7 @@ Federal award data
 
 Tracker dispatches
 
-19 dated briefs
+24 dated briefs
 
 ## What Iowa committed to measure
 
@@ -109,7 +109,7 @@ Track opportunities on the [Iowa HHS funding-opportunities portal](https://hhs.i
 
 [Healthy Hometowns — Iowa RHTP →](https://hhs.iowa.gov/initiatives/healthy-hometowns-iowas-rural-health-transformation-plan)
 
-## Activity log · 19 dated briefs
+## Activity log · 24 dated briefs
 
 Chronology of official activity compiled from automated monitoring of state sources, with personal review and verification. Links to primary documents and related [Tracker analysis](https://www.ruralhealthtransformation.life/).
 
@@ -118,6 +118,8 @@ Chronology of official activity compiled from automated monitoring of state sour
 2026-09-22[Iowa releases RFP # COMPADM26007 for Cardiovascular Health Hub Program, $33,361,333](https://www.ruralhealthtransformation.life/p/iowa-releases-cardiovascular-health#%C2%A7iowa-releases-rfp-compadm26007-for-cardiovascular-health-hub-program-33-361-333)
 
 2026-08-03[Iowa Deep Dive: The First State to Award Is Now the First to Force a Choice](https://www.ruralhealthtransformation.life/p/wyoming-closes-rfa-new-hampshire#%C2%A7iowa-deep-dive-the-first-state-to-award-is-now-the-first-to-force-a-choice)
+
+2026-08-03[What makes Iowa unusual: the mechanics with teeth](https://www.ruralhealthtransformation.life/p/wyoming-closes-rfa-new-hampshire#%C2%A7what-makes-iowa-unusual-the-mechanics-with-teeth)
 
 2026-07-16[Iowa Just Put $328M(?) out — first deadline (LOI) is August 10](https://www.ruralhealthtransformation.life/p/iowa-just-put-328m-out-first-deadline#%C2%A7iowa-just-put-328m-out-first-deadline-loi-is-august-10)
 
@@ -149,7 +151,15 @@ Chronology of official activity compiled from automated monitoring of state sour
 
 2026-04-15[Iowa publishes six new Notices of Intent to Release](https://www.ruralhealthtransformation.life/p/new-hampshire-issue-new-25m-evaluation#%C2%A7iowa-publishes-six-new-notices-of-intent-to-release)
 
+2026-04-08[Wisconsin sets Advisory Committee, Vermont RFP, Colorado Advisory meeting, Big Legislative Moves in Alabama and Iowa](https://www.ruralhealthtransformation.life/p/wisconsin-sets-advisory-committee)
+
+2026-04-07[Illinois and Tennessee add deep program details & RFP schedules + Legislation Watch IA & WV](https://www.ruralhealthtransformation.life/p/illinois-and-tennessee-add-deep-program)
+
+2026-04-01[Rhode Island details, Vermont mobile unit RFP, Teneessee info session today, Legislation Watch IA, AZ, & ID](https://www.ruralhealthtransformation.life/p/rhode-island-details-vermont-mobile)
+
 2026-03-02[Iowa posted workforce recruitment RFP on 2/27/2026](https://www.ruralhealthtransformation.life/p/kansas-complete-budget-details-nevada#%C2%A7iowa-posted-workforce-recruitment-rfp-on-2-27-2026)
+
+2026-02-21[Iowa awards, Illinois narrative, and Kentucky program details](https://www.ruralhealthtransformation.life/p/iowa-award-illinois-narrative-and#%C2%A7iowa)
 
 ## Related
 
@@ -161,7 +171,7 @@ Chronology of official activity compiled from automated monitoring of state sour
 [Methodology & sources →](/work/rht/states/methodology)
 [Newsletter analysis →](https://www.ruralhealthtransformation.life/)
 
-Independent reference profile compiled and maintained by **Civic Operator LLC** from primary sources (CMS, Iowa .gov program and procurement pages, the Governor's newsroom) and the Rural Health Transformation Grant Tracker. Official-source data and dispatch links refresh nightly; profiles are regenerated weekly from the latest reporting and changes reviewed before publication. Last reviewed 2026-12-25. · [Methodology & sources](/work/rht/states/methodology) · [All states](/work/rht/states)
+Independent reference profile compiled and maintained by **Civic Operator LLC** from primary sources (CMS, Iowa .gov program and procurement pages, the Governor's newsroom) and the Rural Health Transformation Grant Tracker. Official-source data and dispatch links refresh nightly; profiles are regenerated weekly from the latest reporting and changes reviewed before publication. Last reviewed 2026-12-26. · [Methodology & sources](/work/rht/states/methodology) · [All states](/work/rht/states)
 
 ---
 Source: https://www.civicoperator.com/work/rht/states/iowa/
