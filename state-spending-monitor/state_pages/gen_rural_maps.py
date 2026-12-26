@@ -39,7 +39,7 @@ SOURCE = {
  "Missouri":"https://mydss.mo.gov/media/pdf/rural-health-transformation-program-rhtp-hub-county-groupings-map",
  "Nebraska":"https://dhhs.ne.gov/Pages/RHTP-Health-Care-Advisory-Regions.aspx",
  "New Hampshire":"https://www.dhhs.nh.gov/document/rural-status-map-new-hampshire",
- "New Mexico":"https://www.hca.nm.gov/wp-content/uploads/RHT-Program_Regional-Map.png",
+ "New Mexico":"https://www.hca.nm.gov/sites/default/files/2026-12/RHT-Program_Regional-Map.png",
  "Ohio":"https://odh.ohio.gov/know-our-programs/rural-health-transformation-program/solicitation-reference-documents/odh-rht-rural-health-transformation-counties-of-focus-map",
  "Oregon":"https://www.ohsu.edu/media/881",
  "Utah":"https://ruralhealth.health.utah.gov/utah-state-profile/county-classifications-map/",

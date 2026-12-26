@@ -36,7 +36,7 @@ How each state defines rural for RHTP, with its rural share on a common federal 
 | [Nevada](/work/rht/states/nevada/) | Federal (HRSA) default | — | 71% | 12 of 17 counties | — |
 | [New Hampshire](/work/rht/states/new-hampshire/) | Own definition | — | 70% | 7 of 10 counties | [dhhs.nh.gov](https://www.dhhs.nh.gov/document/rural-status-map-new-hampshire) |
 | [New Jersey](/work/rht/states/new-jersey/) | County list | [View ↓](#map-new-jersey) | 0% | 0 of 21 counties | [nj.gov](https://www.nj.gov/health/fhs/primarycare/rural-health/DesignatedRuralAreasinNewJersey.pdf) |
-| [New Mexico](/work/rht/states/new-mexico/) | Own definition | — | 79% | 26 of 33 counties | [hca.nm.gov](https://www.hca.nm.gov/wp-content/uploads/RHT-Program_Regional-Map.png) |
+| [New Mexico](/work/rht/states/new-mexico/) | Own definition | — | 79% | 26 of 33 counties | [hca.nm.gov](https://www.hca.nm.gov/sites/default/files/2026-12/RHT-Program_Regional-Map.png) |
 | [New York](/work/rht/states/new-york/) | County list | — | 40% | 25 of 62 counties | [health.ny.gov](https://health.ny.gov/facilities/transforming_rural_healthcare/docs/project_narrative.pdf) |
 | [North Carolina](/work/rht/states/north-carolina/) | County list | — | 55% | 55 of 100 counties | [ncdhhs.gov](https://www.ncdhhs.gov/divisions/office-rural-health/rural-health-transformation-program/nc-rural-health-transformation-program-frequently-asked-questions) |
 | [North Dakota](/work/rht/states/north-dakota/) | Federal (HRSA) default | — | 85% | 45 of 53 counties | — |

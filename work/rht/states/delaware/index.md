@@ -83,7 +83,7 @@ Money is spread across 15 initiatives detailed in Delaware's Executive Budget Su
 - **Rural Community Health Hubs**, **School-Based Health Centers Expansion**, **Rural Library-Based Health Access**, and a **Food is Medicine Infrastructure Initiative**.
 - **Creation of a medical school** (rural med-school track).
 
-The full project-by-project breakdown and budgets are in Delaware's [RHTP Executive Budget Summary](https://dhss.delaware.gov/wp-content/uploads/sites/10/2026/02/Final-RHTP-Revised-Budget-1.30.26.pdf).
+The full project-by-project breakdown and budgets are in Delaware's [RHTP Executive Budget Summary](https://dhss.delaware.gov/wp-content/uploads/sites/12/2026/06/Final-RHTP-Revised-Budget-1.30.26.pdf).
 
 What has Delaware procured so far, and what's open right now?
 
