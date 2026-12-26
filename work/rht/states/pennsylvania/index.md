@@ -66,7 +66,7 @@ Pennsylvania's Year-1 allocation is **approximately $193.3 million**, its share 
 
 Which agency administers Pennsylvania's RHTP, and who leads it?
 
-The [Pennsylvania Department of Human Services (DHS)](https://www.pa.gov/agencies/dhs/programs-services/healthcare/rural-health/rural-health-transformation-plan) administers the program. Program contact is [klb520@psu.edu](mailto:klb520@psu.edu). DHS is standing up an **RHTP Advisory Council** of subject-matter experts and regional **Rural Care Collaboratives (RCCs)** as public planning bodies for the regions.
+The [Pennsylvania Department of Human Services (DHS)](https://www.pa.gov/agencies/dhs/programs-services/healthcare/rural-health) administers the program. Program contact is [klb520@psu.edu](mailto:klb520@psu.edu). DHS is standing up an **RHTP Advisory Council** of subject-matter experts and regional **Rural Care Collaboratives (RCCs)** as public planning bodies for the regions.
 
 What is Pennsylvania's rural health transformation plan trying to accomplish?
 
@@ -94,7 +94,7 @@ How can vendors, providers, or consultants engage with Pennsylvania's program?
 
 Eligibility runs on two tracks. **Direct-to-state contracts** would go out competitively with firms bidding as **prime contractors**, but much of Pennsylvania's early money instead flows as **capped program payments and subawards** to rural providers — hospitals, long-term care nursing facilities, home health agencies, behavioral health providers, community homes and ICFs, FQHCs, and EMS. Providers must be located in or serve HRSA-defined rural census tracts or rural county classes 4–8. For vendors and consultants, a key signal is on the record: DHS confirmed that RHTP dollars **can** pay a third-party consultant to guide an FQHC's CEHRT transition and P3N onboarding — explicitly allowable engagement as an implementation partner. Nominate for the Advisory Council/RCCs and subscribe for opportunity alerts.
 
-[PA RHTP hub →](https://www.pa.gov/agencies/dhs/programs-services/healthcare/rural-health/rural-health-transformation-plan) [Subscribe for updates →](https://maestro.pa.gov/list/subscribe.html?mContainer=870&mOwner=G1j1d&mListId=HL%231142)
+[PA RHTP hub →](https://www.pa.gov/agencies/dhs/programs-services/healthcare/rural-health) [Subscribe for updates →](https://maestro.pa.gov/list/subscribe.html?mContainer=870&mOwner=G1j1d&mListId=HL%231142)
 
 ## Activity log · 21 dated briefs
 

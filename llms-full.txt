@@ -49382,7 +49382,7 @@ Money is spread across 15 initiatives detailed in Delaware's Executive Budget Su
 - **Rural Community Health Hubs**, **School-Based Health Centers Expansion**, **Rural Library-Based Health Access**, and a **Food is Medicine Infrastructure Initiative**.
 - **Creation of a medical school** (rural med-school track).
 
-The full project-by-project breakdown and budgets are in Delaware's [RHTP Executive Budget Summary](https://dhss.delaware.gov/wp-content/uploads/sites/10/2026/02/Final-RHTP-Revised-Budget-1.30.26.pdf).
+The full project-by-project breakdown and budgets are in Delaware's [RHTP Executive Budget Summary](https://dhss.delaware.gov/wp-content/uploads/sites/12/2026/06/Final-RHTP-Revised-Budget-1.30.26.pdf).
 
 What has Delaware procured so far, and what's open right now?
 
@@ -49829,33 +49829,33 @@ Hawaii's award is **approximately $188.9 million** in Year-1 funding, its share 
 
 Which agency administers Hawaii's RHTP, and who leads it?
 
-Hawaii's program is administered by the **Hawaii Department of Health**, through its Office of Primary Care and Rural Health. Program contact is [doh.opcpdh@doh.hawaii.gov](mailto:doh.opcpdh@doh.hawaii.gov), and program information is published on the state's engagement hub.
+Hawaii's program is administered by the **Hawaii Department of Health**, through its Office of Primary Care and Rural Health. Program contact is [doh.opcpdh@doh.hawaii.gov](mailto:doh.opcpdh@doh.hawaii.gov), and program information is published on the state's RHTP hub.
 
-[Hawaii RHTP hub →](https://engage.hawaii.gov/rhtp/)
+[Hawaii RHTP hub →](https://rhtp.hawaii.gov/home)
 
 What is Hawaii's rural health transformation plan trying to accomplish?
 
 Based on the state's published focus areas, Hawaii's plan centers on **Native Hawaiian health hubs** and **tele-robotic surgery** — signaling an emphasis on culturally grounded rural care delivery and on extending specialty surgical capacity to remote and island communities. Fuller detail on the plan's priorities and initiatives is published on the state's RHTP hub.
 
-[Hawaii RHTP hub →](https://engage.hawaii.gov/rhtp/)
+[Hawaii RHTP hub →](https://rhtp.hawaii.gov/home)
 
 Where is the money going — which initiatives is Hawaii funding, and at what share?
 
 The focus areas on record for Hawaii are **Native Hawaiian health hubs** and **tele-robotic surgery**. The state has not yet published a detailed public initiative-by-initiative budget breakdown in the primary sources reviewed; the full allocation is set out in Hawaii's CMS-approved budget narrative, and specific spending categories will surface as the state posts them to its hub.
 
-[Hawaii RHTP hub →](https://engage.hawaii.gov/rhtp/)
+[Hawaii RHTP hub →](https://rhtp.hawaii.gov/home)
 
 What has Hawaii procured so far, and what's open right now?
 
-As of this writing, Hawaii has **not published a dedicated RHTP funding or RFP portal** in the primary sources reviewed, and no live solicitations are on record on record. Procurements, NOFOs, and awards will be tracked here as the state posts them; the state's engagement hub is the primary place to watch for the first opportunities.
+As of this writing, Hawaii has **not published a dedicated RHTP funding or RFP portal** in the primary sources reviewed, and no live solicitations are on record on record. Procurements, NOFOs, and awards will be tracked here as the state posts them; the state's RHTP hub is the primary place to watch for the first opportunities.
 
-[Hawaii RHTP hub →](https://engage.hawaii.gov/rhtp/)
+[Hawaii RHTP hub →](https://rhtp.hawaii.gov/home)
 
 What are the key upcoming dates and deadlines in Hawaii?
 
 There are no confirmed application windows, technical-assistance calls, or webinar dates for Hawaii on record yet. Key upcoming deadlines will surface first in the dated activity log as the state publishes them, and on the state's RHTP hub.
 
-[Hawaii RHTP hub →](https://engage.hawaii.gov/rhtp/)
+[Hawaii RHTP hub →](https://rhtp.hawaii.gov/home)
 
 What legislation or state action enables Hawaii's RHTP?
 
@@ -49863,9 +49863,9 @@ The Rural Health Transformation Program was created by **Section 71401 of the On
 
 How can vendors, providers, or consultants engage with Hawaii's program?
 
-Eligibility is expected to run on two tracks. **Direct-to-state contracts** go out as competitive RFPs, where firms bid as **prime contractors**. **Subgrants and subawards** flow to rural providers — hospitals, Rural Health Clinics, FQHCs, Native Hawaiian and Tribal health organizations, EMS agencies, and counties — and it is here that technology vendors and consultants most often engage as **subcontractors or implementation partners**. Until Hawaii posts its first solicitations, the best move is to monitor the state's engagement hub and reach the Department of Health's Office of Primary Care and Rural Health directly.
+Eligibility is expected to run on two tracks. **Direct-to-state contracts** go out as competitive RFPs, where firms bid as **prime contractors**. **Subgrants and subawards** flow to rural providers — hospitals, Rural Health Clinics, FQHCs, Native Hawaiian and Tribal health organizations, EMS agencies, and counties — and it is here that technology vendors and consultants most often engage as **subcontractors or implementation partners**. Until Hawaii posts its first solicitations, the best move is to monitor the state's RHTP hub and reach the Department of Health's Office of Primary Care and Rural Health directly.
 
-[Hawaii RHTP hub →](https://engage.hawaii.gov/rhtp/) [Email the program →](mailto:doh.opcpdh@doh.hawaii.gov)
+[Hawaii RHTP hub →](https://rhtp.hawaii.gov/home) [Email the program →](mailto:doh.opcpdh@doh.hawaii.gov)
 
 ## Activity log · 6 dated briefs
 
@@ -53402,13 +53402,13 @@ New Mexico was awarded **$211,484,741** for Federal Fiscal Year 2026 (FFY26) thr
 
 Which agency administers New Mexico's RHTP, and who leads it?
 
-The [New Mexico Health Care Authority (HCA)](https://www.hca.nm.gov/rural-health-transformation-program/) administers the program. HCA is running a deliberately lean internal team — hiring roughly 17 full-time staff plus a wave of program roles (Finance Director, Operations Manager, Data & Evaluation Manager, and initiative managers) — and leaning on outsourced vendors as the operational engines. Federal program inquiries route to [MAHARural@cms.hhs.gov](mailto:MAHARural@cms.hhs.gov).
+The [New Mexico Health Care Authority (HCA)](https://www.hca.nm.gov/rht) administers the program. HCA is running a deliberately lean internal team — hiring roughly 17 full-time staff plus a wave of program roles (Finance Director, Operations Manager, Data & Evaluation Manager, and initiative managers) — and leaning on outsourced vendors as the operational engines. Federal program inquiries route to [MAHARural@cms.hhs.gov](mailto:MAHARural@cms.hhs.gov).
 
 What is New Mexico's rural health transformation plan trying to accomplish?
 
 New Mexico is implementing five approved RHT initiatives focused on expanding access, strengthening rural health infrastructure, closing maternal-care deserts, and advancing health equity across rural, frontier and Tribal communities. A defining feature is durability: HCA is building a permanent **Center for Rural Health Sustainability & Innovation (CRHSI/RHSIC)** embedded in the agency and designed to outlive the five-year grant via a revenue-sharing model. New Mexico plans to push roughly 95% of its federal RHTP funding out the door through competitive procurements and direct subawards.
 
-[New Mexico RHTP hub →](https://www.hca.nm.gov/rural-health-transformation-program/)
+[New Mexico RHTP hub →](https://www.hca.nm.gov/rht)
 
 Where is the money going — which initiatives is New Mexico funding, and at what share?
 
@@ -53427,7 +53427,7 @@ What are the key upcoming dates and deadlines in New Mexico?
 
 Recent key dates: RHIF proposals due **July 27, 2026** (evaluation July 28–August 17, finalist selection ~August 14, best-and-final offers August 20, awards as soon as October 1, 2026); On-site Clinic proposals due **August 1, 2026**; Healthy Horizons applications due July 6 with contracts starting September 1. As those windows close, new deadlines and webinars surface in the dispatches below and on HCA's open-RFP portal.
 
-[NM HCA open RFPs →](https://www.hca.nm.gov/lookingforinformation/open-rfps/)
+[NM HCA open RFPs →](https://www.hca.nm.gov/partners-providers/contracts-procurements/request-proposals-rfp)
 
 What legislation or state action enables New Mexico's RHTP?
 
@@ -53437,7 +53437,7 @@ How can vendors, providers, or consultants engage with New Mexico's program?
 
 Eligibility runs on two tracks. **Direct-to-state contracts** go out as competitive RFPs where firms bid as **prime contractors** — the ASO, CRHSI and On-site Clinic procurements are examples (note Guidehouse, which wrote New Mexico's CMS application, is not precluded from bidding on implementation work). **Subgrants and subawards** flow to rural providers, Tribal entities, local public health, community-based organizations, local governments and academic institutions — and RHIF explicitly welcomes vendors, technology partners and equipment suppliers that can show a direct implementation role. This is where consultants most often engage as **subcontractors or implementation partners**.
 
-Track the [HCA open-RFP portal](https://www.hca.nm.gov/lookingforinformation/open-rfps/), join the [RHTP updates and distribution list](https://forms.monday.com/forms/8e030d1aba2d00bf39f496544cea29ae?r=use1), and watch the [program hub](https://www.hca.nm.gov/rural-health-transformation-program/).
+Track the [HCA open-RFP portal](https://www.hca.nm.gov/partners-providers/contracts-procurements/request-proposals-rfp), join the [RHTP updates and distribution list](https://forms.monday.com/forms/8e030d1aba2d00bf39f496544cea29ae?r=use1), and watch the [program hub](https://www.hca.nm.gov/rht).
 
 ## Activity log · 34 dated briefs
 
@@ -54833,7 +54833,7 @@ Pennsylvania's Year-1 allocation is **approximately $193.3 million**, its share 
 
 Which agency administers Pennsylvania's RHTP, and who leads it?
 
-The [Pennsylvania Department of Human Services (DHS)](https://www.pa.gov/agencies/dhs/programs-services/healthcare/rural-health/rural-health-transformation-plan) administers the program. Program contact is [klb520@psu.edu](mailto:klb520@psu.edu). DHS is standing up an **RHTP Advisory Council** of subject-matter experts and regional **Rural Care Collaboratives (RCCs)** as public planning bodies for the regions.
+The [Pennsylvania Department of Human Services (DHS)](https://www.pa.gov/agencies/dhs/programs-services/healthcare/rural-health) administers the program. Program contact is [klb520@psu.edu](mailto:klb520@psu.edu). DHS is standing up an **RHTP Advisory Council** of subject-matter experts and regional **Rural Care Collaboratives (RCCs)** as public planning bodies for the regions.
 
 What is Pennsylvania's rural health transformation plan trying to accomplish?
 
@@ -54861,7 +54861,7 @@ How can vendors, providers, or consultants engage with Pennsylvania's program?
 
 Eligibility runs on two tracks. **Direct-to-state contracts** would go out competitively with firms bidding as **prime contractors**, but much of Pennsylvania's early money instead flows as **capped program payments and subawards** to rural providers — hospitals, long-term care nursing facilities, home health agencies, behavioral health providers, community homes and ICFs, FQHCs, and EMS. Providers must be located in or serve HRSA-defined rural census tracts or rural county classes 4–8. For vendors and consultants, a key signal is on the record: DHS confirmed that RHTP dollars **can** pay a third-party consultant to guide an FQHC's CEHRT transition and P3N onboarding — explicitly allowable engagement as an implementation partner. Nominate for the Advisory Council/RCCs and subscribe for opportunity alerts.
 
-[PA RHTP hub →](https://www.pa.gov/agencies/dhs/programs-services/healthcare/rural-health/rural-health-transformation-plan) [Subscribe for updates →](https://maestro.pa.gov/list/subscribe.html?mContainer=870&mOwner=G1j1d&mListId=HL%231142)
+[PA RHTP hub →](https://www.pa.gov/agencies/dhs/programs-services/healthcare/rural-health) [Subscribe for updates →](https://maestro.pa.gov/list/subscribe.html?mContainer=870&mOwner=G1j1d&mListId=HL%231142)
 
 ## Activity log · 21 dated briefs
 
@@ -55162,7 +55162,7 @@ How each state defines rural for RHTP, with its rural share on a common federal 
 | [Nevada](/work/rht/states/nevada/) | Federal (HRSA) default | — | 71% | 12 of 17 counties | — |
 | [New Hampshire](/work/rht/states/new-hampshire/) | Own definition | — | 70% | 7 of 10 counties | [dhhs.nh.gov](https://www.dhhs.nh.gov/document/rural-status-map-new-hampshire) |
 | [New Jersey](/work/rht/states/new-jersey/) | County list | [View ↓](#map-new-jersey) | 0% | 0 of 21 counties | [nj.gov](https://www.nj.gov/health/fhs/primarycare/rural-health/DesignatedRuralAreasinNewJersey.pdf) |
-| [New Mexico](/work/rht/states/new-mexico/) | Own definition | — | 79% | 26 of 33 counties | [hca.nm.gov](https://www.hca.nm.gov/wp-content/uploads/RHT-Program_Regional-Map.png) |
+| [New Mexico](/work/rht/states/new-mexico/) | Own definition | — | 79% | 26 of 33 counties | [hca.nm.gov](https://www.hca.nm.gov/sites/default/files/2026-12/RHT-Program_Regional-Map.png) |
 | [New York](/work/rht/states/new-york/) | County list | — | 40% | 25 of 62 counties | [health.ny.gov](https://health.ny.gov/facilities/transforming_rural_healthcare/docs/project_narrative.pdf) |
 | [North Carolina](/work/rht/states/north-carolina/) | County list | — | 55% | 55 of 100 counties | [ncdhhs.gov](https://www.ncdhhs.gov/divisions/office-rural-health/rural-health-transformation-program/nc-rural-health-transformation-program-frequently-asked-questions) |
 | [North Dakota](/work/rht/states/north-dakota/) | Federal (HRSA) default | — | 85% | 45 of 53 counties | — |

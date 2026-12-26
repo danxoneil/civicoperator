@@ -64,33 +64,33 @@ Hawaii's award is **approximately $188.9 million** in Year-1 funding, its share 
 
 Which agency administers Hawaii's RHTP, and who leads it?
 
-Hawaii's program is administered by the **Hawaii Department of Health**, through its Office of Primary Care and Rural Health. Program contact is [doh.opcpdh@doh.hawaii.gov](mailto:doh.opcpdh@doh.hawaii.gov), and program information is published on the state's engagement hub.
+Hawaii's program is administered by the **Hawaii Department of Health**, through its Office of Primary Care and Rural Health. Program contact is [doh.opcpdh@doh.hawaii.gov](mailto:doh.opcpdh@doh.hawaii.gov), and program information is published on the state's RHTP hub.
 
-[Hawaii RHTP hub →](https://engage.hawaii.gov/rhtp/)
+[Hawaii RHTP hub →](https://rhtp.hawaii.gov/home)
 
 What is Hawaii's rural health transformation plan trying to accomplish?
 
 Based on the state's published focus areas, Hawaii's plan centers on **Native Hawaiian health hubs** and **tele-robotic surgery** — signaling an emphasis on culturally grounded rural care delivery and on extending specialty surgical capacity to remote and island communities. Fuller detail on the plan's priorities and initiatives is published on the state's RHTP hub.
 
-[Hawaii RHTP hub →](https://engage.hawaii.gov/rhtp/)
+[Hawaii RHTP hub →](https://rhtp.hawaii.gov/home)
 
 Where is the money going — which initiatives is Hawaii funding, and at what share?
 
 The focus areas on record for Hawaii are **Native Hawaiian health hubs** and **tele-robotic surgery**. The state has not yet published a detailed public initiative-by-initiative budget breakdown in the primary sources reviewed; the full allocation is set out in Hawaii's CMS-approved budget narrative, and specific spending categories will surface as the state posts them to its hub.
 
-[Hawaii RHTP hub →](https://engage.hawaii.gov/rhtp/)
+[Hawaii RHTP hub →](https://rhtp.hawaii.gov/home)
 
 What has Hawaii procured so far, and what's open right now?
 
-As of this writing, Hawaii has **not published a dedicated RHTP funding or RFP portal** in the primary sources reviewed, and no live solicitations are on record on record. Procurements, NOFOs, and awards will be tracked here as the state posts them; the state's engagement hub is the primary place to watch for the first opportunities.
+As of this writing, Hawaii has **not published a dedicated RHTP funding or RFP portal** in the primary sources reviewed, and no live solicitations are on record on record. Procurements, NOFOs, and awards will be tracked here as the state posts them; the state's RHTP hub is the primary place to watch for the first opportunities.
 
-[Hawaii RHTP hub →](https://engage.hawaii.gov/rhtp/)
+[Hawaii RHTP hub →](https://rhtp.hawaii.gov/home)
 
 What are the key upcoming dates and deadlines in Hawaii?
 
 There are no confirmed application windows, technical-assistance calls, or webinar dates for Hawaii on record yet. Key upcoming deadlines will surface first in the dated activity log as the state publishes them, and on the state's RHTP hub.
 
-[Hawaii RHTP hub →](https://engage.hawaii.gov/rhtp/)
+[Hawaii RHTP hub →](https://rhtp.hawaii.gov/home)
 
 What legislation or state action enables Hawaii's RHTP?
 
@@ -98,9 +98,9 @@ The Rural Health Transformation Program was created by **Section 71401 of the On
 
 How can vendors, providers, or consultants engage with Hawaii's program?
 
-Eligibility is expected to run on two tracks. **Direct-to-state contracts** go out as competitive RFPs, where firms bid as **prime contractors**. **Subgrants and subawards** flow to rural providers — hospitals, Rural Health Clinics, FQHCs, Native Hawaiian and Tribal health organizations, EMS agencies, and counties — and it is here that technology vendors and consultants most often engage as **subcontractors or implementation partners**. Until Hawaii posts its first solicitations, the best move is to monitor the state's engagement hub and reach the Department of Health's Office of Primary Care and Rural Health directly.
+Eligibility is expected to run on two tracks. **Direct-to-state contracts** go out as competitive RFPs, where firms bid as **prime contractors**. **Subgrants and subawards** flow to rural providers — hospitals, Rural Health Clinics, FQHCs, Native Hawaiian and Tribal health organizations, EMS agencies, and counties — and it is here that technology vendors and consultants most often engage as **subcontractors or implementation partners**. Until Hawaii posts its first solicitations, the best move is to monitor the state's RHTP hub and reach the Department of Health's Office of Primary Care and Rural Health directly.
 
-[Hawaii RHTP hub →](https://engage.hawaii.gov/rhtp/) [Email the program →](mailto:doh.opcpdh@doh.hawaii.gov)
+[Hawaii RHTP hub →](https://rhtp.hawaii.gov/home) [Email the program →](mailto:doh.opcpdh@doh.hawaii.gov)
 
 ## Activity log · 6 dated briefs
 

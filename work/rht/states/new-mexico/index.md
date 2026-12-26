@@ -68,13 +68,13 @@ New Mexico was awarded **$211,484,741** for Federal Fiscal Year 2026 (FFY26) thr
 
 Which agency administers New Mexico's RHTP, and who leads it?
 
-The [New Mexico Health Care Authority (HCA)](https://www.hca.nm.gov/rural-health-transformation-program/) administers the program. HCA is running a deliberately lean internal team — hiring roughly 17 full-time staff plus a wave of program roles (Finance Director, Operations Manager, Data & Evaluation Manager, and initiative managers) — and leaning on outsourced vendors as the operational engines. Federal program inquiries route to [MAHARural@cms.hhs.gov](mailto:MAHARural@cms.hhs.gov).
+The [New Mexico Health Care Authority (HCA)](https://www.hca.nm.gov/rht) administers the program. HCA is running a deliberately lean internal team — hiring roughly 17 full-time staff plus a wave of program roles (Finance Director, Operations Manager, Data & Evaluation Manager, and initiative managers) — and leaning on outsourced vendors as the operational engines. Federal program inquiries route to [MAHARural@cms.hhs.gov](mailto:MAHARural@cms.hhs.gov).
 
 What is New Mexico's rural health transformation plan trying to accomplish?
 
 New Mexico is implementing five approved RHT initiatives focused on expanding access, strengthening rural health infrastructure, closing maternal-care deserts, and advancing health equity across rural, frontier and Tribal communities. A defining feature is durability: HCA is building a permanent **Center for Rural Health Sustainability & Innovation (CRHSI/RHSIC)** embedded in the agency and designed to outlive the five-year grant via a revenue-sharing model. New Mexico plans to push roughly 95% of its federal RHTP funding out the door through competitive procurements and direct subawards.
 
-[New Mexico RHTP hub →](https://www.hca.nm.gov/rural-health-transformation-program/)
+[New Mexico RHTP hub →](https://www.hca.nm.gov/rht)
 
 Where is the money going — which initiatives is New Mexico funding, and at what share?
 
@@ -93,7 +93,7 @@ What are the key upcoming dates and deadlines in New Mexico?
 
 Recent key dates: RHIF proposals due **July 27, 2026** (evaluation July 28–August 17, finalist selection ~August 14, best-and-final offers August 20, awards as soon as October 1, 2026); On-site Clinic proposals due **August 1, 2026**; Healthy Horizons applications due July 6 with contracts starting September 1. As those windows close, new deadlines and webinars surface in the dispatches below and on HCA's open-RFP portal.
 
-[NM HCA open RFPs →](https://www.hca.nm.gov/lookingforinformation/open-rfps/)
+[NM HCA open RFPs →](https://www.hca.nm.gov/partners-providers/contracts-procurements/request-proposals-rfp)
 
 What legislation or state action enables New Mexico's RHTP?
 
@@ -103,7 +103,7 @@ How can vendors, providers, or consultants engage with New Mexico's program?
 
 Eligibility runs on two tracks. **Direct-to-state contracts** go out as competitive RFPs where firms bid as **prime contractors** — the ASO, CRHSI and On-site Clinic procurements are examples (note Guidehouse, which wrote New Mexico's CMS application, is not precluded from bidding on implementation work). **Subgrants and subawards** flow to rural providers, Tribal entities, local public health, community-based organizations, local governments and academic institutions — and RHIF explicitly welcomes vendors, technology partners and equipment suppliers that can show a direct implementation role. This is where consultants most often engage as **subcontractors or implementation partners**.
 
-Track the [HCA open-RFP portal](https://www.hca.nm.gov/lookingforinformation/open-rfps/), join the [RHTP updates and distribution list](https://forms.monday.com/forms/8e030d1aba2d00bf39f496544cea29ae?r=use1), and watch the [program hub](https://www.hca.nm.gov/rural-health-transformation-program/).
+Track the [HCA open-RFP portal](https://www.hca.nm.gov/partners-providers/contracts-procurements/request-proposals-rfp), join the [RHTP updates and distribution list](https://forms.monday.com/forms/8e030d1aba2d00bf39f496544cea29ae?r=use1), and watch the [program hub](https://www.hca.nm.gov/rht).
 
 ## Activity log · 34 dated briefs
 
