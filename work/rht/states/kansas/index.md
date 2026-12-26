@@ -142,8 +142,6 @@ Chronology of official activity compiled from automated monitoring of state sour
 
 2026-08-04[Kansas opens the Dementia-Related Behavioral Supports in Rural Nursing Facilities Pilot RFA](https://www.ruralhealthtransformation.life/p/west-virginia-doubles-the-ceiling#%C2%A7kansas-opens-the-dementia-related-behavioral-supports-in-rural-nursing-facilities-pilot-rfa)
 
-2026-08-04[Kansas opens the Dementia-Related Behavioral Supports in Rural Nursing Facilities Pilot RFA](https://www.ruralhealthtransformation.life/p/west-virginia-doubles-the-ceiling#%C2%A7kansas-opens-the-dementia-related-behavioral-supports-in-rural-nursing-facilities-pilot-rfa)
-
 2026-07-21[Kansas debuts a set of four finance-and-revenue RFPs](https://www.ruralhealthtransformation.life/p/california-opens-ehr-modernization#%C2%A7kansas-debuts-a-set-of-four-finance-and-revenue-rfps)
 
 2026-07-17[Kansas issues Healthworks CVO RFP](https://www.ruralhealthtransformation.life/p/montana-launches-4m-in-rural-ems#%C2%A7kansas-issues-healthworks-cvo-rfp)
@@ -175,6 +173,8 @@ Chronology of official activity compiled from automated monitoring of state sour
 2026-05-27[Kansas will post Community Health Worker + Accountable Food is Medicine Program Funding Opportunity May 29](https://www.ruralhealthtransformation.life/p/mississippi-opens-up-colorado-posts#%C2%A7kansas-will-post-community-health-worker-accountable-food-is-medicine-program-funding-opportunity-may-29)
 
 2026-04-18[Kansas adds Participation Agreeements](https://www.ruralhealthtransformation.life/p/indiana-prohibits-sub-recipients#%C2%A7kansas-adds-participation-agreeements)
+
+2026-04-13[Kansas veto override](https://www.ruralhealthtransformation.life/p/icymi-action-in-oregon#%C2%A7kansas-veto-override)
 
 2026-03-31[Kansas publishes info from yesterday’s Evidence-Based Practice Program webinar](https://www.ruralhealthtransformation.life/p/arizona-launches-rhtp-hub-kansas#%C2%A7kansas-publishes-info-from-yesterday-s-evidence-based-practice-program-webinar)
 

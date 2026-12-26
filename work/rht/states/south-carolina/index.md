@@ -58,7 +58,7 @@ Federal award data
 
 Tracker dispatches
 
-12 dated briefs
+13 dated briefs
 
 ## What South Carolina committed to measure
 
@@ -110,7 +110,7 @@ Eligibility runs on two tracks. **Direct-to-state contracts** go out as competit
 
 Track opportunities on the [SCDHHS grants portal](https://scdhhs.gov/resources/grants) and the [RHT hub](https://scorh.net/rural-health-transformation-fund/), subscribe to [Office of Rural Health updates](https://public.govdelivery.com/accounts/ORHA/subscriber/new?topic_id=ORHA_209), and direct questions to [grants@scdhhs.gov](mailto:grants@scdhhs.gov).
 
-## Activity log · 12 dated briefs
+## Activity log · 13 dated briefs
 
 Chronology of official activity compiled from automated monitoring of state sources, with personal review and verification. Links to primary documents and related [Tracker analysis](https://www.ruralhealthtransformation.life/).
 
@@ -129,6 +129,8 @@ Chronology of official activity compiled from automated monitoring of state sour
 2026-06-02[South Carolina: Tech Catalyst Fund Applications closes June 26](https://www.ruralhealthtransformation.life/p/south-carolina-tech-catalyst-fund#%C2%A7south-carolina-tech-catalyst-fund-applications-closes-june-26)
 
 2026-05-01[South Carolina’s Subrecipient Approach](https://www.ruralhealthtransformation.life/p/4-new-rfps-in-north-dakota-south#%C2%A7south-carolina-s-subrecipient-approach)
+
+2026-05-01[Application details, scoring rubric, and compliance rules for pending South Carolina RFPs](https://www.ruralhealthtransformation.life/p/4-new-rfps-in-north-dakota-south#%C2%A7application-details-scoring-rubric-and-compliance-rules-for-pending-south-carolina-rfps)
 
 2026-04-18[South Carolina adds RHT Funding Forecast](https://www.ruralhealthtransformation.life/p/indiana-prohibits-sub-recipients#%C2%A7south-carolina-adds-rht-funding-forecast)
 

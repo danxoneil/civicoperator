@@ -54,7 +54,7 @@ Federal award data
 
 Tracker dispatches
 
-24 dated briefs
+27 dated briefs
 
 ## What Oregon committed to measure
 
@@ -112,7 +112,7 @@ Eligibility runs on two tracks. **Direct-to-state contracts** go out as competit
 
 Complete OHA's [Vendor Interest Form](https://app.smartsheet.com/b/form/019c8c4dc64574cc8d9c0507aaba0e98) to be listed in the public directory, request an ORH regional convening invitation, and watch the [Catalyst Awards RFGP on OregonBuys](https://oregonbuys.gov/bso/external/bidDetail.sdo?docId=S-44300-00001537&external=true&parentUrl=close) and the [RHTP hub](https://www.oregon.gov/oha/hpa/hp/pages/rural-health-transformation.aspx).
 
-## Activity log · 24 dated briefs
+## Activity log · 27 dated briefs
 
 Chronology of official activity compiled from automated monitoring of state sources, with personal review and verification. Links to primary documents and related [Tracker analysis](https://www.ruralhealthtransformation.life/).
 
@@ -123,6 +123,8 @@ Chronology of official activity compiled from automated monitoring of state sour
 2026-12-07[Oregon posts the full RHTP Year 1 Regional Convening Syntheses, and 67 of the ideas in it have no existing effort named behind them](https://www.ruralhealthtransformation.life/p/new-hampshires-usnh-hub-opens-a-500000#%C2%A7oregon-posts-the-full-rhtp-year-1-regional-convening-syntheses-and-67-of-the-ideas-in-it-have-no-existing-effort-named-behind-them)
 
 2026-11-16[Oregon‘s Office of Rural Health posts its Regional Convening Snapshots: 215 ideas from eight regions, full syntheses due end of November](https://www.ruralhealthtransformation.life/p/missouri-opens-rural-graduate-medical#%C2%A7oregon-s-office-of-rural-health-posts-its-regional-convening-snapshots-215-ideas-from-eight-regions-full-syntheses-due-end-of-november)
+
+2026-11-12[CMS posts its State Programmatic Snapshots for Budget Period 2, and Illinois and Oregon each drop a policy commitment](https://www.ruralhealthtransformation.life/p/arkansass-baxter-health-opens-three#%C2%A7cms-posts-its-state-programmatic-snapshots-for-budget-period-2-and-illinois-and-oregon-each-drop-a-policy-commitment)
 
 2026-11-10[Oregon says 2027 money goes mostly to Year 1 grantees, and its new rural hospital network is run by the same firm as Ohio’s](https://www.ruralhealthtransformation.life/p/cms-announces-10-billion-in-second#%C2%A7oregon-says-2027-money-goes-mostly-to-year-1-grantees-and-its-new-rural-hospital-network-is-run-by-the-same-firm-as-ohio-s)
 
@@ -148,7 +150,11 @@ Chronology of official activity compiled from automated monitoring of state sour
 
 2026-05-08[Oregon Health Authority Announces Funding for Rural Hospitals and Rural Health Clinics](https://www.ruralhealthtransformation.life/p/alabama-gets-cms-approval-and-posts#%C2%A7oregon-health-authority-announces-funding-for-rural-hospitals-and-rural-health-clinics)
 
+2026-04-19[Oregon: 352 vendors raise their hand for the $197.3M Catalyst Award buildout](https://www.ruralhealthtransformation.life/p/oregon-352-vendors-raise-their-hand)
+
 2026-04-16[Oregon publishes webinar recording, slides, and vendor database](https://www.ruralhealthtransformation.life/p/ohio-rfp-washington-director-arizona#%C2%A7oregon-publishes-webinar-recording-slides-and-vendor-database)
+
+2026-04-13[icymi: Action in Oregon](https://www.ruralhealthtransformation.life/p/icymi-action-in-oregon#%C2%A7icymi-action-in-oregon)
 
 2026-04-11[Oregon announced late Friday: Oregon organizations awarded federal funding to improve rural healthcare](https://www.ruralhealthtransformation.life/p/oregon-drops-its-first-immediate#%C2%A7oregon-announced-late-friday-oregon-organizations-awarded-federal-funding-to-improve-rural-healthcare)
 

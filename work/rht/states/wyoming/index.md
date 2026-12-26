@@ -58,7 +58,7 @@ Federal award data
 
 Tracker dispatches
 
-13 dated briefs
+15 dated briefs
 
 ## Questions & answers
 
@@ -102,7 +102,7 @@ Eligibility runs on two tracks. **Subgrants/subawards** flow to rural providers 
 
 [Wyoming RHTP hub →](https://health.wyo.gov/admin/rural-health-transformation-program/) [RFA application portal →](https://wyrhtp.submittable.com/submit)
 
-## Activity log · 13 dated briefs
+## Activity log · 15 dated briefs
 
 Chronology of official activity compiled from automated monitoring of state sources, with personal review and verification. Links to primary documents and related [Tracker analysis](https://www.ruralhealthtransformation.life/).
 
@@ -124,6 +124,8 @@ Chronology of official activity compiled from automated monitoring of state sour
 
 2026-08-03[Wyoming closes its first Rural Health Transformation Program RFA round](https://www.ruralhealthtransformation.life/p/wyoming-closes-rfa-new-hampshire#%C2%A7wyoming-closes-its-first-rural-health-transformation-program-rfa-round)
 
+2026-07-28[In brief: CO, OK, ND, WY](https://www.ruralhealthtransformation.life/p/west-virginias-10m-value-based-care#%C2%A7in-brief-co-ok-nd-wy)
+
 2026-07-11[Wyoming publishes two of three tech vendor RFPs](https://www.ruralhealthtransformation.life/p/utah-drops-a-94m-opp-maryland-out#%C2%A7wyoming-publishes-two-of-three-tech-vendor-rfps)
 
 2026-07-01[Wyoming published their RHT application portal this morning](https://www.ruralhealthtransformation.life/p/wyoming-published-their-rht-application#%C2%A7wyoming-published-their-rht-application-portal-this-morning)
@@ -131,6 +133,8 @@ Chronology of official activity compiled from automated monitoring of state sour
 2026-05-20[Wyoming gets CMS approval w/o perpetuity](https://www.ruralhealthtransformation.life/p/wyoming-gets-cms-approval-wo-perpetuity#%C2%A7wyoming-gets-cms-approval-w-o-perpetuity)
 
 2026-03-24[Wyoming perpetuity progress](https://www.ruralhealthtransformation.life/p/west-virigina-youtube-live-webinar#%C2%A7wyoming-perpetuity-progress)
+
+2026-02-21[New Jersey posts RFA, and Utah and Wyoming advance implementation](https://www.ruralhealthtransformation.life/p/new-jersey-posts-rfa-and-utah-and#%C2%A7wyoming)
 
 ## Related
 

@@ -60,7 +60,7 @@ Federal award data
 
 Tracker dispatches
 
-28 dated briefs
+36 dated briefs
 
 ## What California committed to measure
 
@@ -106,7 +106,7 @@ Eligibility runs on two tracks. **Direct-to-state contracts** go out as competit
 
 Track opportunities on the [CalRHT funding page](https://hcai.ca.gov/rural-health/calrht/funding/), join the [HCAI mailing list](https://hcai.ca.gov/mailing-list/), and email a resume and expression of interest to [CalRHT@hcai.ca.gov](mailto:CalRHT@hcai.ca.gov) to be considered for the Rural Health Policy Council.
 
-## Activity log · 28 dated briefs
+## Activity log · 36 dated briefs
 
 Chronology of official activity compiled from automated monitoring of state sources, with personal review and verification. Links to primary documents and related [Tracker analysis](https://www.ruralhealthtransformation.life/).
 
@@ -146,7 +146,23 @@ Chronology of official activity compiled from automated monitoring of state sour
 
 2026-07-17[California update: two open grants due August 14](https://www.ruralhealthtransformation.life/p/montana-launches-4m-in-rural-ems#%C2%A7california-update-two-open-grants-due-august-14)
 
+2026-07-01[Legislation Watch: MO, NJ, CA](https://www.ruralhealthtransformation.life/p/wyoming-published-their-rht-application#%C2%A7legislation-watch-mo-nj-ca)
+
+2026-06-27[Legislation Watch: California’s HCAI gets more power](https://www.ruralhealthtransformation.life/p/utahs-webinar-from-yesterday-revealed#%C2%A7legislation-watch-california-s-hcai-gets-more-power)
+
 2026-06-25[California launches dedicated CalRHT page: see analysis & review](https://www.ruralhealthtransformation.life/p/west-virginia-out-with-24m-on-nutrition#%C2%A7california-launches-dedicated-calrht-page-see-analysis-and-review)
+
+2026-06-23[Legislation Watch: CA and DE](https://www.ruralhealthtransformation.life/p/west-virginia-opens-worksite-clinic#%C2%A7legislation-watch-ca-and-de)
+
+2026-06-17[Legislation Watch: CA, IL, and the Blue RHT Pattern](https://www.ruralhealthtransformation.life/p/mississippi-opens-91m-across-three#%C2%A7legislation-watch-ca-il-and-the-blue-rht-pattern)
+
+2026-06-12[Legislation Watch: CA](https://www.ruralhealthtransformation.life/p/new-york-releases-76m-rural-community#%C2%A7legislation-watch-ca)
+
+2026-06-08[Legislation Watch & Funding Alert: New California bill would clear path for nonprofit to administer California’s RHT](https://www.ruralhealthtransformation.life/p/new-california-bill-would-clear-path#%C2%A7legislation-watch-and-funding-alert-new-california-bill-would-clear-path-for-nonprofit-to-administer-california-s-rht)
+
+2026-05-29[Legislation Watch: MO, NY, CA](https://www.ruralhealthtransformation.life/p/west-virginia-rfp-1-webinar-today#%C2%A7legislation-watch-mo-ny-ca)
+
+2026-05-28[Legislation Watch: TN, AK, NY, CA](https://www.ruralhealthtransformation.life/p/mississippi-posts-cms-award-oklahoma#%C2%A7legislation-watch-tn-ak-ny-ca)
 
 2026-04-29[California publishes webinar video and slides](https://www.ruralhealthtransformation.life/p/details-on-californias-2336m-rht#%C2%A7california-publishes-webinar-video-and-slides)
 

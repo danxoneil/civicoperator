@@ -50,7 +50,7 @@ Federal award data
 
 Tracker dispatches
 
-42 dated briefs
+44 dated briefs
 
 ## What Utah committed to measure
 
@@ -101,7 +101,7 @@ Eligibility runs on two tracks. **Direct-to-state contracts** go out as competit
 
 Track opportunities on the [Utah RHTP hub](https://dhhs.utah.gov/ruralhealth/) and the [funding-opportunities portal](https://dhhs.utah.gov/ruralhealth/funding-opportunities/), and join the RHTP contact list for new-opportunity alerts by emailing [ruralht@utah.gov](mailto:ruralht@utah.gov).
 
-## Activity log · 42 dated briefs
+## Activity log · 44 dated briefs
 
 Chronology of official activity compiled from automated monitoring of state sources, with personal review and verification. Links to primary documents and related [Tracker analysis](https://www.ruralhealthtransformation.life/).
 
@@ -188,6 +188,10 @@ Chronology of official activity compiled from automated monitoring of state sour
 2026-03-10[Utah published a one RFP to a page that will be updated regularly](https://www.ruralhealthtransformation.life/p/utah-funding-opportunites#%C2%A7utah-published-a-one-rfp-to-a-page-that-will-be-updated-regularly)
 
 2026-03-07[Utah posts about the bummer of missing content](https://www.ruralhealthtransformation.life/p/alaska-faq-colorado-advisory-meeting#%C2%A7utah-posts-about-the-bummer-of-missing-content)
+
+2026-02-22[Delaware accepting RFP applications, Michigan updated program structure, Utah posts webinar](https://www.ruralhealthtransformation.life/p/delaware-accepting-rfp-applications)
+
+2026-02-21[New Jersey posts RFA, and Utah and Wyoming advance implementation](https://www.ruralhealthtransformation.life/p/new-jersey-posts-rfa-and-utah-and#%C2%A7utah)
 
 ## Related
 

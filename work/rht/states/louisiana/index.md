@@ -54,7 +54,7 @@ Federal award data
 
 Tracker dispatches
 
-21 dated briefs
+23 dated briefs
 
 ## How Louisiana defines rural
 
@@ -110,7 +110,7 @@ Eligibility runs on two tracks. **Direct-to-state contracts** go out as competit
 
 Track opportunities on the [LA RHTP funding-opportunities page](https://ldh.la.gov/page/rhtp-funding-opportunities), watch for vendor showcases co-hosted with the Louisiana Rural Health Association, and monitor the [program hub](https://ldh.la.gov/page/rural-health-transformation-program).
 
-## Activity log · 21 dated briefs
+## Activity log · 23 dated briefs
 
 Chronology of official activity compiled from automated monitoring of state sources, with personal review and verification. Links to primary documents and related [Tracker analysis](https://www.ruralhealthtransformation.life/).
 
@@ -150,11 +150,15 @@ Chronology of official activity compiled from automated monitoring of state sour
 
 2026-06-03[Louisiana Senate formalizes oversight](https://www.ruralhealthtransformation.life/p/louisiana-oversight-iowa-adds-a-technical#%C2%A7louisiana-senate-formalizes-oversight)
 
+2026-06-02[Legislation Watch: Louisiana Senate adds RHTP reporting](https://www.ruralhealthtransformation.life/p/south-carolina-tech-catalyst-fund#%C2%A7legislation-watch-louisiana-senate-adds-rhtp-reporting)
+
 2026-06-02[Louisiana surveys are indications of future opportunities](https://www.ruralhealthtransformation.life/p/south-carolina-tech-catalyst-fund#%C2%A7louisiana-surveys-are-indications-of-future-opportunities)
 
 2026-06-01[Louisiana calls for vendors](https://www.ruralhealthtransformation.life/p/kansas-posts-awards-and-rfa-north#%C2%A7louisiana-calls-for-vendors)
 
 2026-05-18[Louisiana RHT Summit and vendor registration](https://www.ruralhealthtransformation.life/p/iowa-vermont-georgia-and-lousiana#%C2%A7louisiana-rht-summit-and-vendor-registration)
+
+2026-05-18[Lousiana out with $5.63M Rural Clinician Credit Bank opportunitites](https://www.ruralhealthtransformation.life/p/iowa-vermont-georgia-and-lousiana#%C2%A7lousiana-out-with-5-63m-rural-clinician-credit-bank-opportunitites)
 
 ## Related
 

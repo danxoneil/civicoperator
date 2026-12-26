@@ -54,7 +54,7 @@ Federal award data
 
 Tracker dispatches
 
-32 dated briefs
+33 dated briefs
 
 ## Questions & answers
 
@@ -102,7 +102,7 @@ Track opportunities on the [NC RHTP Grant Opportunities](https://www.ncdhhs.gov/
 
 [Sign up for the NC RHTP newsletter →](https://ncdhhs.us4.list-manage.com/subscribe?u=58ec19aaea4630b1baad0e5e4&id=10ae728a96)
 
-## Activity log · 32 dated briefs
+## Activity log · 33 dated briefs
 
 Chronology of official activity compiled from automated monitoring of state sources, with personal review and verification. Links to primary documents and related [Tracker analysis](https://www.ruralhealthtransformation.life/).
 
@@ -147,6 +147,8 @@ Chronology of official activity compiled from automated monitoring of state sour
 2026-07-11[North Carolina details Rural Health Innovation Fund](https://www.ruralhealthtransformation.life/p/utah-drops-a-94m-opp-maryland-out#%C2%A7north-carolina-details-rural-health-innovation-fund)
 
 2026-07-10[North Carolina publishes Minority Diabetes Prevention Program Funding Opportunity](https://www.ruralhealthtransformation.life/p/michigan-opens-342m-in-rural-workforce#%C2%A7north-carolina-publishes-minority-diabetes-prevention-program-funding-opportunity)
+
+2026-07-09[Legislation Watch: NC, MI](https://www.ruralhealthtransformation.life/p/new-mexico-and-west-virginia-add#%C2%A7legislation-watch-nc-mi)
 
 2026-07-07[North Carolina adds $105 and 10 days to North Carolina Minority Diabetes Prevention Program (NC MDPP) RFA](https://www.ruralhealthtransformation.life/p/west-virginia-posts-health-to-prosperity#%C2%A7north-carolina-adds-105-and-10-days-to-north-carolina-minority-diabetes-prevention-program-nc-mdpp-rfa)
 

@@ -54,7 +54,7 @@ Federal award data
 
 Tracker dispatches
 
-53 dated briefs
+55 dated briefs
 
 ## What West Virginia committed to measure
 
@@ -112,7 +112,7 @@ Track opportunities on the [WV RHTP hub](https://health.wv.gov/rural-health-tran
 
 [Join the WV RHTP listserv →](https://health.wv.gov/rhtp-listserv)
 
-## Activity log · 53 dated briefs
+## Activity log · 55 dated briefs
 
 Chronology of official activity compiled from automated monitoring of state sources, with personal review and verification. Links to primary documents and related [Tracker analysis](https://www.ruralhealthtransformation.life/).
 
@@ -174,8 +174,6 @@ Chronology of official activity compiled from automated monitoring of state sour
 
 2026-08-04[West Virginia doubles the ceiling on its Design and Administer Statewide, Multi-Payer Payment Models AFA to $5 million](https://www.ruralhealthtransformation.life/p/west-virginia-doubles-the-ceiling#%C2%A7west-virginia-doubles-the-ceiling-on-its-design-and-administer-statewide-multi-payer-payment-models-afa-to-5-million)
 
-2026-08-04[West Virginia doubles the ceiling on its Design and Administer Statewide, Multi-Payer Payment Models AFA to $5 million](https://www.ruralhealthtransformation.life/p/west-virginia-doubles-the-ceiling#%C2%A7west-virginia-doubles-the-ceiling-on-its-design-and-administer-statewide-multi-payer-payment-models-afa-to-5-million)
-
 2026-07-31[West Virginia puts $14 million into remote patient monitoring](https://www.ruralhealthtransformation.life/p/nevada-awards-more-than-50-million#%C2%A7west-virginia-puts-14-million-into-remote-patient-monitoring)
 
 2026-07-30[West Virginia reopens its Health-to-Work Programs for Chronic Conditions AFA](https://www.ruralhealthtransformation.life/p/new-hampshire-opens-four-go-north#%C2%A7west-virginia-reopens-its-health-to-work-programs-for-chronic-conditions-afa)
@@ -183,6 +181,8 @@ Chronology of official activity compiled from automated monitoring of state sour
 2026-07-28[West Virginia opens a $10M value-based-care on-ramp with three SmartCare Catalyst AFAs](https://www.ruralhealthtransformation.life/p/west-virginias-10m-value-based-care#%C2%A7west-virginia-opens-a-10m-value-based-care-on-ramp-with-three-smartcare-catalyst-afas)
 
 2026-07-23[West Virginia posts Workforce Catalyst Program AFA](https://www.ruralhealthtransformation.life/p/utah-opens-185m-shift-32-rural-health#%C2%A7west-virginia-posts-workforce-catalyst-program-afa)
+
+2026-07-20[West Virginia Deep Dive](https://www.ruralhealthtransformation.life/p/west-virginia-deep-dive)
 
 2026-07-15[West Virginia opens $1.8M for rotational clinician staffing pools](https://www.ruralhealthtransformation.life/p/west-virginia-opens-18m-for-rotational#%C2%A7west-virginia-opens-1-8m-for-rotational-clinician-staffing-pools)
 
@@ -220,7 +220,11 @@ Chronology of official activity compiled from automated monitoring of state sour
 
 2026-05-13[West Virginia’s “Health to Prosperity” economic development approach to RHT](https://www.ruralhealthtransformation.life/p/wv-deep-dive-utah-98m-forecast-vermont#%C2%A7west-virginia-s-health-to-prosperity-economic-development-approach-to-rht)
 
+2026-04-07[Illinois and Tennessee add deep program details & RFP schedules + Legislation Watch IA & WV](https://www.ruralhealthtransformation.life/p/illinois-and-tennessee-add-deep-program)
+
 2026-03-24[West Virginia livestream is today on youtube + they add a listserv](https://www.ruralhealthtransformation.life/p/west-virigina-youtube-live-webinar#%C2%A7west-virginia-livestream-is-today-on-youtube-they-add-a-listserv)
+
+2026-03-11[Colorado Advisory Additions, RI Specificity, Legislation Watch re: TN and WV](https://www.ruralhealthtransformation.life/p/colorado-advisory-additions-ri-specificity)
 
 ## Related
 

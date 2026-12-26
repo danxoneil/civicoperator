@@ -52,7 +52,7 @@ Federal award data
 
 Tracker dispatches
 
-11 dated briefs
+12 dated briefs
 
 ## What Ohio committed to measure
 
@@ -102,7 +102,7 @@ Join the RHT project listserv and track the ODH solicitation page for open oppor
 
 [Ohio RHTP solicitations →](https://odh.ohio.gov/know-our-programs/rural-health-transformation-program/solicitation-invitations/solicitation-invitations) [Join the RHT listserv →](https://odh.ohio.gov/know-our-programs/rural-health-transformation-program/join-rht-project-listserv)
 
-## Activity log · 11 dated briefs
+## Activity log · 12 dated briefs
 
 Chronology of official activity compiled from automated monitoring of state sources, with personal review and verification. Links to primary documents and related [Tracker analysis](https://www.ruralhealthtransformation.life/).
 
@@ -127,6 +127,8 @@ Chronology of official activity compiled from automated monitoring of state sour
 2026-06-01[Ohio publishes Counties of Focus Map](https://www.ruralhealthtransformation.life/p/kansas-posts-awards-and-rfa-north#%C2%A7ohio-publishes-counties-of-focus-map)
 
 2026-04-16[Ohio publishes Chronic Disease RFP](https://www.ruralhealthtransformation.life/p/ohio-rfp-washington-director-arizona#%C2%A7ohio-publishes-chronic-disease-rfp)
+
+2026-04-13[Ohio is still unappropriated](https://www.ruralhealthtransformation.life/p/icymi-action-in-oregon#%C2%A7ohio-is-still-unappropriated)
 
 ## Related
 

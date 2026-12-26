@@ -58,7 +58,7 @@ Federal award data
 
 Tracker dispatches
 
-34 dated briefs
+43 dated briefs
 
 ## What Alaska committed to measure
 
@@ -106,7 +106,7 @@ Eligibility runs on two tracks. **Direct-to-state contracts** will go out as com
 
 Grant administration and applications run through the [Alaska Community Foundation grants portal](https://alaskacf.org/grants/); contribute ideas via the DOH Community Input Form and track updates on the [Alaska RHTP hub](https://health.alaska.gov/en/education/rural-health-transformation-program/).
 
-## Activity log · 34 dated briefs
+## Activity log · 43 dated briefs
 
 Chronology of official activity compiled from automated monitoring of state sources, with personal review and verification. Links to primary documents and related [Tracker analysis](https://www.ruralhealthtransformation.life/).
 
@@ -154,17 +154,31 @@ Chronology of official activity compiled from automated monitoring of state sour
 
 2026-08-10[Alaska announces its first Rural Health Transformation awards, $4.59 million to 19 projects](https://www.ruralhealthtransformation.life/p/alaska-announces-its-first-rural#%C2%A7alaska-announces-its-first-rural-health-transformation-awards-4-59-million-to-19-projects)
 
+2026-06-26[Legislation Watch: AK](https://www.ruralhealthtransformation.life/p/new-rural-clinical-rotations-expansion#%C2%A7legislation-watch-ak)
+
+2026-06-05[Legislation Watch AK + TN](https://www.ruralhealthtransformation.life/p/west-virginia-remote-monitoring-rfi#%C2%A7legislation-watch-ak-tn)
+
+2026-06-03[Update on Alaska LOIs](https://www.ruralhealthtransformation.life/p/louisiana-oversight-iowa-adds-a-technical#%C2%A7update-on-alaska-lois)
+
 2026-06-02[Alaska posts RHTP Letters of Interest: Summary of Submissions and Outcomes](https://www.ruralhealthtransformation.life/p/south-carolina-tech-catalyst-fund#%C2%A7alaska-posts-rhtp-letters-of-interest-summary-of-submissions-and-outcomes)
+
+2026-05-28[Legislation Watch: TN, AK, NY, CA](https://www.ruralhealthtransformation.life/p/mississippi-posts-cms-award-oklahoma#%C2%A7legislation-watch-tn-ak-ny-ca)
 
 2026-05-26[Alaska LOI update: advancing to full application stage](https://www.ruralhealthtransformation.life/p/big-movements-in-idaho-alaska-new#%C2%A7alaska-loi-update-advancing-to-full-application-stage)
 
 2026-05-19[Alaska: LOI notifications drop ~May 29 as DOH runs back-to-back impact sessions on maternal health and chronic disease](https://www.ruralhealthtransformation.life/p/alaska-loi-notifications-drop-may#%C2%A7alaska-loi-notifications-drop-may-29-as-doh-runs-back-to-back-impact-sessions-on-maternal-health-and-chronic-disease)
 
+2026-05-11[News: Alaska Legislature asks federal government for more flexibility on rural health funding (Alaska Public Media)](https://www.ruralhealthtransformation.life/p/nevada-out-with-30m-rfp-for-chronic#%C2%A7news-alaska-legislature-asks-federal-government-for-more-flexibility-on-rural-health-funding-alaska-public-media)
+
 2026-05-11[Alaska schedules Impacts Series webinars.](https://www.ruralhealthtransformation.life/p/nevada-out-with-30m-rfp-for-chronic#%C2%A7alaska-schedules-impacts-series-webinars)
+
+2026-05-07[Legislation watch: Alaska - Nebraska - Hawaii moving](https://www.ruralhealthtransformation.life/p/three-big-rfps-from-maryland-oklahoma#%C2%A7legislation-watch-alaska-nebraska-hawaii-moving)
 
 2026-05-04[Alaska is holding an RHTP Regional Meeting tomorrow](https://www.ruralhealthtransformation.life/p/utah-posts-15m-vbc-rfp-iowa-hub-round#%C2%A7alaska-is-holding-an-rhtp-regional-meeting-tomorrow)
 
 2026-04-29[Alaska launches Session 2 of RHTP Impacts Webinar Series](https://www.ruralhealthtransformation.life/p/details-on-californias-2336m-rht#%C2%A7alaska-launches-session-2-of-rhtp-impacts-webinar-series)
+
+2026-04-13[Alaska advances](https://www.ruralhealthtransformation.life/p/icymi-action-in-oregon#%C2%A7alaska-advances)
 
 2026-03-27[Alaska posts new video of RHTP impacts session #1: Strengthen Workforce](https://www.ruralhealthtransformation.life/p/minnesota-rfp-new-hampshire-go-north#%C2%A7alaska-posts-new-video-of-rhtp-impacts-session-1-strengthen-workforce)
 
@@ -177,6 +191,10 @@ Chronology of official activity compiled from automated monitoring of state sour
 2026-03-07[Alaska publishes FAQ for preparation of LOIs](https://www.ruralhealthtransformation.life/p/alaska-faq-colorado-advisory-meeting#%C2%A7alaska-publishes-faq-for-preparation-of-lois)
 
 2026-03-04[Alaska Public Comments Due March 12, 2026](https://www.ruralhealthtransformation.life/p/south-dakota-2nd-round-rfps-and-alaska#%C2%A7alaska-public-comments-due-march-12-2026)
+
+2026-02-26[Alaska updates Advisory Council Charter](https://www.ruralhealthtransformation.life/p/kansas-grant-opportunities-alaska#%C2%A7alaska-updates-advisory-council-charter)
+
+2026-02-25[Alasksa added more initiatives and more detail](https://www.ruralhealthtransformation.life/p/alasksa-new-initiative-details-and#%C2%A7alasksa-added-more-initiatives-and-more-detail)
 
 ## Related
 

@@ -54,7 +54,7 @@ Federal award data
 
 Tracker dispatches
 
-26 dated briefs
+28 dated briefs
 
 ## What New Hampshire committed to measure
 
@@ -104,7 +104,7 @@ Eligibility runs on two tracks. **Direct-to-state contracts** go out as competit
 
 Watch the [GO-NORTH contracts & awards](https://www.gonorth.nh.gov/contracts-awards) and [apply-for-funds](https://www.gonorth.nh.gov/apply-funds) pages, and track the [DHHS RHTP hub](https://www.dhhs.nh.gov/programs-services/medicaid/rural-health-transformation-program).
 
-## Activity log · 26 dated briefs
+## Activity log · 28 dated briefs
 
 Chronology of official activity compiled from automated monitoring of state sources, with personal review and verification. Links to primary documents and related [Tracker analysis](https://www.ruralhealthtransformation.life/).
 
@@ -153,6 +153,10 @@ Chronology of official activity compiled from automated monitoring of state sour
 2026-07-07[New Hampshire chose NORC at the University of Chicago for evaluation](https://www.ruralhealthtransformation.life/p/west-virginia-posts-health-to-prosperity#%C2%A7new-hampshire-chose-norc-at-the-university-of-chicago-for-evaluation)
 
 2026-06-27[New Hampshire publishes Augmented and Virtual Reality (AR/VR) Hardware, Software & Training RFP](https://www.ruralhealthtransformation.life/p/utahs-webinar-from-yesterday-revealed#%C2%A7new-hampshire-publishes-augmented-and-virtual-reality-ar-vr-hardware-software-and-training-rfp)
+
+2026-06-12[In the news: MS and NH](https://www.ruralhealthtransformation.life/p/new-york-releases-76m-rural-community#%C2%A7in-the-news-ms-and-nh)
+
+2026-04-17[New Hampshire Deep Dive: Inside the $204M GO-NORTH Model](https://www.ruralhealthtransformation.life/p/new-hampshire-deep-dive-inside-the)
 
 2026-04-15[New Hampshire’s GO-NORTH program releases its first RFP: Evaluation Services for Rural Health Transformation Grant](https://www.ruralhealthtransformation.life/p/new-hampshire-issue-new-25m-evaluation#%C2%A7new-hampshire-s-go-north-program-releases-its-first-rfp-evaluation-services-for-rural-health-transformation-grant)
 

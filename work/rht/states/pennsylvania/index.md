@@ -56,7 +56,7 @@ Federal award data
 
 Tracker dispatches
 
-20 dated briefs
+21 dated briefs
 
 ## Questions & answers
 
@@ -96,7 +96,7 @@ Eligibility runs on two tracks. **Direct-to-state contracts** would go out compe
 
 [PA RHTP hub →](https://www.pa.gov/agencies/dhs/programs-services/healthcare/rural-health/rural-health-transformation-plan) [Subscribe for updates →](https://maestro.pa.gov/list/subscribe.html?mContainer=870&mOwner=G1j1d&mListId=HL%231142)
 
-## Activity log · 20 dated briefs
+## Activity log · 21 dated briefs
 
 Chronology of official activity compiled from automated monitoring of state sources, with personal review and verification. Links to primary documents and related [Tracker analysis](https://www.ruralhealthtransformation.life/).
 
@@ -133,6 +133,8 @@ Chronology of official activity compiled from automated monitoring of state sour
 2026-04-30[Pennsylvania publishes Rapid Response Stabilization FAQ](https://www.ruralhealthtransformation.life/p/pas-25m-rapid-response-spending-starts#%C2%A7pennsylvania-publishes-rapid-response-stabilization-faq)
 
 2026-04-24[Pennsylvania publishes firstRHTP funding opportunity](https://www.ruralhealthtransformation.life/p/pennsylvania-pushes-a-25m-time-sensitive#%C2%A7pennsylvania-publishes-firstrhtp-funding-opportunity)
+
+2026-04-22[Pennslvania is hiring](https://www.ruralhealthtransformation.life/p/two-maryland-rfps-and-pennsylvania#%C2%A7pennslvania-is-hiring)
 
 2026-04-09[Pennsylvania calls for RHTP Advisory Council members](https://www.ruralhealthtransformation.life/p/nevada-detailed-rfp-timeline-and#%C2%A7pennsylvania-calls-for-rhtp-advisory-council-members)
 

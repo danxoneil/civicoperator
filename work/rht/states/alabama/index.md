@@ -58,7 +58,7 @@ Federal award data
 
 Tracker dispatches
 
-16 dated briefs
+18 dated briefs
 
 ## What Alabama committed to measure
 
@@ -112,7 +112,7 @@ Eligibility runs on two tracks. **Direct-to-state contracts** are awarded compet
 
 [ARHTP hub →](https://alabamarhtp.com/) [ADECA Funding Opportunities →](https://adeca.alabama.gov/about/funding-opportunities/)
 
-## Activity log · 16 dated briefs
+## Activity log · 18 dated briefs
 
 Chronology of official activity compiled from automated monitoring of state sources, with personal review and verification. Links to primary documents and related [Tracker analysis](https://www.ruralhealthtransformation.life/).
 
@@ -147,6 +147,10 @@ Chronology of official activity compiled from automated monitoring of state sour
 2026-05-18[Alabama launches RHTP website](https://www.ruralhealthtransformation.life/p/iowa-vermont-georgia-and-lousiana#%C2%A7alabama-launches-rhtp-website)
 
 2026-05-08[Alabama gets CMS approval and posts a launch timeline](https://www.ruralhealthtransformation.life/p/alabama-gets-cms-approval-and-posts#%C2%A7alabama-gets-cms-approval-and-posts-a-launch-timeline)
+
+2026-04-10[Alabama delivers on RHT](https://www.ruralhealthtransformation.life/p/nebraska-workforce-incentive-program#%C2%A7alabama-delivers-on-rht)
+
+2026-04-08[Wisconsin sets Advisory Committee, Vermont RFP, Colorado Advisory meeting, Big Legislative Moves in Alabama and Iowa](https://www.ruralhealthtransformation.life/p/wisconsin-sets-advisory-committee)
 
 ## Related
 

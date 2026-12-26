@@ -54,7 +54,7 @@ Federal award data
 
 Tracker dispatches
 
-25 dated briefs
+30 dated briefs
 
 ## What Tennessee committed to measure
 
@@ -114,7 +114,7 @@ Eligibility runs on two tracks. **Direct-to-state contracts** go out as competit
 
 Track opportunities on the [Tennessee RHTP hub](https://www.tn.gov/health/rural) and the [RHTP funding portal](https://c2cre237.caspio.com/dp/4cdb40003c407a2328014c28a496), and watch the Department of General Services RFP page for live solicitations.
 
-## Activity log · 25 dated briefs
+## Activity log · 30 dated briefs
 
 Chronology of official activity compiled from automated monitoring of state sources, with personal review and verification. Links to primary documents and related [Tracker analysis](https://www.ruralhealthtransformation.life/).
 
@@ -146,7 +146,15 @@ Chronology of official activity compiled from automated monitoring of state sour
 
 2026-06-25[Tennessee out with RAMP — adjacent to RHTP](https://www.ruralhealthtransformation.life/p/west-virginia-out-with-24m-on-nutrition#%C2%A7tennessee-out-with-ramp-adjacent-to-rhtp)
 
+2026-06-19[Tennesse posts RFA updates and launches RFA #34320-19326 Establishing the Tennessee Memory Care Assessment Network (MCAN)](https://www.ruralhealthtransformation.life/p/colorado-opens-rfa-portal-tennessee#%C2%A7tennesse-posts-rfa-updates-and-launches-rfa-34320-19326-establishing-the-tennessee-memory-care-assessment-network-mcan)
+
 2026-06-16[Tennessee telegraphs entity & eligibility decisions in Procurement Amendment](https://www.ruralhealthtransformation.life/p/10-states-published-grant-opportunities#%C2%A7tennessee-telegraphs-entity-and-eligibility-decisions-in-procurement-amendment)
+
+2026-06-15[Tennesse out with Service Line Expansion and Co-Location Healthcare Resiliency Program RFA](https://www.ruralhealthtransformation.life/p/alabam-deep-dive-nevada-eligibilty#%C2%A7tennesse-out-with-service-line-expansion-and-co-location-healthcare-resiliency-program-rfa)
+
+2026-06-05[Legislation Watch AK + TN](https://www.ruralhealthtransformation.life/p/west-virginia-remote-monitoring-rfi#%C2%A7legislation-watch-ak-tn)
+
+2026-05-28[Legislation Watch: TN, AK, NY, CA](https://www.ruralhealthtransformation.life/p/mississippi-posts-cms-award-oklahoma#%C2%A7legislation-watch-tn-ak-ny-ca)
 
 2026-05-26[Tennessee launches HART grants](https://www.ruralhealthtransformation.life/p/big-movements-in-idaho-alaska-new#%C2%A7tennessee-launches-hart-grants)
 
@@ -167,6 +175,8 @@ Chronology of official activity compiled from automated monitoring of state sour
 2026-04-01[Tennessee info sesssion,10AM CT](https://www.ruralhealthtransformation.life/p/rhode-island-details-vermont-mobile#%C2%A7tennessee-info-sesssion-10am-ct)
 
 2026-03-27[Tennessee offers Informational Session for Statewide Partners](https://www.ruralhealthtransformation.life/p/minnesota-rfp-new-hampshire-go-north#%C2%A7tennessee-offers-informational-session-for-statewide-partners)
+
+2026-03-11[Colorado Advisory Additions, RI Specificity, Legislation Watch re: TN and WV](https://www.ruralhealthtransformation.life/p/colorado-advisory-additions-ri-specificity)
 
 ## Related
 

@@ -56,7 +56,7 @@ Federal award data
 
 Tracker dispatches
 
-20 dated briefs
+25 dated briefs
 
 ## What Michigan committed to measure
 
@@ -111,7 +111,7 @@ Track opportunities in **EGrAMS** via the [MDHHS RHTP hub](https://www.michigan.
 
 [MDHHS Rural Health Transformation Program →](https://www.michigan.gov/mdhhs/assistance-programs/medicaid/rural-health-transformation-program)
 
-## Activity log · 20 dated briefs
+## Activity log · 25 dated briefs
 
 Chronology of official activity compiled from automated monitoring of state sources, with personal review and verification. Links to primary documents and related [Tracker analysis](https://www.ruralhealthtransformation.life/).
 
@@ -129,6 +129,8 @@ Chronology of official activity compiled from automated monitoring of state sour
 
 2026-10-14[Michigan says its first grant cycle turned 206 applications into 72 awards worth $48.7 million](https://www.ruralhealthtransformation.life/p/mississippi-opens-a-95-million-electronic#%C2%A7michigan-says-its-first-grant-cycle-turned-206-applications-into-72-awards-worth-48-7-million)
 
+2026-09-29[Michigan tells House appropriators it has $124 million allocated and CMS-approved across 236 subrecipients](https://www.ruralhealthtransformation.life/p/colorado-publishes-its-full-rhtp#%C2%A7michigan-tells-house-appropriators-it-has-124-million-allocated-and-cms-approved-across-236-subrecipients)
+
 2026-09-08[Michigan routes $25.8 million of RHTP to the Department of Labor and Economic Opportunity, $16.7 million to the Office of Rural Prosperity and $9.1 million to the High-Speed Intern](https://www.ruralhealthtransformation.life/p/alaska-funding-announcments-ny-rural#%C2%A7michigan-routes-25-8-million-of-rhtp-to-the-department-of-labor-and-economic-opportunity-16-7-million-to-the-office-of-rural-prosperity-and-9-1-million-to-the-high-speed-internet-office)
 
 2026-08-27[Michigan puts a number on the pipeline in its July 2026 RHTP newsletter: seven GFOs in Budget Period 1, five of them workforce](https://www.ruralhealthtransformation.life/p/missouri-extends-ifb-dss26015-01#%C2%A7michigan-puts-a-number-on-the-pipeline-in-its-july-2026-rhtp-newsletter-seven-gfos-in-budget-period-1-five-of-them-workforce)
@@ -145,11 +147,19 @@ Chronology of official activity compiled from automated monitoring of state sour
 
 2026-07-10[Michigan opens $34.2M in rural workforce grants — and bets big on the social-work pipeline](https://www.ruralhealthtransformation.life/p/michigan-opens-342m-in-rural-workforce#%C2%A7michigan-opens-34-2m-in-rural-workforce-grants-and-bets-big-on-the-social-work-pipeline)
 
+2026-07-09[Legislation Watch: NC, MI](https://www.ruralhealthtransformation.life/p/new-mexico-and-west-virginia-add#%C2%A7legislation-watch-nc-mi)
+
+2026-07-07[Legislation Watch: MI](https://www.ruralhealthtransformation.life/p/west-virginia-posts-health-to-prosperity#%C2%A7legislation-watch-mi)
+
 2026-06-11[Michigan pushes list of subrecipients to date](https://www.ruralhealthtransformation.life/p/kansas-out-with-95m-for-ai-and-other#%C2%A7michigan-pushes-list-of-subrecipients-to-date)
 
 2026-06-10[Michigan posts list of 124 subrecipient awards totalling $65M](https://www.ruralhealthtransformation.life/p/michigan-subrecipient-list-mississippi#%C2%A7michigan-posts-list-of-124-subrecipient-awards-totalling-65m)
 
 2026-05-05[Michigan launches dedicated RHTP subrecipients award page w/ $15M appropriated to 6 entities](https://www.ruralhealthtransformation.life/p/montana-advisory-and-rfi-michigans#%C2%A7michigan-launches-dedicated-rhtp-subrecipients-award-page-w-15m-appropriated-to-6-entities)
+
+2026-04-29[Legislation Watch in MI and MO](https://www.ruralhealthtransformation.life/p/details-on-californias-2336m-rht#%C2%A7legislation-watch-in-mi-and-mo)
+
+2026-04-20[Michigan files $1 billion RHTP proposal naming 80+ subrecipients while reserving nearly $600M for competitive bids](https://www.ruralhealthtransformation.life/p/michigan-files-1-billion-rhtp-proposal)
 
 2026-04-18[Michigan publishes Budget Narrative](https://www.ruralhealthtransformation.life/p/indiana-prohibits-sub-recipients#%C2%A7michigan-publishes-budget-narrative)
 

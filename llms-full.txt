@@ -47816,41 +47816,41 @@ Each card: state · exact CMS Year-1 award · dated dispatches · how it defines
 
 [Alabama
 
-$203.4M · 16 dispatches · Uses its own rural definition](/work/rht/states/alabama/)[Alaska
+$203.4M · 18 dispatches · Uses its own rural definition](/work/rht/states/alabama/)[Alaska
 
-$272.2M · 34 dispatches · Federal HRSA rural default](/work/rht/states/alaska/)[Arizona
+$272.2M · 43 dispatches · Federal HRSA rural default](/work/rht/states/alaska/)[Arizona
 
-$167.0M · 10 dispatches · Uses its own rural definition](/work/rht/states/arizona/)[Arkansas
+$167.0M · 11 dispatches · Uses its own rural definition](/work/rht/states/arizona/)[Arkansas
 
-$208.8M · 10 dispatches · Federal HRSA rural default](/work/rht/states/arkansas/)[California
+$208.8M · 11 dispatches · Federal HRSA rural default](/work/rht/states/arkansas/)[California
 
-$233.6M · 28 dispatches · Uses its own rural definition](/work/rht/states/california/)[Colorado
+$233.6M · 36 dispatches · Uses its own rural definition](/work/rht/states/california/)[Colorado
 
-$200.1M · 44 dispatches · Uses its own rural definition](/work/rht/states/colorado/)[Connecticut
+$200.1M · 45 dispatches · Uses its own rural definition](/work/rht/states/colorado/)[Connecticut
 
 $154.2M · 9 dispatches · Uses its own rural definition](/work/rht/states/connecticut/)[Delaware
 
-$157.4M · 6 dispatches · Federal HRSA rural default](/work/rht/states/delaware/)[Florida
+$157.4M · 9 dispatches · Federal HRSA rural default](/work/rht/states/delaware/)[Florida
 
-$209.9M · 13 dispatches · Uses its own rural definition](/work/rht/states/florida/)[Georgia
+$209.9M · 14 dispatches · Uses its own rural definition](/work/rht/states/florida/)[Georgia
 
 $218.9M · 14 dispatches · Uses its own rural definition](/work/rht/states/georgia/)[Hawaii
 
-$188.9M · 5 dispatches · Federal HRSA rural default](/work/rht/states/hawaii/)[Idaho
+$188.9M · 6 dispatches · Federal HRSA rural default](/work/rht/states/hawaii/)[Idaho
 
-$186.0M · 38 dispatches · Uses its own rural definition](/work/rht/states/idaho/)[Illinois
+$186.0M · 41 dispatches · Uses its own rural definition](/work/rht/states/idaho/)[Illinois
 
-$193.4M · 3 dispatches · Defined rural county list](/work/rht/states/illinois/)[Indiana
+$193.4M · 8 dispatches · Defined rural county list](/work/rht/states/illinois/)[Indiana
 
 $206.9M · 15 dispatches · Uses its own rural definition](/work/rht/states/indiana/)[Iowa
 
-$209.0M · 19 dispatches · Federal HRSA rural default](/work/rht/states/iowa/)[Kansas
+$209.0M · 24 dispatches · Federal HRSA rural default](/work/rht/states/iowa/)[Kansas
 
 $221.9M · 42 dispatches · Federal HRSA rural default](/work/rht/states/kansas/)[Kentucky
 
-$212.9M · 16 dispatches · Defined rural county list](/work/rht/states/kentucky/)[Louisiana
+$212.9M · 18 dispatches · Defined rural county list](/work/rht/states/kentucky/)[Louisiana
 
-$208.4M · 21 dispatches · Uses its own rural definition](/work/rht/states/louisiana/)[Maine
+$208.4M · 23 dispatches · Uses its own rural definition](/work/rht/states/louisiana/)[Maine
 
 $190.0M · 26 dispatches · Defined rural county list](/work/rht/states/maine/)[Maryland
 
@@ -47858,51 +47858,51 @@ $168.2M · 23 dispatches · Uses its own rural definition](/work/rht/states/mary
 
 $162.0M · 6 dispatches · Uses its own rural definition](/work/rht/states/massachusetts/)[Michigan
 
-$173.1M · 20 dispatches · Federal HRSA rural default](/work/rht/states/michigan/)[Minnesota
+$173.1M · 25 dispatches · Federal HRSA rural default](/work/rht/states/michigan/)[Minnesota
 
 $193.1M · 8 dispatches · Federal HRSA rural default](/work/rht/states/minnesota/)[Mississippi
 
-$205.9M · 33 dispatches · Federal HRSA rural default](/work/rht/states/mississippi/)[Missouri
+$205.9M · 35 dispatches · Federal HRSA rural default](/work/rht/states/mississippi/)[Missouri
 
-$216.3M · 28 dispatches · Uses its own rural definition](/work/rht/states/missouri/)[Montana
+$216.3M · 32 dispatches · Uses its own rural definition](/work/rht/states/missouri/)[Montana
 
 $233.5M · 32 dispatches · Defined rural county list](/work/rht/states/montana/)[Nebraska
 
-$218.5M · 19 dispatches · Uses its own rural definition](/work/rht/states/nebraska/)[Nevada
+$218.5M · 20 dispatches · Uses its own rural definition](/work/rht/states/nebraska/)[Nevada
 
-$179.9M · 25 dispatches · Federal HRSA rural default](/work/rht/states/nevada/)[New Hampshire
+$179.9M · 26 dispatches · Federal HRSA rural default](/work/rht/states/nevada/)[New Hampshire
 
-$204.0M · 26 dispatches · Uses its own rural definition](/work/rht/states/new-hampshire/)[New Jersey
+$204.0M · 28 dispatches · Uses its own rural definition](/work/rht/states/new-hampshire/)[New Jersey
 
-$147.3M · 3 dispatches · Defined rural county list](/work/rht/states/new-jersey/)[New Mexico
+$147.3M · 6 dispatches · Defined rural county list](/work/rht/states/new-jersey/)[New Mexico
 
-$211.5M · 30 dispatches · Uses its own rural definition](/work/rht/states/new-mexico/)[New York
+$211.5M · 34 dispatches · Uses its own rural definition](/work/rht/states/new-mexico/)[New York
 
-$212.1M · 14 dispatches · Defined rural county list](/work/rht/states/new-york/)[North Carolina
+$212.1M · 16 dispatches · Defined rural county list](/work/rht/states/new-york/)[North Carolina
 
-$213.0M · 32 dispatches · Defined rural county list](/work/rht/states/north-carolina/)[North Dakota
+$213.0M · 33 dispatches · Defined rural county list](/work/rht/states/north-carolina/)[North Dakota
 
-$198.9M · 48 dispatches · Federal HRSA rural default](/work/rht/states/north-dakota/)[Ohio
+$198.9M · 49 dispatches · Federal HRSA rural default](/work/rht/states/north-dakota/)[Ohio
 
-$202.0M · 11 dispatches · Uses its own rural definition](/work/rht/states/ohio/)[Oklahoma
+$202.0M · 12 dispatches · Uses its own rural definition](/work/rht/states/ohio/)[Oklahoma
 
-$223.5M · 40 dispatches · Defined rural county list](/work/rht/states/oklahoma/)[Oregon
+$223.5M · 43 dispatches · Defined rural county list](/work/rht/states/oklahoma/)[Oregon
 
-$197.3M · 24 dispatches · Uses its own rural definition](/work/rht/states/oregon/)[Pennsylvania
+$197.3M · 27 dispatches · Uses its own rural definition](/work/rht/states/oregon/)[Pennsylvania
 
-$193.3M · 20 dispatches · Defined rural county list](/work/rht/states/pennsylvania/)[Rhode Island
+$193.3M · 21 dispatches · Defined rural county list](/work/rht/states/pennsylvania/)[Rhode Island
 
 $156.2M · 25 dispatches · Defined rural county list](/work/rht/states/rhode-island/)[South Carolina
 
-$200.0M · 12 dispatches · Federal HRSA rural default](/work/rht/states/south-carolina/)[South Dakota
+$200.0M · 13 dispatches · Federal HRSA rural default](/work/rht/states/south-carolina/)[South Dakota
 
 $189.5M · 19 dispatches · Federal HRSA rural default](/work/rht/states/south-dakota/)[Tennessee
 
-$206.9M · 25 dispatches · Federal HRSA rural default](/work/rht/states/tennessee/)[Texas
+$206.9M · 30 dispatches · Federal HRSA rural default](/work/rht/states/tennessee/)[Texas
 
-$281.3M · 27 dispatches · Defined rural county list](/work/rht/states/texas/)[Utah
+$281.3M · 28 dispatches · Defined rural county list](/work/rht/states/texas/)[Utah
 
-$195.7M · 42 dispatches · Uses its own rural definition](/work/rht/states/utah/)[Vermont
+$195.7M · 44 dispatches · Uses its own rural definition](/work/rht/states/utah/)[Vermont
 
 $195.1M · 29 dispatches · Federal HRSA rural default](/work/rht/states/vermont/)[Virginia
 
@@ -47910,11 +47910,11 @@ $189.5M · 21 dispatches · Defined rural county list](/work/rht/states/virginia
 
 $181.3M · 28 dispatches · Federal HRSA rural default](/work/rht/states/washington/)[West Virginia
 
-$199.5M · 53 dispatches · Federal HRSA rural default](/work/rht/states/west-virginia/)[Wisconsin
+$199.5M · 55 dispatches · Federal HRSA rural default](/work/rht/states/west-virginia/)[Wisconsin
 
 $203.7M · 14 dispatches · Uses its own rural definition](/work/rht/states/wisconsin/)[Wyoming
 
-$205.0M · 13 dispatches · Federal HRSA rural default](/work/rht/states/wyoming/)
+$205.0M · 15 dispatches · Federal HRSA rural default](/work/rht/states/wyoming/)
 
 Maintained by **Civic Operator LLC**. Official-source data and dispatch links refresh nightly; profiles are regenerated weekly and reviewed before publication. Last reviewed 2026-12-26. · [Methodology & sources](/work/rht/states/methodology) · [Quarterly reports](/work/rht/quarterly/)
 
@@ -48064,7 +48064,7 @@ Federal award data
 
 Tracker dispatches
 
-16 dated briefs
+18 dated briefs
 
 ## What Alabama committed to measure
 
@@ -48118,7 +48118,7 @@ Eligibility runs on two tracks. **Direct-to-state contracts** are awarded compet
 
 [ARHTP hub →](https://alabamarhtp.com/) [ADECA Funding Opportunities →](https://adeca.alabama.gov/about/funding-opportunities/)
 
-## Activity log · 16 dated briefs
+## Activity log · 18 dated briefs
 
 Chronology of official activity compiled from automated monitoring of state sources, with personal review and verification. Links to primary documents and related [Tracker analysis](https://www.ruralhealthtransformation.life/).
 
@@ -48153,6 +48153,10 @@ Chronology of official activity compiled from automated monitoring of state sour
 2026-05-18[Alabama launches RHTP website](https://www.ruralhealthtransformation.life/p/iowa-vermont-georgia-and-lousiana#%C2%A7alabama-launches-rhtp-website)
 
 2026-05-08[Alabama gets CMS approval and posts a launch timeline](https://www.ruralhealthtransformation.life/p/alabama-gets-cms-approval-and-posts#%C2%A7alabama-gets-cms-approval-and-posts-a-launch-timeline)
+
+2026-04-10[Alabama delivers on RHT](https://www.ruralhealthtransformation.life/p/nebraska-workforce-incentive-program#%C2%A7alabama-delivers-on-rht)
+
+2026-04-08[Wisconsin sets Advisory Committee, Vermont RFP, Colorado Advisory meeting, Big Legislative Moves in Alabama and Iowa](https://www.ruralhealthtransformation.life/p/wisconsin-sets-advisory-committee)
 
 ## Related
 
@@ -48235,7 +48239,7 @@ Federal award data
 
 Tracker dispatches
 
-34 dated briefs
+43 dated briefs
 
 ## What Alaska committed to measure
 
@@ -48283,7 +48287,7 @@ Eligibility runs on two tracks. **Direct-to-state contracts** will go out as com
 
 Grant administration and applications run through the [Alaska Community Foundation grants portal](https://alaskacf.org/grants/); contribute ideas via the DOH Community Input Form and track updates on the [Alaska RHTP hub](https://health.alaska.gov/en/education/rural-health-transformation-program/).
 
-## Activity log · 34 dated briefs
+## Activity log · 43 dated briefs
 
 Chronology of official activity compiled from automated monitoring of state sources, with personal review and verification. Links to primary documents and related [Tracker analysis](https://www.ruralhealthtransformation.life/).
 
@@ -48331,17 +48335,31 @@ Chronology of official activity compiled from automated monitoring of state sour
 
 2026-08-10[Alaska announces its first Rural Health Transformation awards, $4.59 million to 19 projects](https://www.ruralhealthtransformation.life/p/alaska-announces-its-first-rural#%C2%A7alaska-announces-its-first-rural-health-transformation-awards-4-59-million-to-19-projects)
 
+2026-06-26[Legislation Watch: AK](https://www.ruralhealthtransformation.life/p/new-rural-clinical-rotations-expansion#%C2%A7legislation-watch-ak)
+
+2026-06-05[Legislation Watch AK + TN](https://www.ruralhealthtransformation.life/p/west-virginia-remote-monitoring-rfi#%C2%A7legislation-watch-ak-tn)
+
+2026-06-03[Update on Alaska LOIs](https://www.ruralhealthtransformation.life/p/louisiana-oversight-iowa-adds-a-technical#%C2%A7update-on-alaska-lois)
+
 2026-06-02[Alaska posts RHTP Letters of Interest: Summary of Submissions and Outcomes](https://www.ruralhealthtransformation.life/p/south-carolina-tech-catalyst-fund#%C2%A7alaska-posts-rhtp-letters-of-interest-summary-of-submissions-and-outcomes)
+
+2026-05-28[Legislation Watch: TN, AK, NY, CA](https://www.ruralhealthtransformation.life/p/mississippi-posts-cms-award-oklahoma#%C2%A7legislation-watch-tn-ak-ny-ca)
 
 2026-05-26[Alaska LOI update: advancing to full application stage](https://www.ruralhealthtransformation.life/p/big-movements-in-idaho-alaska-new#%C2%A7alaska-loi-update-advancing-to-full-application-stage)
 
 2026-05-19[Alaska: LOI notifications drop ~May 29 as DOH runs back-to-back impact sessions on maternal health and chronic disease](https://www.ruralhealthtransformation.life/p/alaska-loi-notifications-drop-may#%C2%A7alaska-loi-notifications-drop-may-29-as-doh-runs-back-to-back-impact-sessions-on-maternal-health-and-chronic-disease)
 
+2026-05-11[News: Alaska Legislature asks federal government for more flexibility on rural health funding (Alaska Public Media)](https://www.ruralhealthtransformation.life/p/nevada-out-with-30m-rfp-for-chronic#%C2%A7news-alaska-legislature-asks-federal-government-for-more-flexibility-on-rural-health-funding-alaska-public-media)
+
 2026-05-11[Alaska schedules Impacts Series webinars.](https://www.ruralhealthtransformation.life/p/nevada-out-with-30m-rfp-for-chronic#%C2%A7alaska-schedules-impacts-series-webinars)
+
+2026-05-07[Legislation watch: Alaska - Nebraska - Hawaii moving](https://www.ruralhealthtransformation.life/p/three-big-rfps-from-maryland-oklahoma#%C2%A7legislation-watch-alaska-nebraska-hawaii-moving)
 
 2026-05-04[Alaska is holding an RHTP Regional Meeting tomorrow](https://www.ruralhealthtransformation.life/p/utah-posts-15m-vbc-rfp-iowa-hub-round#%C2%A7alaska-is-holding-an-rhtp-regional-meeting-tomorrow)
 
 2026-04-29[Alaska launches Session 2 of RHTP Impacts Webinar Series](https://www.ruralhealthtransformation.life/p/details-on-californias-2336m-rht#%C2%A7alaska-launches-session-2-of-rhtp-impacts-webinar-series)
+
+2026-04-13[Alaska advances](https://www.ruralhealthtransformation.life/p/icymi-action-in-oregon#%C2%A7alaska-advances)
 
 2026-03-27[Alaska posts new video of RHTP impacts session #1: Strengthen Workforce](https://www.ruralhealthtransformation.life/p/minnesota-rfp-new-hampshire-go-north#%C2%A7alaska-posts-new-video-of-rhtp-impacts-session-1-strengthen-workforce)
 
@@ -48354,6 +48372,10 @@ Chronology of official activity compiled from automated monitoring of state sour
 2026-03-07[Alaska publishes FAQ for preparation of LOIs](https://www.ruralhealthtransformation.life/p/alaska-faq-colorado-advisory-meeting#%C2%A7alaska-publishes-faq-for-preparation-of-lois)
 
 2026-03-04[Alaska Public Comments Due March 12, 2026](https://www.ruralhealthtransformation.life/p/south-dakota-2nd-round-rfps-and-alaska#%C2%A7alaska-public-comments-due-march-12-2026)
+
+2026-02-26[Alaska updates Advisory Council Charter](https://www.ruralhealthtransformation.life/p/kansas-grant-opportunities-alaska#%C2%A7alaska-updates-advisory-council-charter)
+
+2026-02-25[Alasksa added more initiatives and more detail](https://www.ruralhealthtransformation.life/p/alasksa-new-initiative-details-and#%C2%A7alasksa-added-more-initiatives-and-more-detail)
 
 ## Related
 
@@ -48432,7 +48454,7 @@ Federal award data
 
 Tracker dispatches
 
-10 dated briefs
+11 dated briefs
 
 ## What Arizona committed to measure
 
@@ -48482,7 +48504,7 @@ Eligibility runs on two tracks. **Direct-to-state contracts** go out as competit
 
 Track opportunities on the [AHCCCS RHTP hub](https://www.azahcccs.gov/AHCCCS/Initiatives/RHTP/) and the [Grants Administration portal](https://www.azahcccs.gov/Resources/Grants/GrantsAdministration.html); attend the regional “Share Your Voice” meetings to shape priorities before more solicitations drop; and request a letter of support from the **Arizona Center for Rural Health** (as State Office of Rural Health) by sending them a link to an open funding opportunity.
 
-## Activity log · 10 dated briefs
+## Activity log · 11 dated briefs
 
 Chronology of official activity compiled from automated monitoring of state sources, with personal review and verification. Links to primary documents and related [Tracker analysis](https://www.ruralhealthtransformation.life/).
 
@@ -48501,6 +48523,8 @@ Chronology of official activity compiled from automated monitoring of state sour
 2026-04-28[Arizona’s Revised Budget Narrative 2.17.2026 has the detail you need](https://www.ruralhealthtransformation.life/p/oklahoma-15m-nofo-iowa-network-of#%C2%A7arizona-s-revised-budget-narrative-2-17-2026-has-the-detail-you-need)
 
 2026-04-16[Arizona publishes summary](https://www.ruralhealthtransformation.life/p/ohio-rfp-washington-director-arizona#%C2%A7arizona-publishes-summary)
+
+2026-04-01[Rhode Island details, Vermont mobile unit RFP, Teneessee info session today, Legislation Watch IA, AZ, & ID](https://www.ruralhealthtransformation.life/p/rhode-island-details-vermont-mobile)
 
 2026-03-31[Arizona launches Health Care Cost Containment System RHTP hub](https://www.ruralhealthtransformation.life/p/arizona-launches-rhtp-hub-kansas#%C2%A7arizona-launches-health-care-cost-containment-system-rhtp-hub)
 
@@ -48583,7 +48607,7 @@ Federal award data
 
 Tracker dispatches
 
-10 dated briefs
+11 dated briefs
 
 ## What Arkansas committed to measure
 
@@ -48636,7 +48660,7 @@ Eligibility runs on two tracks. **Direct-to-state contracts** go out competitive
 
 [Arkansas RHTP hub →](https://arkansasrhtp.com/) [Application portal →](https://arkansasrhtp.com/resources/)
 
-## Activity log · 10 dated briefs
+## Activity log · 11 dated briefs
 
 Chronology of official activity compiled from automated monitoring of state sources, with personal review and verification. Links to primary documents and related [Tracker analysis](https://www.ruralhealthtransformation.life/).
 
@@ -48657,6 +48681,8 @@ Chronology of official activity compiled from automated monitoring of state sour
 2026-06-13[Arkansas posts details on $27M RISE (Recruitment, Innovation, Skills, and Education for Arkansas Healthcare) NOFO two days early](https://www.ruralhealthtransformation.life/p/arkansas-posts-rise-recruitment-innovation#%C2%A7arkansas-posts-details-on-27m-rise-recruitment-innovation-skills-and-education-for-arkansas-healthcare-nofo-two-days-early)
 
 2026-06-09[Arkansas launches PACT, $4.6M available, due July 10](https://www.ruralhealthtransformation.life/p/arkansas-launches-46m-pact-oklahoma#%C2%A7arkansas-launches-pact-4-6m-available-due-july-10)
+
+2026-05-29[Arksansas out with a rollout timeline](https://www.ruralhealthtransformation.life/p/west-virginia-rfp-1-webinar-today#%C2%A7arksansas-out-with-a-rollout-timeline)
 
 2026-05-06[Arkansas ramps up engagement with $55.6M THRIVE award process soon](https://www.ruralhealthtransformation.life/p/new-engagement-and-vendor-opportunities#%C2%A7arkansas-ramps-up-engagement-with-55-6m-thrive-award-process-soon)
 
@@ -48743,7 +48769,7 @@ Federal award data
 
 Tracker dispatches
 
-28 dated briefs
+36 dated briefs
 
 ## What California committed to measure
 
@@ -48789,7 +48815,7 @@ Eligibility runs on two tracks. **Direct-to-state contracts** go out as competit
 
 Track opportunities on the [CalRHT funding page](https://hcai.ca.gov/rural-health/calrht/funding/), join the [HCAI mailing list](https://hcai.ca.gov/mailing-list/), and email a resume and expression of interest to [CalRHT@hcai.ca.gov](mailto:CalRHT@hcai.ca.gov) to be considered for the Rural Health Policy Council.
 
-## Activity log · 28 dated briefs
+## Activity log · 36 dated briefs
 
 Chronology of official activity compiled from automated monitoring of state sources, with personal review and verification. Links to primary documents and related [Tracker analysis](https://www.ruralhealthtransformation.life/).
 
@@ -48829,7 +48855,23 @@ Chronology of official activity compiled from automated monitoring of state sour
 
 2026-07-17[California update: two open grants due August 14](https://www.ruralhealthtransformation.life/p/montana-launches-4m-in-rural-ems#%C2%A7california-update-two-open-grants-due-august-14)
 
+2026-07-01[Legislation Watch: MO, NJ, CA](https://www.ruralhealthtransformation.life/p/wyoming-published-their-rht-application#%C2%A7legislation-watch-mo-nj-ca)
+
+2026-06-27[Legislation Watch: California’s HCAI gets more power](https://www.ruralhealthtransformation.life/p/utahs-webinar-from-yesterday-revealed#%C2%A7legislation-watch-california-s-hcai-gets-more-power)
+
 2026-06-25[California launches dedicated CalRHT page: see analysis & review](https://www.ruralhealthtransformation.life/p/west-virginia-out-with-24m-on-nutrition#%C2%A7california-launches-dedicated-calrht-page-see-analysis-and-review)
+
+2026-06-23[Legislation Watch: CA and DE](https://www.ruralhealthtransformation.life/p/west-virginia-opens-worksite-clinic#%C2%A7legislation-watch-ca-and-de)
+
+2026-06-17[Legislation Watch: CA, IL, and the Blue RHT Pattern](https://www.ruralhealthtransformation.life/p/mississippi-opens-91m-across-three#%C2%A7legislation-watch-ca-il-and-the-blue-rht-pattern)
+
+2026-06-12[Legislation Watch: CA](https://www.ruralhealthtransformation.life/p/new-york-releases-76m-rural-community#%C2%A7legislation-watch-ca)
+
+2026-06-08[Legislation Watch & Funding Alert: New California bill would clear path for nonprofit to administer California’s RHT](https://www.ruralhealthtransformation.life/p/new-california-bill-would-clear-path#%C2%A7legislation-watch-and-funding-alert-new-california-bill-would-clear-path-for-nonprofit-to-administer-california-s-rht)
+
+2026-05-29[Legislation Watch: MO, NY, CA](https://www.ruralhealthtransformation.life/p/west-virginia-rfp-1-webinar-today#%C2%A7legislation-watch-mo-ny-ca)
+
+2026-05-28[Legislation Watch: TN, AK, NY, CA](https://www.ruralhealthtransformation.life/p/mississippi-posts-cms-award-oklahoma#%C2%A7legislation-watch-tn-ak-ny-ca)
 
 2026-04-29[California publishes webinar video and slides](https://www.ruralhealthtransformation.life/p/details-on-californias-2336m-rht#%C2%A7california-publishes-webinar-video-and-slides)
 
@@ -48932,7 +48974,7 @@ Federal award data
 
 Tracker dispatches
 
-44 dated briefs
+45 dated briefs
 
 ## What Colorado committed to measure
 
@@ -48989,7 +49031,7 @@ Eligibility runs on two tracks. **Direct-to-state contracts** go out as competit
 
 Track opportunities on the [HCPF RHTP hub](https://hcpf.colorado.gov/rural-health-transformation-program) and the [RFA application portal](https://coloradorhtp-rfa.my.site.com/apply/s/), and complete the state's vendor interest survey to be listed for partnerships.
 
-## Activity log · 44 dated briefs
+## Activity log · 45 dated briefs
 
 Chronology of official activity compiled from automated monitoring of state sources, with personal review and verification. Links to primary documents and related [Tracker analysis](https://www.ruralhealthtransformation.life/).
 
@@ -49016,6 +49058,8 @@ Chronology of official activity compiled from automated monitoring of state sour
 2026-08-27[Colorado Raises Its Capital Cap to 20% and Warns Grantees About Unspent Money](https://www.ruralhealthtransformation.life/p/missouri-extends-ifb-dss26015-01#%C2%A7colorado-raises-its-capital-cap-to-20-and-warns-grantees-about-unspent-money)
 
 2026-08-06[Colorado closes its RHTP RFA; award announcements set for September](https://www.ruralhealthtransformation.life/p/north-dakota-opens-non-emergency#%C2%A7colorado-closes-its-rhtp-rfa-award-announcements-set-for-september)
+
+2026-07-28[In brief: CO, OK, ND, WY](https://www.ruralhealthtransformation.life/p/west-virginias-10m-value-based-care#%C2%A7in-brief-co-ok-nd-wy)
 
 2026-07-23[Colorado publishes FAQ for Final Application Push and New Program Guidance](https://www.ruralhealthtransformation.life/p/utah-opens-185m-shift-32-rural-health#%C2%A7colorado-publishes-faq-for-final-application-push-and-new-program-guidance)
 
@@ -49305,7 +49349,7 @@ Federal award data
 
 Tracker dispatches
 
-6 dated briefs
+9 dated briefs
 
 ## What Delaware committed to measure
 
@@ -49360,7 +49404,7 @@ Eligibility runs on two tracks. **Direct-to-state contracts** go out as competit
 
 Track and respond to opportunities on the [Delaware bids portal](https://bids.delaware.gov) and follow the [RHTP hub](https://dhss.delaware.gov/dph/rural-health-transformation-program/).
 
-## Activity log · 6 dated briefs
+## Activity log · 9 dated briefs
 
 Chronology of official activity compiled from automated monitoring of state sources, with personal review and verification. Links to primary documents and related [Tracker analysis](https://www.ruralhealthtransformation.life/).
 
@@ -49369,6 +49413,12 @@ Chronology of official activity compiled from automated monitoring of state sour
 2026-10-20[Delaware puts more than $1 million into two first-year medical student awards and an expected 61 GME housing and relocation awards](https://www.ruralhealthtransformation.life/p/california-opens-the-uci-calrht-tnt#%C2%A7delaware-puts-more-than-1-million-into-two-first-year-medical-student-awards-and-an-expected-61-gme-housing-and-relocation-awards)
 
 2026-09-25[Delaware awards $22.69 million to its three FQHCs](https://www.ruralhealthtransformation.life/p/arkansas-awards-5468506884-in-year#%C2%A7delaware-awards-22-69-million-to-its-three-fqhcs)
+
+2026-06-23[Legislation Watch: CA and DE](https://www.ruralhealthtransformation.life/p/west-virginia-opens-worksite-clinic#%C2%A7legislation-watch-ca-and-de)
+
+2026-06-23[Deep Dive: Delaware](https://www.ruralhealthtransformation.life/p/west-virginia-opens-worksite-clinic#%C2%A7deep-dive-delaware)
+
+2026-06-20[Legislation Watch: Delaware legislates two RHT programs](https://www.ruralhealthtransformation.life/p/utah-reopens-rise-22-vemont-is-back#%C2%A7legislation-watch-delaware-legislates-two-rht-programs)
 
 2026-05-15[Delaware moves diabetes pilot RFP forward with enabling legislation](https://www.ruralhealthtransformation.life/p/wv-posts-16m-match-rfp-for-upskilling#%C2%A7delaware-moves-diabetes-pilot-rfp-forward-with-enabling-legislation)
 
@@ -49451,7 +49501,7 @@ Federal award data
 
 Tracker dispatches
 
-13 dated briefs
+14 dated briefs
 
 ## Questions & answers
 
@@ -49502,7 +49552,7 @@ Eligibility runs on two tracks. **Direct-to-state contracts** go out as competit
 
 Find and respond to solicitations on [MyFloridaMarketplace](https://vendor.myfloridamarketplace.com/search/bids) (search “RHTP”), and track updates on the [AHCA RHTP hub](https://ahca.myflorida.com/rural-health-transformation-program.html).
 
-## Activity log · 13 dated briefs
+## Activity log · 14 dated briefs
 
 Chronology of official activity compiled from automated monitoring of state sources, with personal review and verification. Links to primary documents and related [Tracker analysis](https://www.ruralhealthtransformation.life/).
 
@@ -49511,6 +49561,8 @@ Chronology of official activity compiled from automated monitoring of state sour
 2026-12-09[Florida‘s Year 2 Budget Narrative pays continuing subrecipients 75% of their Year 1 awards and puts $42.3 million into new competitive rounds](https://www.ruralhealthtransformation.life/p/floridas-year-2-budget-narrative#%C2%A7florida-s-year-2-budget-narrative-pays-continuing-subrecipients-75-of-their-year-1-awards-and-puts-42-3-million-into-new-competitive-rounds)
 
 2026-11-19[Florida‘s TA contractor ICF posts Connecting Grant Requirements to Your RHTP Award, its onboarding deck for subawardees, with eight named TA liaisons](https://www.ruralhealthtransformation.life/p/missouri-opens-the-digital-backbone#%C2%A7florida-s-ta-contractor-icf-posts-connecting-grant-requirements-to-your-rhtp-award-its-onboarding-deck-for-subawardees-with-eight-named-ta-liaisons)
+
+2026-10-26[CMS puts Florida at $193.7 million to 45 organizations in press release](https://www.ruralhealthtransformation.life/p/virginias-thomas-jefferson-planning#%C2%A7cms-puts-florida-at-193-7-million-to-45-organizations-in-press-release)
 
 2026-10-16[Florida posts its Year 1 Annual Report: $10.2 million obligated by July 31, against $188.2 million in intents to award](https://www.ruralhealthtransformation.life/p/rhode-islands-health-center-association#%C2%A7florida-posts-its-year-1-annual-report-10-2-million-obligated-by-july-31-against-188-2-million-in-intents-to-award)
 
@@ -49767,7 +49819,7 @@ Federal award data
 
 Tracker dispatches
 
-5 dated briefs
+6 dated briefs
 
 ## Questions & answers
 
@@ -49815,7 +49867,7 @@ Eligibility is expected to run on two tracks. **Direct-to-state contracts** go o
 
 [Hawaii RHTP hub →](https://engage.hawaii.gov/rhtp/) [Email the program →](mailto:doh.opcpdh@doh.hawaii.gov)
 
-## Activity log · 5 dated briefs
+## Activity log · 6 dated briefs
 
 Chronology of official activity compiled from automated monitoring of state sources, with personal review and verification. Links to primary documents and related [Tracker analysis](https://www.ruralhealthtransformation.life/).
 
@@ -49828,6 +49880,8 @@ Chronology of official activity compiled from automated monitoring of state sour
 2026-10-05[Hawaii names Healthcare Association of Hawaii and Physicians of Southwest Washington for its two RVBI statewide contracts](https://www.ruralhealthtransformation.life/p/rhtp-q3-2026-quarterly-report#%C2%A7hawaii-names-healthcare-association-of-hawaii-and-physicians-of-southwest-washington-for-its-two-rvbi-statewide-contracts)
 
 2026-09-01[Hawaii names $75 million of its $188.9 million, as CMS announces $58 million to Deliver New Ambulances and Upgrade Emergency Communications Systems Across Hawaii and SHPDA awards $](https://www.ruralhealthtransformation.life/p/mississippi-announces-the-first-round#%C2%A7hawaii-names-75-million-of-its-188-9-million-as-cms-announces-58-million-to-deliver-new-ambulances-and-upgrade-emergency-communications-systems-across-hawaii-and-shpda-awards-17-million-to-the-hawaii-primary-care-association)
+
+2026-05-07[Legislation watch: Alaska - Nebraska - Hawaii moving](https://www.ruralhealthtransformation.life/p/three-big-rfps-from-maryland-oklahoma#%C2%A7legislation-watch-alaska-nebraska-hawaii-moving)
 
 ## Related
 
@@ -49908,7 +49962,7 @@ Federal award data
 
 Tracker dispatches
 
-38 dated briefs
+41 dated briefs
 
 ## How Idaho defines rural
 
@@ -49966,7 +50020,7 @@ Track opportunities on the [Idaho RHTP funding-opportunities page](https://healt
 
 [Idaho DHW Rural Health Transformation Program →](https://healthandwelfare.idaho.gov/providers/rural-health-transformation-program-grant/about-rural-health-transformation-program-grant)
 
-## Activity log · 38 dated briefs
+## Activity log · 41 dated briefs
 
 Chronology of official activity compiled from automated monitoring of state sources, with personal review and verification. Links to primary documents and related [Tracker analysis](https://www.ruralhealthtransformation.life/).
 
@@ -49981,6 +50035,8 @@ Chronology of official activity compiled from automated monitoring of state sour
 2026-11-17[Idaho opens Idaho Rural Health Transformation Vendor-Subawardee Resources and a November 20 forum](https://www.ruralhealthtransformation.life/p/kansas-puts-hyve-health-and-revsupport#%C2%A7idaho-opens-idaho-rural-health-transformation-vendor-subawardee-resources-and-a-november-20-forum)
 
 2026-11-03[Idaho schedules a Rural Health Extenders Webinar for November 9](https://www.ruralhealthtransformation.life/p/nevada-opens-108-million-in-rural#%C2%A7idaho-schedules-a-rural-health-extenders-webinar-for-november-9)
+
+2026-10-29[CMS says Idaho has committed all of its nearly $186 million in press release](https://www.ruralhealthtransformation.life/p/nebraska-opens-netech-cohort-1-250000#%C2%A7cms-says-idaho-has-committed-all-of-its-nearly-186-million-in-press-release)
 
 2026-10-22[Idaho names 114 awards worth $180.7 million in its list of awardees as of Oct. 16](https://www.ruralhealthtransformation.life/p/idaho-names-114-awards-worth-1807#%C2%A7idaho-names-114-awards-worth-180-7-million-in-its-list-of-awardees-as-of-oct-16)
 
@@ -50043,6 +50099,10 @@ Chronology of official activity compiled from automated monitoring of state sour
 2026-05-26[Idaho puts out a detailed procurement overview](https://www.ruralhealthtransformation.life/p/big-movements-in-idaho-alaska-new#%C2%A7idaho-puts-out-a-detailed-procurement-overview)
 
 2026-04-30[Idaho posts slides from a legislative update](https://www.ruralhealthtransformation.life/p/pas-25m-rapid-response-spending-starts#%C2%A7idaho-posts-slides-from-a-legislative-update)
+
+2026-04-01[Rhode Island details, Vermont mobile unit RFP, Teneessee info session today, Legislation Watch IA, AZ, & ID](https://www.ruralhealthtransformation.life/p/rhode-island-details-vermont-mobile)
+
+2026-03-25[Alaska preliminary LOI summary, Colorado Advisory meeting is today, Missouri announces RHT leader, South Carolina RFPs 4/2/2026, Legislation Watch ID, MS, and U.S. Senate](https://www.ruralhealthtransformation.life/p/alaska-preliminary-loi-summary-colorado)
 
 2026-03-03[Idaho added more detail on initaitives](https://www.ruralhealthtransformation.life/p/north-carolina-rfa-north-dakota-budget#%C2%A7idaho-added-more-detail-on-initaitives)
 
@@ -50123,7 +50183,7 @@ Federal award data
 
 Tracker dispatches
 
-3 dated briefs
+8 dated briefs
 
 ## Questions & answers
 
@@ -50163,15 +50223,25 @@ Eligibility runs on two tracks. **Direct-to-state contracts** and NOFOs (now in 
 
 Illinois has not yet stood up a single central RFP portal; watch the [HFS RHTP hub](https://hfs.illinois.gov/info/fedresctr/ruralhealthtp.html) for NOFO releases and direct questions to the IDPH Center for Rural Health at [dph.crh@illinois.gov](mailto:dph.crh@illinois.gov).
 
-## Activity log · 3 dated briefs
+## Activity log · 8 dated briefs
 
 Chronology of official activity compiled from automated monitoring of state sources, with personal review and verification. Links to primary documents and related [Tracker analysis](https://www.ruralhealthtransformation.life/).
 
+2026-11-12[CMS posts its State Programmatic Snapshots for Budget Period 2, and Illinois and Oregon each drop a policy commitment](https://www.ruralhealthtransformation.life/p/arkansass-baxter-health-opens-three#%C2%A7cms-posts-its-state-programmatic-snapshots-for-budget-period-2-and-illinois-and-oregon-each-drop-a-policy-commitment)
+
+2026-09-03[llinois: ICAHN opens the first door on its $50 million, and it’s for a vendor, not a hospital](https://www.ruralhealthtransformation.life/p/llinois-icahn-opens-the-first-door#%C2%A7llinois-icahn-opens-the-first-door-on-its-50-million-and-it-s-for-a-vendor-not-a-hospital)
+
+2026-09-03[What this says about the Illinois approach](https://www.ruralhealthtransformation.life/p/llinois-icahn-opens-the-first-door#%C2%A7what-this-says-about-the-illinois-approach)
+
 2026-06-19[Illinois passes budget including RHTP funds](https://www.ruralhealthtransformation.life/p/colorado-opens-rfa-portal-tennessee#%C2%A7illinois-passes-budget-including-rhtp-funds)
+
+2026-06-17[Legislation Watch: CA, IL, and the Blue RHT Pattern](https://www.ruralhealthtransformation.life/p/mississippi-opens-91m-across-three#%C2%A7legislation-watch-ca-il-and-the-blue-rht-pattern)
 
 2026-05-21[Illinois publishes Eligibility Criteria and Rurality Threshold Methodology and Eligible Hospitals](https://www.ruralhealthtransformation.life/p/alabama-timeline-illinois-hospital#%C2%A7illinois-publishes-eligibility-criteria-and-rurality-threshold-methodology-and-eligible-hospitals)
 
 2026-04-07[Illinois adds detailed presentation](https://www.ruralhealthtransformation.life/p/illinois-and-tennessee-add-deep-program#%C2%A7illinois-adds-detailed-presentation)
+
+2026-02-21[Iowa awards, Illinois narrative, and Kentucky program details](https://www.ruralhealthtransformation.life/p/iowa-award-illinois-narrative-and#%C2%A7illinois)
 
 ## Related
 
@@ -50417,7 +50487,7 @@ Federal award data
 
 Tracker dispatches
 
-19 dated briefs
+24 dated briefs
 
 ## What Iowa committed to measure
 
@@ -50472,7 +50542,7 @@ Track opportunities on the [Iowa HHS funding-opportunities portal](https://hhs.i
 
 [Healthy Hometowns — Iowa RHTP →](https://hhs.iowa.gov/initiatives/healthy-hometowns-iowas-rural-health-transformation-plan)
 
-## Activity log · 19 dated briefs
+## Activity log · 24 dated briefs
 
 Chronology of official activity compiled from automated monitoring of state sources, with personal review and verification. Links to primary documents and related [Tracker analysis](https://www.ruralhealthtransformation.life/).
 
@@ -50481,6 +50551,8 @@ Chronology of official activity compiled from automated monitoring of state sour
 2026-09-22[Iowa releases RFP # COMPADM26007 for Cardiovascular Health Hub Program, $33,361,333](https://www.ruralhealthtransformation.life/p/iowa-releases-cardiovascular-health#%C2%A7iowa-releases-rfp-compadm26007-for-cardiovascular-health-hub-program-33-361-333)
 
 2026-08-03[Iowa Deep Dive: The First State to Award Is Now the First to Force a Choice](https://www.ruralhealthtransformation.life/p/wyoming-closes-rfa-new-hampshire#%C2%A7iowa-deep-dive-the-first-state-to-award-is-now-the-first-to-force-a-choice)
+
+2026-08-03[What makes Iowa unusual: the mechanics with teeth](https://www.ruralhealthtransformation.life/p/wyoming-closes-rfa-new-hampshire#%C2%A7what-makes-iowa-unusual-the-mechanics-with-teeth)
 
 2026-07-16[Iowa Just Put $328M(?) out — first deadline (LOI) is August 10](https://www.ruralhealthtransformation.life/p/iowa-just-put-328m-out-first-deadline#%C2%A7iowa-just-put-328m-out-first-deadline-loi-is-august-10)
 
@@ -50512,7 +50584,15 @@ Chronology of official activity compiled from automated monitoring of state sour
 
 2026-04-15[Iowa publishes six new Notices of Intent to Release](https://www.ruralhealthtransformation.life/p/new-hampshire-issue-new-25m-evaluation#%C2%A7iowa-publishes-six-new-notices-of-intent-to-release)
 
+2026-04-08[Wisconsin sets Advisory Committee, Vermont RFP, Colorado Advisory meeting, Big Legislative Moves in Alabama and Iowa](https://www.ruralhealthtransformation.life/p/wisconsin-sets-advisory-committee)
+
+2026-04-07[Illinois and Tennessee add deep program details & RFP schedules + Legislation Watch IA & WV](https://www.ruralhealthtransformation.life/p/illinois-and-tennessee-add-deep-program)
+
+2026-04-01[Rhode Island details, Vermont mobile unit RFP, Teneessee info session today, Legislation Watch IA, AZ, & ID](https://www.ruralhealthtransformation.life/p/rhode-island-details-vermont-mobile)
+
 2026-03-02[Iowa posted workforce recruitment RFP on 2/27/2026](https://www.ruralhealthtransformation.life/p/kansas-complete-budget-details-nevada#%C2%A7iowa-posted-workforce-recruitment-rfp-on-2-27-2026)
+
+2026-02-21[Iowa awards, Illinois narrative, and Kentucky program details](https://www.ruralhealthtransformation.life/p/iowa-award-illinois-narrative-and#%C2%A7iowa)
 
 ## Related
 
@@ -50679,8 +50759,6 @@ Chronology of official activity compiled from automated monitoring of state sour
 
 2026-08-04[Kansas opens the Dementia-Related Behavioral Supports in Rural Nursing Facilities Pilot RFA](https://www.ruralhealthtransformation.life/p/west-virginia-doubles-the-ceiling#%C2%A7kansas-opens-the-dementia-related-behavioral-supports-in-rural-nursing-facilities-pilot-rfa)
 
-2026-08-04[Kansas opens the Dementia-Related Behavioral Supports in Rural Nursing Facilities Pilot RFA](https://www.ruralhealthtransformation.life/p/west-virginia-doubles-the-ceiling#%C2%A7kansas-opens-the-dementia-related-behavioral-supports-in-rural-nursing-facilities-pilot-rfa)
-
 2026-07-21[Kansas debuts a set of four finance-and-revenue RFPs](https://www.ruralhealthtransformation.life/p/california-opens-ehr-modernization#%C2%A7kansas-debuts-a-set-of-four-finance-and-revenue-rfps)
 
 2026-07-17[Kansas issues Healthworks CVO RFP](https://www.ruralhealthtransformation.life/p/montana-launches-4m-in-rural-ems#%C2%A7kansas-issues-healthworks-cvo-rfp)
@@ -50712,6 +50790,8 @@ Chronology of official activity compiled from automated monitoring of state sour
 2026-05-27[Kansas will post Community Health Worker + Accountable Food is Medicine Program Funding Opportunity May 29](https://www.ruralhealthtransformation.life/p/mississippi-opens-up-colorado-posts#%C2%A7kansas-will-post-community-health-worker-accountable-food-is-medicine-program-funding-opportunity-may-29)
 
 2026-04-18[Kansas adds Participation Agreeements](https://www.ruralhealthtransformation.life/p/indiana-prohibits-sub-recipients#%C2%A7kansas-adds-participation-agreeements)
+
+2026-04-13[Kansas veto override](https://www.ruralhealthtransformation.life/p/icymi-action-in-oregon#%C2%A7kansas-veto-override)
 
 2026-03-31[Kansas publishes info from yesterday’s Evidence-Based Practice Program webinar](https://www.ruralhealthtransformation.life/p/arizona-launches-rhtp-hub-kansas#%C2%A7kansas-publishes-info-from-yesterday-s-evidence-based-practice-program-webinar)
 
@@ -50800,7 +50880,7 @@ Federal award data
 
 Tracker dispatches
 
-16 dated briefs
+18 dated briefs
 
 ## What Kentucky committed to measure
 
@@ -50850,7 +50930,7 @@ Track open opportunities on the [Request for Applications page](https://ruralhea
 
 [Kentucky RHTP funding opportunities →](https://ruralhealthplan.ky.gov/Pages/Request_For_Applications.aspx)
 
-## Activity log · 16 dated briefs
+## Activity log · 18 dated briefs
 
 Chronology of official activity compiled from automated monitoring of state sources, with personal review and verification. Links to primary documents and related [Tracker analysis](https://www.ruralhealthtransformation.life/).
 
@@ -50882,9 +50962,13 @@ Chronology of official activity compiled from automated monitoring of state sour
 
 2026-05-05[Kentucky publishes RHT $10M Opportunity to Establish or Expand Accredited Dental Hygiene Programs RFA](https://www.ruralhealthtransformation.life/p/montana-advisory-and-rfi-michigans#%C2%A7kentucky-publishes-rht-10m-opportunity-to-establish-or-expand-accredited-dental-hygiene-programs-rfa)
 
+2026-04-24[Legislation Watch: Kentucky and Missouri move forward](https://www.ruralhealthtransformation.life/p/pennsylvania-pushes-a-25m-time-sensitive#%C2%A7legislation-watch-kentucky-and-missouri-move-forward)
+
 2026-03-20[Kentucky adds to nav and refers to their approved plan](https://www.ruralhealthtransformation.life/p/california-faq-kentucky-plan-approval#%C2%A7kentucky-adds-to-nav-and-refers-to-their-approved-plan)
 
 2026-02-24[Kentucky added award details](https://www.ruralhealthtransformation.life/p/florida-webinar-on-youtube-new-details#%C2%A7kentucky-added-award-details)
+
+2026-02-21[Iowa awards, Illinois narrative, and Kentucky program details](https://www.ruralhealthtransformation.life/p/iowa-award-illinois-narrative-and#%C2%A7kentucky)
 
 ## Related
 
@@ -50963,7 +51047,7 @@ Federal award data
 
 Tracker dispatches
 
-21 dated briefs
+23 dated briefs
 
 ## How Louisiana defines rural
 
@@ -51019,7 +51103,7 @@ Eligibility runs on two tracks. **Direct-to-state contracts** go out as competit
 
 Track opportunities on the [LA RHTP funding-opportunities page](https://ldh.la.gov/page/rhtp-funding-opportunities), watch for vendor showcases co-hosted with the Louisiana Rural Health Association, and monitor the [program hub](https://ldh.la.gov/page/rural-health-transformation-program).
 
-## Activity log · 21 dated briefs
+## Activity log · 23 dated briefs
 
 Chronology of official activity compiled from automated monitoring of state sources, with personal review and verification. Links to primary documents and related [Tracker analysis](https://www.ruralhealthtransformation.life/).
 
@@ -51059,11 +51143,15 @@ Chronology of official activity compiled from automated monitoring of state sour
 
 2026-06-03[Louisiana Senate formalizes oversight](https://www.ruralhealthtransformation.life/p/louisiana-oversight-iowa-adds-a-technical#%C2%A7louisiana-senate-formalizes-oversight)
 
+2026-06-02[Legislation Watch: Louisiana Senate adds RHTP reporting](https://www.ruralhealthtransformation.life/p/south-carolina-tech-catalyst-fund#%C2%A7legislation-watch-louisiana-senate-adds-rhtp-reporting)
+
 2026-06-02[Louisiana surveys are indications of future opportunities](https://www.ruralhealthtransformation.life/p/south-carolina-tech-catalyst-fund#%C2%A7louisiana-surveys-are-indications-of-future-opportunities)
 
 2026-06-01[Louisiana calls for vendors](https://www.ruralhealthtransformation.life/p/kansas-posts-awards-and-rfa-north#%C2%A7louisiana-calls-for-vendors)
 
 2026-05-18[Louisiana RHT Summit and vendor registration](https://www.ruralhealthtransformation.life/p/iowa-vermont-georgia-and-lousiana#%C2%A7louisiana-rht-summit-and-vendor-registration)
+
+2026-05-18[Lousiana out with $5.63M Rural Clinician Credit Bank opportunitites](https://www.ruralhealthtransformation.life/p/iowa-vermont-georgia-and-lousiana#%C2%A7lousiana-out-with-5-63m-rural-clinician-credit-bank-opportunitites)
 
 ## Related
 
@@ -51705,7 +51793,7 @@ Federal award data
 
 Tracker dispatches
 
-20 dated briefs
+25 dated briefs
 
 ## What Michigan committed to measure
 
@@ -51760,7 +51848,7 @@ Track opportunities in **EGrAMS** via the [MDHHS RHTP hub](https://www.michigan.
 
 [MDHHS Rural Health Transformation Program →](https://www.michigan.gov/mdhhs/assistance-programs/medicaid/rural-health-transformation-program)
 
-## Activity log · 20 dated briefs
+## Activity log · 25 dated briefs
 
 Chronology of official activity compiled from automated monitoring of state sources, with personal review and verification. Links to primary documents and related [Tracker analysis](https://www.ruralhealthtransformation.life/).
 
@@ -51778,6 +51866,8 @@ Chronology of official activity compiled from automated monitoring of state sour
 
 2026-10-14[Michigan says its first grant cycle turned 206 applications into 72 awards worth $48.7 million](https://www.ruralhealthtransformation.life/p/mississippi-opens-a-95-million-electronic#%C2%A7michigan-says-its-first-grant-cycle-turned-206-applications-into-72-awards-worth-48-7-million)
 
+2026-09-29[Michigan tells House appropriators it has $124 million allocated and CMS-approved across 236 subrecipients](https://www.ruralhealthtransformation.life/p/colorado-publishes-its-full-rhtp#%C2%A7michigan-tells-house-appropriators-it-has-124-million-allocated-and-cms-approved-across-236-subrecipients)
+
 2026-09-08[Michigan routes $25.8 million of RHTP to the Department of Labor and Economic Opportunity, $16.7 million to the Office of Rural Prosperity and $9.1 million to the High-Speed Intern](https://www.ruralhealthtransformation.life/p/alaska-funding-announcments-ny-rural#%C2%A7michigan-routes-25-8-million-of-rhtp-to-the-department-of-labor-and-economic-opportunity-16-7-million-to-the-office-of-rural-prosperity-and-9-1-million-to-the-high-speed-internet-office)
 
 2026-08-27[Michigan puts a number on the pipeline in its July 2026 RHTP newsletter: seven GFOs in Budget Period 1, five of them workforce](https://www.ruralhealthtransformation.life/p/missouri-extends-ifb-dss26015-01#%C2%A7michigan-puts-a-number-on-the-pipeline-in-its-july-2026-rhtp-newsletter-seven-gfos-in-budget-period-1-five-of-them-workforce)
@@ -51794,11 +51884,19 @@ Chronology of official activity compiled from automated monitoring of state sour
 
 2026-07-10[Michigan opens $34.2M in rural workforce grants — and bets big on the social-work pipeline](https://www.ruralhealthtransformation.life/p/michigan-opens-342m-in-rural-workforce#%C2%A7michigan-opens-34-2m-in-rural-workforce-grants-and-bets-big-on-the-social-work-pipeline)
 
+2026-07-09[Legislation Watch: NC, MI](https://www.ruralhealthtransformation.life/p/new-mexico-and-west-virginia-add#%C2%A7legislation-watch-nc-mi)
+
+2026-07-07[Legislation Watch: MI](https://www.ruralhealthtransformation.life/p/west-virginia-posts-health-to-prosperity#%C2%A7legislation-watch-mi)
+
 2026-06-11[Michigan pushes list of subrecipients to date](https://www.ruralhealthtransformation.life/p/kansas-out-with-95m-for-ai-and-other#%C2%A7michigan-pushes-list-of-subrecipients-to-date)
 
 2026-06-10[Michigan posts list of 124 subrecipient awards totalling $65M](https://www.ruralhealthtransformation.life/p/michigan-subrecipient-list-mississippi#%C2%A7michigan-posts-list-of-124-subrecipient-awards-totalling-65m)
 
 2026-05-05[Michigan launches dedicated RHTP subrecipients award page w/ $15M appropriated to 6 entities](https://www.ruralhealthtransformation.life/p/montana-advisory-and-rfi-michigans#%C2%A7michigan-launches-dedicated-rhtp-subrecipients-award-page-w-15m-appropriated-to-6-entities)
+
+2026-04-29[Legislation Watch in MI and MO](https://www.ruralhealthtransformation.life/p/details-on-californias-2336m-rht#%C2%A7legislation-watch-in-mi-and-mo)
+
+2026-04-20[Michigan files $1 billion RHTP proposal naming 80+ subrecipients while reserving nearly $600M for competitive bids](https://www.ruralhealthtransformation.life/p/michigan-files-1-billion-rhtp-proposal)
 
 2026-04-18[Michigan publishes Budget Narrative](https://www.ruralhealthtransformation.life/p/indiana-prohibits-sub-recipients#%C2%A7michigan-publishes-budget-narrative)
 
@@ -52018,7 +52116,7 @@ Federal award data
 
 Tracker dispatches
 
-33 dated briefs
+35 dated briefs
 
 ## Questions & answers
 
@@ -52062,7 +52160,7 @@ Eligibility runs on two tracks. **Direct-to-state contracts** go out as competit
 
 Track opportunities on the [MS RHTP Funding Opportunities](https://mississippirhtp.com/funding/) page and the [program hub](https://mississippirhtp.com).
 
-## Activity log · 33 dated briefs
+## Activity log · 35 dated briefs
 
 Chronology of official activity compiled from automated monitoring of state sources, with personal review and verification. Links to primary documents and related [Tracker analysis](https://www.ruralhealthtransformation.life/).
 
@@ -52120,6 +52218,8 @@ Chronology of official activity compiled from automated monitoring of state sour
 
 2026-06-16[Mississippi opens three opportunities](https://www.ruralhealthtransformation.life/p/10-states-published-grant-opportunities#%C2%A7mississippi-opens-three-opportunities)
 
+2026-06-12[In the news: MS and NH](https://www.ruralhealthtransformation.life/p/new-york-releases-76m-rural-community#%C2%A7in-the-news-ms-and-nh)
+
 2026-06-11[Mississippi posts two new opportunities](https://www.ruralhealthtransformation.life/p/kansas-out-with-95m-for-ai-and-other#%C2%A7mississippi-posts-two-new-opportunities)
 
 2026-06-10[Mississippi names contractor for its Comprehensive State Health Plan](https://www.ruralhealthtransformation.life/p/michigan-subrecipient-list-mississippi#%C2%A7mississippi-names-contractor-for-its-comprehensive-state-health-plan)
@@ -52131,6 +52231,8 @@ Chronology of official activity compiled from automated monitoring of state sour
 2026-05-27[Mississippi readies community meetings](https://www.ruralhealthtransformation.life/p/mississippi-opens-up-colorado-posts#%C2%A7mississippi-readies-community-meetings)
 
 2026-04-06[Mississippi](https://www.ruralhealthtransformation.life/p/mississippi-and-maryland-legislation#%C2%A7mississippi)
+
+2026-03-25[Alaska preliminary LOI summary, Colorado Advisory meeting is today, Missouri announces RHT leader, South Carolina RFPs 4/2/2026, Legislation Watch ID, MS, and U.S. Senate](https://www.ruralhealthtransformation.life/p/alaska-preliminary-loi-summary-colorado)
 
 ## Related
 
@@ -52211,7 +52313,7 @@ Federal award data
 
 Tracker dispatches
 
-28 dated briefs
+32 dated briefs
 
 ## What Missouri committed to measure
 
@@ -52269,7 +52371,7 @@ Eligibility runs on two tracks. **Direct-to-state contracts** can go out as comp
 
 Missouri does not run a single central RFP portal; watch the [ToRCH Care hub](https://mydss.mo.gov/mhd/rural-health) and DSS announcements, and direct questions to [ruralhealth@health.mo.gov](mailto:ruralhealth@health.mo.gov).
 
-## Activity log · 28 dated briefs
+## Activity log · 32 dated briefs
 
 Chronology of official activity compiled from automated monitoring of state sources, with personal review and verification. Links to primary documents and related [Tracker analysis](https://www.ruralhealthtransformation.life/).
 
@@ -52326,6 +52428,14 @@ Chronology of official activity compiled from automated monitoring of state sour
 2026-07-18[Missouri announces 27 Hub Anchor awardees and Rural Health Transformation Funding for Home Visiting](https://www.ruralhealthtransformation.life/p/missouri-announces-27-awardees-north#%C2%A7missouri-announces-27-hub-anchor-awardees-and-rural-health-transformation-funding-for-home-visiting)
 
 2026-07-17[Missouri publishes Digital Backbone slides and roadshow updates](https://www.ruralhealthtransformation.life/p/montana-launches-4m-in-rural-ems#%C2%A7missouri-publishes-digital-backbone-slides-and-roadshow-updates)
+
+2026-07-01[Legislation Watch: MO, NJ, CA](https://www.ruralhealthtransformation.life/p/wyoming-published-their-rht-application#%C2%A7legislation-watch-mo-nj-ca)
+
+2026-05-29[Legislation Watch: MO, NY, CA](https://www.ruralhealthtransformation.life/p/west-virginia-rfp-1-webinar-today#%C2%A7legislation-watch-mo-ny-ca)
+
+2026-04-29[Legislation Watch in MI and MO](https://www.ruralhealthtransformation.life/p/details-on-californias-2336m-rht#%C2%A7legislation-watch-in-mi-and-mo)
+
+2026-04-24[Legislation Watch: Kentucky and Missouri move forward](https://www.ruralhealthtransformation.life/p/pennsylvania-pushes-a-25m-time-sensitive#%C2%A7legislation-watch-kentucky-and-missouri-move-forward)
 
 2026-03-25[Missouri appoints Joseph Miller head of RHT](https://www.ruralhealthtransformation.life/p/alaska-preliminary-loi-summary-colorado#%C2%A7missouri-appoints-joseph-miller-head-of-rht)
 
@@ -52601,7 +52711,7 @@ Federal award data
 
 Tracker dispatches
 
-19 dated briefs
+20 dated briefs
 
 ## What Nebraska committed to measure
 
@@ -52647,7 +52757,7 @@ Eligibility runs on two tracks. **Direct-to-state contracts and RFAs** are open 
 
 Track opportunities on the [Nebraska RHTP hub](https://dhhs.ne.gov/Pages/Rural-Health-Transformation.aspx) and the [RFA funding page](https://dhhs.ne.gov/Pages/DHHS-Releases-RFAs-for-RHTP-Funding-Opportunities.aspx), and direct questions to [dhhs.ruralhealth@nebraska.gov](mailto:dhhs.ruralhealth@nebraska.gov).
 
-## Activity log · 19 dated briefs
+## Activity log · 20 dated briefs
 
 Chronology of official activity compiled from automated monitoring of state sources, with personal review and verification. Links to primary documents and related [Tracker analysis](https://www.ruralhealthtransformation.life/).
 
@@ -52676,6 +52786,8 @@ Chronology of official activity compiled from automated monitoring of state sour
 2026-05-21[Nebraska launches two new programs](https://www.ruralhealthtransformation.life/p/alabama-timeline-illinois-hospital#%C2%A7nebraska-launches-two-new-programs)
 
 2026-05-19[Nebraska updates their RFP timeline](https://www.ruralhealthtransformation.life/p/alaska-loi-notifications-drop-may#%C2%A7nebraska-updates-their-rfp-timeline)
+
+2026-05-07[Legislation watch: Alaska - Nebraska - Hawaii moving](https://www.ruralhealthtransformation.life/p/three-big-rfps-from-maryland-oklahoma#%C2%A7legislation-watch-alaska-nebraska-hawaii-moving)
 
 2026-04-10[Nebraska launches Workforce Incentive Program](https://www.ruralhealthtransformation.life/p/nebraska-workforce-incentive-program#%C2%A7nebraska-launches-workforce-incentive-program)
 
@@ -52766,7 +52878,7 @@ Federal award data
 
 Tracker dispatches
 
-25 dated briefs
+26 dated briefs
 
 ## What Nevada committed to measure
 
@@ -52819,7 +52931,7 @@ Eligibility runs on two tracks, and Nevada has been unusually explicit about the
 
 [Nevada RHTP hub →](https://www.nvha.nv.gov/RHTP/)
 
-## Activity log · 25 dated briefs
+## Activity log · 26 dated briefs
 
 Chronology of official activity compiled from automated monitoring of state sources, with personal review and verification. Links to primary documents and related [Tracker analysis](https://www.ruralhealthtransformation.life/).
 
@@ -52842,6 +52954,8 @@ Chronology of official activity compiled from automated monitoring of state sour
 2026-09-18[Nevada‘s Budget Period 2 NCC Budget Narrative puts $174,803,558 into eight solicitations with published open dates](https://www.ruralhealthtransformation.life/p/nevadas-budget-period-2-budget-narrative#%C2%A7nevada-s-budget-period-2-ncc-budget-narrative-puts-174-803-558-into-eight-solicitations-with-published-open-dates)
 
 2026-09-18[Nevada‘s Annual Report-Year 1 shows 280 applications asking for $330.7 million, and one initiative still unlaunched](https://www.ruralhealthtransformation.life/p/nevadas-budget-period-2-budget-narrative#%C2%A7nevada-s-annual-report-year-1-shows-280-applications-asking-for-330-7-million-and-one-initiative-still-unlaunched)
+
+2026-08-07[Nevada discloses six Rural Health Outcomes Accelerator Program awards to the Pahrump Valley Times](https://www.ruralhealthtransformation.life/p/new-mexico-puts-out-22m-rooted-in#%C2%A7nevada-discloses-six-rural-health-outcomes-accelerator-program-awards-to-the-pahrump-valley-times)
 
 2026-07-31[Nevada awards more than $50 million to strengthen its rural healthcare workforce](https://www.ruralhealthtransformation.life/p/nevada-awards-more-than-50-million#%C2%A7nevada-awards-more-than-50-million-to-strengthen-its-rural-healthcare-workforce)
 
@@ -52950,7 +53064,7 @@ Federal award data
 
 Tracker dispatches
 
-26 dated briefs
+28 dated briefs
 
 ## What New Hampshire committed to measure
 
@@ -53000,7 +53114,7 @@ Eligibility runs on two tracks. **Direct-to-state contracts** go out as competit
 
 Watch the [GO-NORTH contracts & awards](https://www.gonorth.nh.gov/contracts-awards) and [apply-for-funds](https://www.gonorth.nh.gov/apply-funds) pages, and track the [DHHS RHTP hub](https://www.dhhs.nh.gov/programs-services/medicaid/rural-health-transformation-program).
 
-## Activity log · 26 dated briefs
+## Activity log · 28 dated briefs
 
 Chronology of official activity compiled from automated monitoring of state sources, with personal review and verification. Links to primary documents and related [Tracker analysis](https://www.ruralhealthtransformation.life/).
 
@@ -53049,6 +53163,10 @@ Chronology of official activity compiled from automated monitoring of state sour
 2026-07-07[New Hampshire chose NORC at the University of Chicago for evaluation](https://www.ruralhealthtransformation.life/p/west-virginia-posts-health-to-prosperity#%C2%A7new-hampshire-chose-norc-at-the-university-of-chicago-for-evaluation)
 
 2026-06-27[New Hampshire publishes Augmented and Virtual Reality (AR/VR) Hardware, Software & Training RFP](https://www.ruralhealthtransformation.life/p/utahs-webinar-from-yesterday-revealed#%C2%A7new-hampshire-publishes-augmented-and-virtual-reality-ar-vr-hardware-software-and-training-rfp)
+
+2026-06-12[In the news: MS and NH](https://www.ruralhealthtransformation.life/p/new-york-releases-76m-rural-community#%C2%A7in-the-news-ms-and-nh)
+
+2026-04-17[New Hampshire Deep Dive: Inside the $204M GO-NORTH Model](https://www.ruralhealthtransformation.life/p/new-hampshire-deep-dive-inside-the)
 
 2026-04-15[New Hampshire’s GO-NORTH program releases its first RFP: Evaluation Services for Rural Health Transformation Grant](https://www.ruralhealthtransformation.life/p/new-hampshire-issue-new-25m-evaluation#%C2%A7new-hampshire-s-go-north-program-releases-its-first-rfp-evaluation-services-for-rural-health-transformation-grant)
 
@@ -53135,7 +53253,7 @@ Federal award data
 
 Tracker dispatches
 
-3 dated briefs
+6 dated briefs
 
 ## Questions & answers
 
@@ -53177,7 +53295,7 @@ Track open opportunities on the state's grant directory and the program hub.
 
 [NJ DOH Grant Programs Directory →](https://healthapps.nj.gov/noticeofgrant/noticegrants.aspx)
 
-## Activity log · 3 dated briefs
+## Activity log · 6 dated briefs
 
 Chronology of official activity compiled from automated monitoring of state sources, with personal review and verification. Links to primary documents and related [Tracker analysis](https://www.ruralhealthtransformation.life/).
 
@@ -53185,7 +53303,13 @@ Chronology of official activity compiled from automated monitoring of state sour
 
 2026-08-01[New Jersey awards $83M across 103 rural health projects](https://www.ruralhealthtransformation.life/p/new-jersey-awards-83m-across-103#%C2%A7new-jersey-awards-83m-across-103-rural-health-projects)
 
+2026-07-03[Legislation Watch: Appropriate New Jersey Appropriation](https://www.ruralhealthtransformation.life/p/new-york-extends-rchi-deadline-and#%C2%A7legislation-watch-appropriate-new-jersey-appropriation)
+
+2026-07-01[Legislation Watch: MO, NJ, CA](https://www.ruralhealthtransformation.life/p/wyoming-published-their-rht-application#%C2%A7legislation-watch-mo-nj-ca)
+
 2026-04-10[New Jersey publishes RFA for Doula Integration in Rural New Jersey](https://www.ruralhealthtransformation.life/p/nebraska-workforce-incentive-program#%C2%A7new-jersey-publishes-rfa-for-doula-integration-in-rural-new-jersey)
+
+2026-02-21[New Jersey posts RFA, and Utah and Wyoming advance implementation](https://www.ruralhealthtransformation.life/p/new-jersey-posts-rfa-and-utah-and#%C2%A7new-jersey)
 
 ## Related
 
@@ -53260,7 +53384,7 @@ Federal award data
 
 Tracker dispatches
 
-30 dated briefs
+34 dated briefs
 
 ## What New Mexico committed to measure
 
@@ -53315,7 +53439,7 @@ Eligibility runs on two tracks. **Direct-to-state contracts** go out as competit
 
 Track the [HCA open-RFP portal](https://www.hca.nm.gov/lookingforinformation/open-rfps/), join the [RHTP updates and distribution list](https://forms.monday.com/forms/8e030d1aba2d00bf39f496544cea29ae?r=use1), and watch the [program hub](https://www.hca.nm.gov/rural-health-transformation-program/).
 
-## Activity log · 30 dated briefs
+## Activity log · 34 dated briefs
 
 Chronology of official activity compiled from automated monitoring of state sources, with personal review and verification. Links to primary documents and related [Tracker analysis](https://www.ruralhealthtransformation.life/).
 
@@ -53347,6 +53471,8 @@ Chronology of official activity compiled from automated monitoring of state sour
 
 2026-07-17[New Mexico posts 8 job openings](https://www.ruralhealthtransformation.life/p/montana-launches-4m-in-rural-ems#%C2%A7new-mexico-posts-8-job-openings)
 
+2026-07-10[New Mexico adds Cost Proposal Templates for Rural Health Innovation Fund](https://www.ruralhealthtransformation.life/p/michigan-opens-342m-in-rural-workforce#%C2%A7new-mexico-adds-cost-proposal-templates-for-rural-health-innovation-fund)
+
 2026-07-09[New Mexico’s RHIF Preproposal Deck Fills in the Numbers and the Calendar](https://www.ruralhealthtransformation.life/p/new-mexico-and-west-virginia-add#%C2%A7new-mexico-s-rhif-preproposal-deck-fills-in-the-numbers-and-the-calendar)
 
 2026-07-09[New Mexico Opens an Onsite Clinic RFP with an Optional Rural Mobile Component](https://www.ruralhealthtransformation.life/p/new-mexico-and-west-virginia-add#%C2%A7new-mexico-opens-an-onsite-clinic-rfp-with-an-optional-rural-mobile-component)
@@ -53359,6 +53485,10 @@ Chronology of official activity compiled from automated monitoring of state sour
 
 2026-06-16[New Mexico posts Rural Health Innovation Fund release date](https://www.ruralhealthtransformation.life/p/10-states-published-grant-opportunities#%C2%A7new-mexico-posts-rural-health-innovation-fund-release-date)
 
+2026-06-09[Get Ready: New Mexico’s $47M Rural Health Innovation Fund Opens June 15](https://www.ruralhealthtransformation.life/p/arkansas-launches-46m-pact-oklahoma#%C2%A7get-ready-new-mexico-s-47m-rural-health-innovation-fund-opens-june-15)
+
+2026-06-01[Coming soon in New Mexico: Healthy Horizons and Rural Health Innovation Fund](https://www.ruralhealthtransformation.life/p/kansas-posts-awards-and-rfa-north#%C2%A7coming-soon-in-new-mexico-healthy-horizons-and-rural-health-innovation-fund)
+
 2026-06-01[New Mexico posts amendment to Center for Rural Health Sustainability & Innovation (CRHSI), changes deadline to June 12, 2026](https://www.ruralhealthtransformation.life/p/kansas-posts-awards-and-rfa-north#%C2%A7new-mexico-posts-amendment-to-center-for-rural-health-sustainability-and-innovation-crhsi-changes-deadline-to-june-12-2026)
 
 2026-05-29[New Mexico flashes release dates, including Healthy Horizons on Monday](https://www.ruralhealthtransformation.life/p/west-virginia-rfp-1-webinar-today#%C2%A7new-mexico-flashes-release-dates-including-healthy-horizons-on-monday)
@@ -53370,6 +53500,8 @@ Chronology of official activity compiled from automated monitoring of state sour
 2026-05-12[New Mexico posts RHTP Webinar info](https://www.ruralhealthtransformation.life/p/nevada-publishes-27m-rhit-initiative#%C2%A7new-mexico-posts-rhtp-webinar-info)
 
 2026-05-11[New Mexico publishes two huge procurements: ASO and CRHSI](https://www.ruralhealthtransformation.life/p/nevada-out-with-30m-rfp-for-chronic#%C2%A7new-mexico-publishes-two-huge-procurements-aso-and-crhsi)
+
+2026-05-09[Mapping Federal Constraints: New Mexico’s Rural Health Transformation Architecture](https://www.ruralhealthtransformation.life/p/mapping-federal-constraints-new-mexicos)
 
 2026-05-08[New Mexico posts about vendor engagement on May 13](https://www.ruralhealthtransformation.life/p/alabama-gets-cms-approval-and-posts#%C2%A7new-mexico-posts-about-vendor-engagement-on-may-13)
 
@@ -53452,7 +53584,7 @@ Federal award data
 
 Tracker dispatches
 
-14 dated briefs
+16 dated briefs
 
 ## What New York committed to measure
 
@@ -53505,7 +53637,7 @@ Track opportunities on the [NYSDOH Transforming Rural Healthcare hub](https://he
 
 [NYSDOH Transforming Rural Healthcare →](https://health.ny.gov/facilities/transforming_rural_healthcare/)
 
-## Activity log · 14 dated briefs
+## Activity log · 16 dated briefs
 
 Chronology of official activity compiled from automated monitoring of state sources, with personal review and verification. Links to primary documents and related [Tracker analysis](https://www.ruralhealthtransformation.life/).
 
@@ -53536,6 +53668,10 @@ Chronology of official activity compiled from automated monitoring of state sour
 2026-06-19[New York schedules webinar](https://www.ruralhealthtransformation.life/p/colorado-opens-rfa-portal-tennessee#%C2%A7new-york-schedules-webinar)
 
 2026-06-12[New York releases $76M Rural Community Health Integration Guidance](https://www.ruralhealthtransformation.life/p/new-york-releases-76m-rural-community#%C2%A7new-york-releases-76m-rural-community-health-integration-guidance)
+
+2026-05-29[Legislation Watch: MO, NY, CA](https://www.ruralhealthtransformation.life/p/west-virginia-rfp-1-webinar-today#%C2%A7legislation-watch-mo-ny-ca)
+
+2026-05-28[Legislation Watch: TN, AK, NY, CA](https://www.ruralhealthtransformation.life/p/mississippi-posts-cms-award-oklahoma#%C2%A7legislation-watch-tn-ak-ny-ca)
 
 ## Related
 
@@ -53614,7 +53750,7 @@ Federal award data
 
 Tracker dispatches
 
-32 dated briefs
+33 dated briefs
 
 ## Questions & answers
 
@@ -53662,7 +53798,7 @@ Track opportunities on the [NC RHTP Grant Opportunities](https://www.ncdhhs.gov/
 
 [Sign up for the NC RHTP newsletter →](https://ncdhhs.us4.list-manage.com/subscribe?u=58ec19aaea4630b1baad0e5e4&id=10ae728a96)
 
-## Activity log · 32 dated briefs
+## Activity log · 33 dated briefs
 
 Chronology of official activity compiled from automated monitoring of state sources, with personal review and verification. Links to primary documents and related [Tracker analysis](https://www.ruralhealthtransformation.life/).
 
@@ -53707,6 +53843,8 @@ Chronology of official activity compiled from automated monitoring of state sour
 2026-07-11[North Carolina details Rural Health Innovation Fund](https://www.ruralhealthtransformation.life/p/utah-drops-a-94m-opp-maryland-out#%C2%A7north-carolina-details-rural-health-innovation-fund)
 
 2026-07-10[North Carolina publishes Minority Diabetes Prevention Program Funding Opportunity](https://www.ruralhealthtransformation.life/p/michigan-opens-342m-in-rural-workforce#%C2%A7north-carolina-publishes-minority-diabetes-prevention-program-funding-opportunity)
+
+2026-07-09[Legislation Watch: NC, MI](https://www.ruralhealthtransformation.life/p/new-mexico-and-west-virginia-add#%C2%A7legislation-watch-nc-mi)
 
 2026-07-07[North Carolina adds $105 and 10 days to North Carolina Minority Diabetes Prevention Program (NC MDPP) RFA](https://www.ruralhealthtransformation.life/p/west-virginia-posts-health-to-prosperity#%C2%A7north-carolina-adds-105-and-10-days-to-north-carolina-minority-diabetes-prevention-program-nc-mdpp-rfa)
 
@@ -53807,7 +53945,7 @@ Federal award data
 
 Tracker dispatches
 
-48 dated briefs
+49 dated briefs
 
 ## What North Dakota committed to measure
 
@@ -53862,7 +54000,7 @@ Eligibility runs on two tracks. **Direct-to-state contracts** go out as competit
 
 Vendors can email product information to [rhtp@nd.gov](mailto:rhtp@nd.gov) to be added to the state's interested-vendor list. Track opportunities on the [ND RHTP hub](https://www.hhs.nd.gov/rural-health-transformation) and the [funding opportunities page](https://www.hhs.nd.gov/rural-health-transformation/funding).
 
-## Activity log · 48 dated briefs
+## Activity log · 49 dated briefs
 
 Chronology of official activity compiled from automated monitoring of state sources, with personal review and verification. Links to primary documents and related [Tracker analysis](https://www.ruralhealthtransformation.life/).
 
@@ -53913,6 +54051,8 @@ Chronology of official activity compiled from automated monitoring of state sour
 2026-07-30[North Dakota announces its pipeline into a $50.5M push](https://www.ruralhealthtransformation.life/p/new-hampshire-opens-four-go-north#%C2%A7north-dakota-announces-its-pipeline-into-a-50-5m-push)
 
 2026-07-29[North Dakota out with Parents Lead Assessment and Train-the-Trainer Curriculum funding opportunity](https://www.ruralhealthtransformation.life/p/pennsylvania-maps-its-entire-rhtp#%C2%A7north-dakota-out-with-parents-lead-assessment-and-train-the-trainer-curriculum-funding-opportunity)
+
+2026-07-28[In brief: CO, OK, ND, WY](https://www.ruralhealthtransformation.life/p/west-virginias-10m-value-based-care#%C2%A7in-brief-co-ok-nd-wy)
 
 2026-07-27[North Dakota adds two more funding opportunities](https://www.ruralhealthtransformation.life/p/north-dakota-adds-two-more-georgia#%C2%A7north-dakota-adds-two-more-funding-opportunities)
 
@@ -54037,7 +54177,7 @@ Federal award data
 
 Tracker dispatches
 
-11 dated briefs
+12 dated briefs
 
 ## What Ohio committed to measure
 
@@ -54087,7 +54227,7 @@ Join the RHT project listserv and track the ODH solicitation page for open oppor
 
 [Ohio RHTP solicitations →](https://odh.ohio.gov/know-our-programs/rural-health-transformation-program/solicitation-invitations/solicitation-invitations) [Join the RHT listserv →](https://odh.ohio.gov/know-our-programs/rural-health-transformation-program/join-rht-project-listserv)
 
-## Activity log · 11 dated briefs
+## Activity log · 12 dated briefs
 
 Chronology of official activity compiled from automated monitoring of state sources, with personal review and verification. Links to primary documents and related [Tracker analysis](https://www.ruralhealthtransformation.life/).
 
@@ -54112,6 +54252,8 @@ Chronology of official activity compiled from automated monitoring of state sour
 2026-06-01[Ohio publishes Counties of Focus Map](https://www.ruralhealthtransformation.life/p/kansas-posts-awards-and-rfa-north#%C2%A7ohio-publishes-counties-of-focus-map)
 
 2026-04-16[Ohio publishes Chronic Disease RFP](https://www.ruralhealthtransformation.life/p/ohio-rfp-washington-director-arizona#%C2%A7ohio-publishes-chronic-disease-rfp)
+
+2026-04-13[Ohio is still unappropriated](https://www.ruralhealthtransformation.life/p/icymi-action-in-oregon#%C2%A7ohio-is-still-unappropriated)
 
 ## Related
 
@@ -54192,7 +54334,7 @@ Federal award data
 
 Tracker dispatches
 
-40 dated briefs
+43 dated briefs
 
 ## What Oklahoma committed to measure
 
@@ -54242,7 +54384,7 @@ Track open opportunities on the [RHTP funding page](https://oklahoma.gov/health/
 
 [Oklahoma RHTP funding page →](https://oklahoma.gov/health/rhtp/rhtp-funding.html)
 
-## Activity log · 40 dated briefs
+## Activity log · 43 dated briefs
 
 Chronology of official activity compiled from automated monitoring of state sources, with personal review and verification. Links to primary documents and related [Tracker analysis](https://www.ruralhealthtransformation.life/).
 
@@ -54280,6 +54422,8 @@ Chronology of official activity compiled from automated monitoring of state sour
 
 2026-08-13[Oklahoma names Pulsara its statewide EMS centralization platform, with no solicitation anywhere](https://www.ruralhealthtransformation.life/p/utah-opens-shift-34-new-models-of#%C2%A7oklahoma-names-pulsara-its-statewide-ems-centralization-platform-with-no-solicitation-anywhere)
 
+2026-07-28[In brief: CO, OK, ND, WY](https://www.ruralhealthtransformation.life/p/west-virginias-10m-value-based-care#%C2%A7in-brief-co-ok-nd-wy)
+
 2026-07-23[Oklahoma posts slides and videos of webinars; telegraphs regional facilitator approach](https://www.ruralhealthtransformation.life/p/utah-opens-185m-shift-32-rural-health#%C2%A7oklahoma-posts-slides-and-videos-of-webinars-telegraphs-regional-facilitator-approach)
 
 2026-07-22[Oklahoma spells out how schools will bill Medicaid under Project 695](https://www.ruralhealthtransformation.life/p/michigan-opens-a-12m-improving-care#%C2%A7oklahoma-spells-out-how-schools-will-bill-medicaid-under-project-695)
@@ -54310,6 +54454,8 @@ Chronology of official activity compiled from automated monitoring of state sour
 
 2026-05-01[Oklahoma publishes a map of RHTP Regional Champions](https://www.ruralhealthtransformation.life/p/4-new-rfps-in-north-dakota-south#%C2%A7oklahoma-publishes-a-map-of-rhtp-regional-champions)
 
+2026-04-30[Legislation Watch: Oklahoma’s Rural Health Transformation Revolving Fund](https://www.ruralhealthtransformation.life/p/pas-25m-rapid-response-spending-starts#%C2%A7legislation-watch-oklahoma-s-rural-health-transformation-revolving-fund)
+
 2026-04-28[Oklahoma pushes Chronic Disease Management Program NOFO](https://www.ruralhealthtransformation.life/p/oklahoma-15m-nofo-iowa-network-of#%C2%A7oklahoma-pushes-chronic-disease-management-program-nofo)
 
 2026-04-25[Oklahoma ROOTS Competitive Grant: Rural Opportunities for Optimal Transformation in Students' Health — due May 25, 2026](https://www.ruralhealthtransformation.life/p/colorado-budget-narrative-approved#%C2%A7oklahoma-roots-competitive-grant-rural-opportunities-for-optimal-transformation-in-students-health-due-may-25-2026)
@@ -54321,6 +54467,8 @@ Chronology of official activity compiled from automated monitoring of state sour
 2026-04-21[Oklahoma launches Rural Regional Reorientation (RRR) Program NOFO](https://www.ruralhealthtransformation.life/p/oklahoma-nofo-6-iowa-nois-maryland#%C2%A7oklahoma-launches-rural-regional-reorientation-rrr-program-nofo)
 
 2026-04-03[Oklahoma publishes Quick Summary](https://www.ruralhealthtransformation.life/p/montana-administrative-rfps-north#%C2%A7oklahoma-publishes-quick-summary)
+
+2026-03-17[Oklahoma publishes NOFO for Community-Led Wellness Hubs: Microgrants](https://www.ruralhealthtransformation.life/p/nebraska-publishes-3-rfps-florida#%C2%A7oklahoma-publishes-nofo-for-community-led-wellness-hubs-microgrants)
 
 2026-03-07[Oklahoma RHT Program Engagement Opportunities](https://www.ruralhealthtransformation.life/p/alaska-faq-colorado-advisory-meeting#%C2%A7oklahoma-rht-program-engagement-opportunities)
 
@@ -54403,7 +54551,7 @@ Federal award data
 
 Tracker dispatches
 
-24 dated briefs
+27 dated briefs
 
 ## What Oregon committed to measure
 
@@ -54461,7 +54609,7 @@ Eligibility runs on two tracks. **Direct-to-state contracts** go out as competit
 
 Complete OHA's [Vendor Interest Form](https://app.smartsheet.com/b/form/019c8c4dc64574cc8d9c0507aaba0e98) to be listed in the public directory, request an ORH regional convening invitation, and watch the [Catalyst Awards RFGP on OregonBuys](https://oregonbuys.gov/bso/external/bidDetail.sdo?docId=S-44300-00001537&external=true&parentUrl=close) and the [RHTP hub](https://www.oregon.gov/oha/hpa/hp/pages/rural-health-transformation.aspx).
 
-## Activity log · 24 dated briefs
+## Activity log · 27 dated briefs
 
 Chronology of official activity compiled from automated monitoring of state sources, with personal review and verification. Links to primary documents and related [Tracker analysis](https://www.ruralhealthtransformation.life/).
 
@@ -54472,6 +54620,8 @@ Chronology of official activity compiled from automated monitoring of state sour
 2026-12-07[Oregon posts the full RHTP Year 1 Regional Convening Syntheses, and 67 of the ideas in it have no existing effort named behind them](https://www.ruralhealthtransformation.life/p/new-hampshires-usnh-hub-opens-a-500000#%C2%A7oregon-posts-the-full-rhtp-year-1-regional-convening-syntheses-and-67-of-the-ideas-in-it-have-no-existing-effort-named-behind-them)
 
 2026-11-16[Oregon‘s Office of Rural Health posts its Regional Convening Snapshots: 215 ideas from eight regions, full syntheses due end of November](https://www.ruralhealthtransformation.life/p/missouri-opens-rural-graduate-medical#%C2%A7oregon-s-office-of-rural-health-posts-its-regional-convening-snapshots-215-ideas-from-eight-regions-full-syntheses-due-end-of-november)
+
+2026-11-12[CMS posts its State Programmatic Snapshots for Budget Period 2, and Illinois and Oregon each drop a policy commitment](https://www.ruralhealthtransformation.life/p/arkansass-baxter-health-opens-three#%C2%A7cms-posts-its-state-programmatic-snapshots-for-budget-period-2-and-illinois-and-oregon-each-drop-a-policy-commitment)
 
 2026-11-10[Oregon says 2027 money goes mostly to Year 1 grantees, and its new rural hospital network is run by the same firm as Ohio’s](https://www.ruralhealthtransformation.life/p/cms-announces-10-billion-in-second#%C2%A7oregon-says-2027-money-goes-mostly-to-year-1-grantees-and-its-new-rural-hospital-network-is-run-by-the-same-firm-as-ohio-s)
 
@@ -54497,7 +54647,11 @@ Chronology of official activity compiled from automated monitoring of state sour
 
 2026-05-08[Oregon Health Authority Announces Funding for Rural Hospitals and Rural Health Clinics](https://www.ruralhealthtransformation.life/p/alabama-gets-cms-approval-and-posts#%C2%A7oregon-health-authority-announces-funding-for-rural-hospitals-and-rural-health-clinics)
 
+2026-04-19[Oregon: 352 vendors raise their hand for the $197.3M Catalyst Award buildout](https://www.ruralhealthtransformation.life/p/oregon-352-vendors-raise-their-hand)
+
 2026-04-16[Oregon publishes webinar recording, slides, and vendor database](https://www.ruralhealthtransformation.life/p/ohio-rfp-washington-director-arizona#%C2%A7oregon-publishes-webinar-recording-slides-and-vendor-database)
+
+2026-04-13[icymi: Action in Oregon](https://www.ruralhealthtransformation.life/p/icymi-action-in-oregon#%C2%A7icymi-action-in-oregon)
 
 2026-04-11[Oregon announced late Friday: Oregon organizations awarded federal funding to improve rural healthcare](https://www.ruralhealthtransformation.life/p/oregon-drops-its-first-immediate#%C2%A7oregon-announced-late-friday-oregon-organizations-awarded-federal-funding-to-improve-rural-healthcare)
 
@@ -54669,7 +54823,7 @@ Federal award data
 
 Tracker dispatches
 
-20 dated briefs
+21 dated briefs
 
 ## Questions & answers
 
@@ -54709,7 +54863,7 @@ Eligibility runs on two tracks. **Direct-to-state contracts** would go out compe
 
 [PA RHTP hub →](https://www.pa.gov/agencies/dhs/programs-services/healthcare/rural-health/rural-health-transformation-plan) [Subscribe for updates →](https://maestro.pa.gov/list/subscribe.html?mContainer=870&mOwner=G1j1d&mListId=HL%231142)
 
-## Activity log · 20 dated briefs
+## Activity log · 21 dated briefs
 
 Chronology of official activity compiled from automated monitoring of state sources, with personal review and verification. Links to primary documents and related [Tracker analysis](https://www.ruralhealthtransformation.life/).
 
@@ -54746,6 +54900,8 @@ Chronology of official activity compiled from automated monitoring of state sour
 2026-04-30[Pennsylvania publishes Rapid Response Stabilization FAQ](https://www.ruralhealthtransformation.life/p/pas-25m-rapid-response-spending-starts#%C2%A7pennsylvania-publishes-rapid-response-stabilization-faq)
 
 2026-04-24[Pennsylvania publishes firstRHTP funding opportunity](https://www.ruralhealthtransformation.life/p/pennsylvania-pushes-a-25m-time-sensitive#%C2%A7pennsylvania-publishes-firstrhtp-funding-opportunity)
+
+2026-04-22[Pennslvania is hiring](https://www.ruralhealthtransformation.life/p/two-maryland-rfps-and-pennsylvania#%C2%A7pennslvania-is-hiring)
 
 2026-04-09[Pennsylvania calls for RHTP Advisory Council members](https://www.ruralhealthtransformation.life/p/nevada-detailed-rfp-timeline-and#%C2%A7pennsylvania-calls-for-rhtp-advisory-council-members)
 
@@ -55139,7 +55295,7 @@ Federal award data
 
 Tracker dispatches
 
-12 dated briefs
+13 dated briefs
 
 ## What South Carolina committed to measure
 
@@ -55191,7 +55347,7 @@ Eligibility runs on two tracks. **Direct-to-state contracts** go out as competit
 
 Track opportunities on the [SCDHHS grants portal](https://scdhhs.gov/resources/grants) and the [RHT hub](https://scorh.net/rural-health-transformation-fund/), subscribe to [Office of Rural Health updates](https://public.govdelivery.com/accounts/ORHA/subscriber/new?topic_id=ORHA_209), and direct questions to [grants@scdhhs.gov](mailto:grants@scdhhs.gov).
 
-## Activity log · 12 dated briefs
+## Activity log · 13 dated briefs
 
 Chronology of official activity compiled from automated monitoring of state sources, with personal review and verification. Links to primary documents and related [Tracker analysis](https://www.ruralhealthtransformation.life/).
 
@@ -55210,6 +55366,8 @@ Chronology of official activity compiled from automated monitoring of state sour
 2026-06-02[South Carolina: Tech Catalyst Fund Applications closes June 26](https://www.ruralhealthtransformation.life/p/south-carolina-tech-catalyst-fund#%C2%A7south-carolina-tech-catalyst-fund-applications-closes-june-26)
 
 2026-05-01[South Carolina’s Subrecipient Approach](https://www.ruralhealthtransformation.life/p/4-new-rfps-in-north-dakota-south#%C2%A7south-carolina-s-subrecipient-approach)
+
+2026-05-01[Application details, scoring rubric, and compliance rules for pending South Carolina RFPs](https://www.ruralhealthtransformation.life/p/4-new-rfps-in-north-dakota-south#%C2%A7application-details-scoring-rubric-and-compliance-rules-for-pending-south-carolina-rfps)
 
 2026-04-18[South Carolina adds RHT Funding Forecast](https://www.ruralhealthtransformation.life/p/indiana-prohibits-sub-recipients#%C2%A7south-carolina-adds-rht-funding-forecast)
 
@@ -55459,7 +55617,7 @@ Federal award data
 
 Tracker dispatches
 
-25 dated briefs
+30 dated briefs
 
 ## What Tennessee committed to measure
 
@@ -55519,7 +55677,7 @@ Eligibility runs on two tracks. **Direct-to-state contracts** go out as competit
 
 Track opportunities on the [Tennessee RHTP hub](https://www.tn.gov/health/rural) and the [RHTP funding portal](https://c2cre237.caspio.com/dp/4cdb40003c407a2328014c28a496), and watch the Department of General Services RFP page for live solicitations.
 
-## Activity log · 25 dated briefs
+## Activity log · 30 dated briefs
 
 Chronology of official activity compiled from automated monitoring of state sources, with personal review and verification. Links to primary documents and related [Tracker analysis](https://www.ruralhealthtransformation.life/).
 
@@ -55551,7 +55709,15 @@ Chronology of official activity compiled from automated monitoring of state sour
 
 2026-06-25[Tennessee out with RAMP — adjacent to RHTP](https://www.ruralhealthtransformation.life/p/west-virginia-out-with-24m-on-nutrition#%C2%A7tennessee-out-with-ramp-adjacent-to-rhtp)
 
+2026-06-19[Tennesse posts RFA updates and launches RFA #34320-19326 Establishing the Tennessee Memory Care Assessment Network (MCAN)](https://www.ruralhealthtransformation.life/p/colorado-opens-rfa-portal-tennessee#%C2%A7tennesse-posts-rfa-updates-and-launches-rfa-34320-19326-establishing-the-tennessee-memory-care-assessment-network-mcan)
+
 2026-06-16[Tennessee telegraphs entity & eligibility decisions in Procurement Amendment](https://www.ruralhealthtransformation.life/p/10-states-published-grant-opportunities#%C2%A7tennessee-telegraphs-entity-and-eligibility-decisions-in-procurement-amendment)
+
+2026-06-15[Tennesse out with Service Line Expansion and Co-Location Healthcare Resiliency Program RFA](https://www.ruralhealthtransformation.life/p/alabam-deep-dive-nevada-eligibilty#%C2%A7tennesse-out-with-service-line-expansion-and-co-location-healthcare-resiliency-program-rfa)
+
+2026-06-05[Legislation Watch AK + TN](https://www.ruralhealthtransformation.life/p/west-virginia-remote-monitoring-rfi#%C2%A7legislation-watch-ak-tn)
+
+2026-05-28[Legislation Watch: TN, AK, NY, CA](https://www.ruralhealthtransformation.life/p/mississippi-posts-cms-award-oklahoma#%C2%A7legislation-watch-tn-ak-ny-ca)
 
 2026-05-26[Tennessee launches HART grants](https://www.ruralhealthtransformation.life/p/big-movements-in-idaho-alaska-new#%C2%A7tennessee-launches-hart-grants)
 
@@ -55572,6 +55738,8 @@ Chronology of official activity compiled from automated monitoring of state sour
 2026-04-01[Tennessee info sesssion,10AM CT](https://www.ruralhealthtransformation.life/p/rhode-island-details-vermont-mobile#%C2%A7tennessee-info-sesssion-10am-ct)
 
 2026-03-27[Tennessee offers Informational Session for Statewide Partners](https://www.ruralhealthtransformation.life/p/minnesota-rfp-new-hampshire-go-north#%C2%A7tennessee-offers-informational-session-for-statewide-partners)
+
+2026-03-11[Colorado Advisory Additions, RI Specificity, Legislation Watch re: TN and WV](https://www.ruralhealthtransformation.life/p/colorado-advisory-additions-ri-specificity)
 
 ## Related
 
@@ -55650,7 +55818,7 @@ Federal award data
 
 Tracker dispatches
 
-27 dated briefs
+28 dated briefs
 
 ## Questions & answers
 
@@ -55688,7 +55856,7 @@ Eligibility runs on two tracks. **Direct-to-state contracts** go out as competit
 
 Register for an IAMOnline account and GMS access ahead of postings, watch the [ESBD funding portal](https://www.txsmartbuy.gov/esbd?page=1&keyword=rural%20health%20transformation) and the [Rural Texas Strong hub](https://pfd.hhs.texas.gov/rural-health-transformation-program), subscribe to [HHSC updates](https://public.govdelivery.com/accounts/TXHHSC/subscriber/new?topic_id=TXHHSC_1016), and direct questions to [RuralTexasStrong@hhs.texas.gov](mailto:RuralTexasStrong@hhs.texas.gov).
 
-## Activity log · 27 dated briefs
+## Activity log · 28 dated briefs
 
 Chronology of official activity compiled from automated monitoring of state sources, with personal review and verification. Links to primary documents and related [Tracker analysis](https://www.ruralhealthtransformation.life/).
 
@@ -55745,6 +55913,8 @@ Chronology of official activity compiled from automated monitoring of state sour
 2026-05-22[Texas extends deadines](https://www.ruralhealthtransformation.life/p/south-dakota-awards-texas-extends#%C2%A7texas-extends-deadines)
 
 2026-05-06[Texas starts the process of awarding $56M to rural hospitals around chronic disease](https://www.ruralhealthtransformation.life/p/new-engagement-and-vendor-opportunities#%C2%A7texas-starts-the-process-of-awarding-56m-to-rural-hospitals-around-chronic-disease)
+
+2026-04-27[CMS Lifts $250M Restriction on Rural Texas Strong Award After Budget Restructuring](https://www.ruralhealthtransformation.life/p/texas-analysis-cms-lifts-250m-restriction#%C2%A7cms-lifts-250m-restriction-on-rural-texas-strong-award-after-budget-restructuring)
 
 ## Related
 
@@ -55819,7 +55989,7 @@ Federal award data
 
 Tracker dispatches
 
-42 dated briefs
+44 dated briefs
 
 ## What Utah committed to measure
 
@@ -55870,7 +56040,7 @@ Eligibility runs on two tracks. **Direct-to-state contracts** go out as competit
 
 Track opportunities on the [Utah RHTP hub](https://dhhs.utah.gov/ruralhealth/) and the [funding-opportunities portal](https://dhhs.utah.gov/ruralhealth/funding-opportunities/), and join the RHTP contact list for new-opportunity alerts by emailing [ruralht@utah.gov](mailto:ruralht@utah.gov).
 
-## Activity log · 42 dated briefs
+## Activity log · 44 dated briefs
 
 Chronology of official activity compiled from automated monitoring of state sources, with personal review and verification. Links to primary documents and related [Tracker analysis](https://www.ruralhealthtransformation.life/).
 
@@ -55957,6 +56127,10 @@ Chronology of official activity compiled from automated monitoring of state sour
 2026-03-10[Utah published a one RFP to a page that will be updated regularly](https://www.ruralhealthtransformation.life/p/utah-funding-opportunites#%C2%A7utah-published-a-one-rfp-to-a-page-that-will-be-updated-regularly)
 
 2026-03-07[Utah posts about the bummer of missing content](https://www.ruralhealthtransformation.life/p/alaska-faq-colorado-advisory-meeting#%C2%A7utah-posts-about-the-bummer-of-missing-content)
+
+2026-02-22[Delaware accepting RFP applications, Michigan updated program structure, Utah posts webinar](https://www.ruralhealthtransformation.life/p/delaware-accepting-rfp-applications)
+
+2026-02-21[New Jersey posts RFA, and Utah and Wyoming advance implementation](https://www.ruralhealthtransformation.life/p/new-jersey-posts-rfa-and-utah-and#%C2%A7utah)
 
 ## Related
 
@@ -56585,7 +56759,7 @@ Federal award data
 
 Tracker dispatches
 
-53 dated briefs
+55 dated briefs
 
 ## What West Virginia committed to measure
 
@@ -56643,7 +56817,7 @@ Track opportunities on the [WV RHTP hub](https://health.wv.gov/rural-health-tran
 
 [Join the WV RHTP listserv →](https://health.wv.gov/rhtp-listserv)
 
-## Activity log · 53 dated briefs
+## Activity log · 55 dated briefs
 
 Chronology of official activity compiled from automated monitoring of state sources, with personal review and verification. Links to primary documents and related [Tracker analysis](https://www.ruralhealthtransformation.life/).
 
@@ -56705,8 +56879,6 @@ Chronology of official activity compiled from automated monitoring of state sour
 
 2026-08-04[West Virginia doubles the ceiling on its Design and Administer Statewide, Multi-Payer Payment Models AFA to $5 million](https://www.ruralhealthtransformation.life/p/west-virginia-doubles-the-ceiling#%C2%A7west-virginia-doubles-the-ceiling-on-its-design-and-administer-statewide-multi-payer-payment-models-afa-to-5-million)
 
-2026-08-04[West Virginia doubles the ceiling on its Design and Administer Statewide, Multi-Payer Payment Models AFA to $5 million](https://www.ruralhealthtransformation.life/p/west-virginia-doubles-the-ceiling#%C2%A7west-virginia-doubles-the-ceiling-on-its-design-and-administer-statewide-multi-payer-payment-models-afa-to-5-million)
-
 2026-07-31[West Virginia puts $14 million into remote patient monitoring](https://www.ruralhealthtransformation.life/p/nevada-awards-more-than-50-million#%C2%A7west-virginia-puts-14-million-into-remote-patient-monitoring)
 
 2026-07-30[West Virginia reopens its Health-to-Work Programs for Chronic Conditions AFA](https://www.ruralhealthtransformation.life/p/new-hampshire-opens-four-go-north#%C2%A7west-virginia-reopens-its-health-to-work-programs-for-chronic-conditions-afa)
@@ -56714,6 +56886,8 @@ Chronology of official activity compiled from automated monitoring of state sour
 2026-07-28[West Virginia opens a $10M value-based-care on-ramp with three SmartCare Catalyst AFAs](https://www.ruralhealthtransformation.life/p/west-virginias-10m-value-based-care#%C2%A7west-virginia-opens-a-10m-value-based-care-on-ramp-with-three-smartcare-catalyst-afas)
 
 2026-07-23[West Virginia posts Workforce Catalyst Program AFA](https://www.ruralhealthtransformation.life/p/utah-opens-185m-shift-32-rural-health#%C2%A7west-virginia-posts-workforce-catalyst-program-afa)
+
+2026-07-20[West Virginia Deep Dive](https://www.ruralhealthtransformation.life/p/west-virginia-deep-dive)
 
 2026-07-15[West Virginia opens $1.8M for rotational clinician staffing pools](https://www.ruralhealthtransformation.life/p/west-virginia-opens-18m-for-rotational#%C2%A7west-virginia-opens-1-8m-for-rotational-clinician-staffing-pools)
 
@@ -56751,7 +56925,11 @@ Chronology of official activity compiled from automated monitoring of state sour
 
 2026-05-13[West Virginia’s “Health to Prosperity” economic development approach to RHT](https://www.ruralhealthtransformation.life/p/wv-deep-dive-utah-98m-forecast-vermont#%C2%A7west-virginia-s-health-to-prosperity-economic-development-approach-to-rht)
 
+2026-04-07[Illinois and Tennessee add deep program details & RFP schedules + Legislation Watch IA & WV](https://www.ruralhealthtransformation.life/p/illinois-and-tennessee-add-deep-program)
+
 2026-03-24[West Virginia livestream is today on youtube + they add a listserv](https://www.ruralhealthtransformation.life/p/west-virigina-youtube-live-webinar#%C2%A7west-virginia-livestream-is-today-on-youtube-they-add-a-listserv)
+
+2026-03-11[Colorado Advisory Additions, RI Specificity, Legislation Watch re: TN and WV](https://www.ruralhealthtransformation.life/p/colorado-advisory-additions-ri-specificity)
 
 ## Related
 
@@ -57002,7 +57180,7 @@ Federal award data
 
 Tracker dispatches
 
-13 dated briefs
+15 dated briefs
 
 ## Questions & answers
 
@@ -57046,7 +57224,7 @@ Eligibility runs on two tracks. **Subgrants/subawards** flow to rural providers 
 
 [Wyoming RHTP hub →](https://health.wyo.gov/admin/rural-health-transformation-program/) [RFA application portal →](https://wyrhtp.submittable.com/submit)
 
-## Activity log · 13 dated briefs
+## Activity log · 15 dated briefs
 
 Chronology of official activity compiled from automated monitoring of state sources, with personal review and verification. Links to primary documents and related [Tracker analysis](https://www.ruralhealthtransformation.life/).
 
@@ -57068,6 +57246,8 @@ Chronology of official activity compiled from automated monitoring of state sour
 
 2026-08-03[Wyoming closes its first Rural Health Transformation Program RFA round](https://www.ruralhealthtransformation.life/p/wyoming-closes-rfa-new-hampshire#%C2%A7wyoming-closes-its-first-rural-health-transformation-program-rfa-round)
 
+2026-07-28[In brief: CO, OK, ND, WY](https://www.ruralhealthtransformation.life/p/west-virginias-10m-value-based-care#%C2%A7in-brief-co-ok-nd-wy)
+
 2026-07-11[Wyoming publishes two of three tech vendor RFPs](https://www.ruralhealthtransformation.life/p/utah-drops-a-94m-opp-maryland-out#%C2%A7wyoming-publishes-two-of-three-tech-vendor-rfps)
 
 2026-07-01[Wyoming published their RHT application portal this morning](https://www.ruralhealthtransformation.life/p/wyoming-published-their-rht-application#%C2%A7wyoming-published-their-rht-application-portal-this-morning)
@@ -57075,6 +57255,8 @@ Chronology of official activity compiled from automated monitoring of state sour
 2026-05-20[Wyoming gets CMS approval w/o perpetuity](https://www.ruralhealthtransformation.life/p/wyoming-gets-cms-approval-wo-perpetuity#%C2%A7wyoming-gets-cms-approval-w-o-perpetuity)
 
 2026-03-24[Wyoming perpetuity progress](https://www.ruralhealthtransformation.life/p/west-virigina-youtube-live-webinar#%C2%A7wyoming-perpetuity-progress)
+
+2026-02-21[New Jersey posts RFA, and Utah and Wyoming advance implementation](https://www.ruralhealthtransformation.life/p/new-jersey-posts-rfa-and-utah-and#%C2%A7wyoming)
 
 ## Related
 

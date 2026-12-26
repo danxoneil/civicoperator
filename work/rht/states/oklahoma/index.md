@@ -56,7 +56,7 @@ Federal award data
 
 Tracker dispatches
 
-40 dated briefs
+43 dated briefs
 
 ## What Oklahoma committed to measure
 
@@ -106,7 +106,7 @@ Track open opportunities on the [RHTP funding page](https://oklahoma.gov/health/
 
 [Oklahoma RHTP funding page →](https://oklahoma.gov/health/rhtp/rhtp-funding.html)
 
-## Activity log · 40 dated briefs
+## Activity log · 43 dated briefs
 
 Chronology of official activity compiled from automated monitoring of state sources, with personal review and verification. Links to primary documents and related [Tracker analysis](https://www.ruralhealthtransformation.life/).
 
@@ -144,6 +144,8 @@ Chronology of official activity compiled from automated monitoring of state sour
 
 2026-08-13[Oklahoma names Pulsara its statewide EMS centralization platform, with no solicitation anywhere](https://www.ruralhealthtransformation.life/p/utah-opens-shift-34-new-models-of#%C2%A7oklahoma-names-pulsara-its-statewide-ems-centralization-platform-with-no-solicitation-anywhere)
 
+2026-07-28[In brief: CO, OK, ND, WY](https://www.ruralhealthtransformation.life/p/west-virginias-10m-value-based-care#%C2%A7in-brief-co-ok-nd-wy)
+
 2026-07-23[Oklahoma posts slides and videos of webinars; telegraphs regional facilitator approach](https://www.ruralhealthtransformation.life/p/utah-opens-185m-shift-32-rural-health#%C2%A7oklahoma-posts-slides-and-videos-of-webinars-telegraphs-regional-facilitator-approach)
 
 2026-07-22[Oklahoma spells out how schools will bill Medicaid under Project 695](https://www.ruralhealthtransformation.life/p/michigan-opens-a-12m-improving-care#%C2%A7oklahoma-spells-out-how-schools-will-bill-medicaid-under-project-695)
@@ -174,6 +176,8 @@ Chronology of official activity compiled from automated monitoring of state sour
 
 2026-05-01[Oklahoma publishes a map of RHTP Regional Champions](https://www.ruralhealthtransformation.life/p/4-new-rfps-in-north-dakota-south#%C2%A7oklahoma-publishes-a-map-of-rhtp-regional-champions)
 
+2026-04-30[Legislation Watch: Oklahoma’s Rural Health Transformation Revolving Fund](https://www.ruralhealthtransformation.life/p/pas-25m-rapid-response-spending-starts#%C2%A7legislation-watch-oklahoma-s-rural-health-transformation-revolving-fund)
+
 2026-04-28[Oklahoma pushes Chronic Disease Management Program NOFO](https://www.ruralhealthtransformation.life/p/oklahoma-15m-nofo-iowa-network-of#%C2%A7oklahoma-pushes-chronic-disease-management-program-nofo)
 
 2026-04-25[Oklahoma ROOTS Competitive Grant: Rural Opportunities for Optimal Transformation in Students' Health — due May 25, 2026](https://www.ruralhealthtransformation.life/p/colorado-budget-narrative-approved#%C2%A7oklahoma-roots-competitive-grant-rural-opportunities-for-optimal-transformation-in-students-health-due-may-25-2026)
@@ -185,6 +189,8 @@ Chronology of official activity compiled from automated monitoring of state sour
 2026-04-21[Oklahoma launches Rural Regional Reorientation (RRR) Program NOFO](https://www.ruralhealthtransformation.life/p/oklahoma-nofo-6-iowa-nois-maryland#%C2%A7oklahoma-launches-rural-regional-reorientation-rrr-program-nofo)
 
 2026-04-03[Oklahoma publishes Quick Summary](https://www.ruralhealthtransformation.life/p/montana-administrative-rfps-north#%C2%A7oklahoma-publishes-quick-summary)
+
+2026-03-17[Oklahoma publishes NOFO for Community-Led Wellness Hubs: Microgrants](https://www.ruralhealthtransformation.life/p/nebraska-publishes-3-rfps-florida#%C2%A7oklahoma-publishes-nofo-for-community-led-wellness-hubs-microgrants)
 
 2026-03-07[Oklahoma RHT Program Engagement Opportunities](https://www.ruralhealthtransformation.life/p/alaska-faq-colorado-advisory-meeting#%C2%A7oklahoma-rht-program-engagement-opportunities)
 

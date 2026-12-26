@@ -56,7 +56,7 @@ Federal award data
 
 Tracker dispatches
 
-33 dated briefs
+35 dated briefs
 
 ## Questions & answers
 
@@ -100,7 +100,7 @@ Eligibility runs on two tracks. **Direct-to-state contracts** go out as competit
 
 Track opportunities on the [MS RHTP Funding Opportunities](https://mississippirhtp.com/funding/) page and the [program hub](https://mississippirhtp.com).
 
-## Activity log · 33 dated briefs
+## Activity log · 35 dated briefs
 
 Chronology of official activity compiled from automated monitoring of state sources, with personal review and verification. Links to primary documents and related [Tracker analysis](https://www.ruralhealthtransformation.life/).
 
@@ -158,6 +158,8 @@ Chronology of official activity compiled from automated monitoring of state sour
 
 2026-06-16[Mississippi opens three opportunities](https://www.ruralhealthtransformation.life/p/10-states-published-grant-opportunities#%C2%A7mississippi-opens-three-opportunities)
 
+2026-06-12[In the news: MS and NH](https://www.ruralhealthtransformation.life/p/new-york-releases-76m-rural-community#%C2%A7in-the-news-ms-and-nh)
+
 2026-06-11[Mississippi posts two new opportunities](https://www.ruralhealthtransformation.life/p/kansas-out-with-95m-for-ai-and-other#%C2%A7mississippi-posts-two-new-opportunities)
 
 2026-06-10[Mississippi names contractor for its Comprehensive State Health Plan](https://www.ruralhealthtransformation.life/p/michigan-subrecipient-list-mississippi#%C2%A7mississippi-names-contractor-for-its-comprehensive-state-health-plan)
@@ -169,6 +171,8 @@ Chronology of official activity compiled from automated monitoring of state sour
 2026-05-27[Mississippi readies community meetings](https://www.ruralhealthtransformation.life/p/mississippi-opens-up-colorado-posts#%C2%A7mississippi-readies-community-meetings)
 
 2026-04-06[Mississippi](https://www.ruralhealthtransformation.life/p/mississippi-and-maryland-legislation#%C2%A7mississippi)
+
+2026-03-25[Alaska preliminary LOI summary, Colorado Advisory meeting is today, Missouri announces RHT leader, South Carolina RFPs 4/2/2026, Legislation Watch ID, MS, and U.S. Senate](https://www.ruralhealthtransformation.life/p/alaska-preliminary-loi-summary-colorado)
 
 ## Related
 

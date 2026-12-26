@@ -60,7 +60,7 @@ Federal award data
 
 Tracker dispatches
 
-44 dated briefs
+45 dated briefs
 
 ## What Colorado committed to measure
 
@@ -117,7 +117,7 @@ Eligibility runs on two tracks. **Direct-to-state contracts** go out as competit
 
 Track opportunities on the [HCPF RHTP hub](https://hcpf.colorado.gov/rural-health-transformation-program) and the [RFA application portal](https://coloradorhtp-rfa.my.site.com/apply/s/), and complete the state's vendor interest survey to be listed for partnerships.
 
-## Activity log · 44 dated briefs
+## Activity log · 45 dated briefs
 
 Chronology of official activity compiled from automated monitoring of state sources, with personal review and verification. Links to primary documents and related [Tracker analysis](https://www.ruralhealthtransformation.life/).
 
@@ -144,6 +144,8 @@ Chronology of official activity compiled from automated monitoring of state sour
 2026-08-27[Colorado Raises Its Capital Cap to 20% and Warns Grantees About Unspent Money](https://www.ruralhealthtransformation.life/p/missouri-extends-ifb-dss26015-01#%C2%A7colorado-raises-its-capital-cap-to-20-and-warns-grantees-about-unspent-money)
 
 2026-08-06[Colorado closes its RHTP RFA; award announcements set for September](https://www.ruralhealthtransformation.life/p/north-dakota-opens-non-emergency#%C2%A7colorado-closes-its-rhtp-rfa-award-announcements-set-for-september)
+
+2026-07-28[In brief: CO, OK, ND, WY](https://www.ruralhealthtransformation.life/p/west-virginias-10m-value-based-care#%C2%A7in-brief-co-ok-nd-wy)
 
 2026-07-23[Colorado publishes FAQ for Final Application Push and New Program Guidance](https://www.ruralhealthtransformation.life/p/utah-opens-185m-shift-32-rural-health#%C2%A7colorado-publishes-faq-for-final-application-push-and-new-program-guidance)
 

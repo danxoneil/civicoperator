@@ -54,7 +54,7 @@ Federal award data
 
 Tracker dispatches
 
-10 dated briefs
+11 dated briefs
 
 ## What Arizona committed to measure
 
@@ -104,7 +104,7 @@ Eligibility runs on two tracks. **Direct-to-state contracts** go out as competit
 
 Track opportunities on the [AHCCCS RHTP hub](https://www.azahcccs.gov/AHCCCS/Initiatives/RHTP/) and the [Grants Administration portal](https://www.azahcccs.gov/Resources/Grants/GrantsAdministration.html); attend the regional “Share Your Voice” meetings to shape priorities before more solicitations drop; and request a letter of support from the **Arizona Center for Rural Health** (as State Office of Rural Health) by sending them a link to an open funding opportunity.
 
-## Activity log · 10 dated briefs
+## Activity log · 11 dated briefs
 
 Chronology of official activity compiled from automated monitoring of state sources, with personal review and verification. Links to primary documents and related [Tracker analysis](https://www.ruralhealthtransformation.life/).
 
@@ -123,6 +123,8 @@ Chronology of official activity compiled from automated monitoring of state sour
 2026-04-28[Arizona’s Revised Budget Narrative 2.17.2026 has the detail you need](https://www.ruralhealthtransformation.life/p/oklahoma-15m-nofo-iowa-network-of#%C2%A7arizona-s-revised-budget-narrative-2-17-2026-has-the-detail-you-need)
 
 2026-04-16[Arizona publishes summary](https://www.ruralhealthtransformation.life/p/ohio-rfp-washington-director-arizona#%C2%A7arizona-publishes-summary)
+
+2026-04-01[Rhode Island details, Vermont mobile unit RFP, Teneessee info session today, Legislation Watch IA, AZ, & ID](https://www.ruralhealthtransformation.life/p/rhode-island-details-vermont-mobile)
 
 2026-03-31[Arizona launches Health Care Cost Containment System RHTP hub](https://www.ruralhealthtransformation.life/p/arizona-launches-rhtp-hub-kansas#%C2%A7arizona-launches-health-care-cost-containment-system-rhtp-hub)
 

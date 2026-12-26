@@ -54,7 +54,7 @@ Federal award data
 
 Tracker dispatches
 
-10 dated briefs
+11 dated briefs
 
 ## What Arkansas committed to measure
 
@@ -107,7 +107,7 @@ Eligibility runs on two tracks. **Direct-to-state contracts** go out competitive
 
 [Arkansas RHTP hub →](https://arkansasrhtp.com/) [Application portal →](https://arkansasrhtp.com/resources/)
 
-## Activity log · 10 dated briefs
+## Activity log · 11 dated briefs
 
 Chronology of official activity compiled from automated monitoring of state sources, with personal review and verification. Links to primary documents and related [Tracker analysis](https://www.ruralhealthtransformation.life/).
 
@@ -128,6 +128,8 @@ Chronology of official activity compiled from automated monitoring of state sour
 2026-06-13[Arkansas posts details on $27M RISE (Recruitment, Innovation, Skills, and Education for Arkansas Healthcare) NOFO two days early](https://www.ruralhealthtransformation.life/p/arkansas-posts-rise-recruitment-innovation#%C2%A7arkansas-posts-details-on-27m-rise-recruitment-innovation-skills-and-education-for-arkansas-healthcare-nofo-two-days-early)
 
 2026-06-09[Arkansas launches PACT, $4.6M available, due July 10](https://www.ruralhealthtransformation.life/p/arkansas-launches-46m-pact-oklahoma#%C2%A7arkansas-launches-pact-4-6m-available-due-july-10)
+
+2026-05-29[Arksansas out with a rollout timeline](https://www.ruralhealthtransformation.life/p/west-virginia-rfp-1-webinar-today#%C2%A7arksansas-out-with-a-rollout-timeline)
 
 2026-05-06[Arkansas ramps up engagement with $55.6M THRIVE award process soon](https://www.ruralhealthtransformation.life/p/new-engagement-and-vendor-opportunities#%C2%A7arkansas-ramps-up-engagement-with-55-6m-thrive-award-process-soon)
 
