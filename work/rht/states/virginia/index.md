@@ -56,7 +56,7 @@ Federal award data
 
 Tracker dispatches
 
-21 dated briefs
+22 dated briefs
 
 ## What Virginia committed to measure
 
@@ -105,9 +105,11 @@ Eligibility runs on two tracks. **Direct-to-state contracts and partner agreemen
 
 Track opportunities on the [VA Rural Vitality hub](https://www.ruralhealthtransformationva.virginia.gov/) and the DMAS [Rural Health Transformation page](https://dmas.virginia.gov/data-reporting/programs-services/rural-health-transformation/), and direct questions to [ruralhealth@vdh.virginia.gov](mailto:ruralhealth@vdh.virginia.gov).
 
-## Activity log · 21 dated briefs
+## Activity log · 22 dated briefs
 
 Chronology of official activity compiled from automated monitoring of state sources, with personal review and verification. Links to primary documents and related [Tracker analysis](https://www.ruralhealthtransformation.life/).
+
+2026-12-28[Virginia expects about 75 more awards in early January, after the VHHA Foundation’s $22.7 Million in Awards, led by Ballad Health’s $4.5 million for remote monitoring](https://www.ruralhealthtransformation.life/p/delaware-opens-its-rfi-for-technology#%C2%A7virginia-expects-about-75-more-awards-in-early-january-after-the-vhha-foundation-s-22-7-million-in-awards-led-by-ballad-health-s-4-5-million-for-remote-monitoring)
 
 2026-12-14[Virginia names 22 Innovative Maternal Care grantees, nearly $12 million picked from 48 applications](https://www.ruralhealthtransformation.life/p/washington-opens-rfqq-doh27-03c-rural#%C2%A7virginia-names-22-innovative-maternal-care-grantees-nearly-12-million-picked-from-48-applications)
 
@@ -161,7 +163,7 @@ Chronology of official activity compiled from automated monitoring of state sour
 [Methodology & sources →](/work/rht/states/methodology)
 [Newsletter analysis →](https://www.ruralhealthtransformation.life/)
 
-Independent reference profile compiled and maintained by **Civic Operator LLC** from primary sources (CMS, Virginia .gov program and procurement pages, the Governor's newsroom) and the Rural Health Transformation Grant Tracker. Official-source data and dispatch links refresh nightly; profiles are regenerated weekly from the latest reporting and changes reviewed before publication. Last reviewed 2026-12-28. · [Methodology & sources](/work/rht/states/methodology) · [All states](/work/rht/states)
+Independent reference profile compiled and maintained by **Civic Operator LLC** from primary sources (CMS, Virginia .gov program and procurement pages, the Governor's newsroom) and the Rural Health Transformation Grant Tracker. Official-source data and dispatch links refresh nightly; profiles are regenerated weekly from the latest reporting and changes reviewed before publication. Last reviewed 2026-12-29. · [Methodology & sources](/work/rht/states/methodology) · [All states](/work/rht/states)
 
 ---
 Source: https://www.civicoperator.com/work/rht/states/virginia/

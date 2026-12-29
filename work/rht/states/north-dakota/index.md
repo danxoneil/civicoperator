@@ -54,7 +54,7 @@ Federal award data
 
 Tracker dispatches
 
-49 dated briefs
+50 dated briefs
 
 ## What North Dakota committed to measure
 
@@ -109,9 +109,11 @@ Eligibility runs on two tracks. **Direct-to-state contracts** go out as competit
 
 Vendors can email product information to [rhtp@nd.gov](mailto:rhtp@nd.gov) to be added to the state's interested-vendor list. Track opportunities on the [ND RHTP hub](https://www.hhs.nd.gov/rural-health-transformation) and the [funding opportunities page](https://www.hhs.nd.gov/rural-health-transformation/funding).
 
-## Activity log · 49 dated briefs
+## Activity log · 50 dated briefs
 
 Chronology of official activity compiled from automated monitoring of state sources, with personal review and verification. Links to primary documents and related [Tracker analysis](https://www.ruralhealthtransformation.life/).
+
+2026-12-28[North Dakota‘s SB 2012 hearing schedule gives RHTP its own slot January 14, with public comment January 15](https://www.ruralhealthtransformation.life/p/delaware-opens-its-rfi-for-technology#%C2%A7north-dakota-s-sb-2012-hearing-schedule-gives-rhtp-its-own-slot-january-14-with-public-comment-january-15)
 
 2026-12-22[North Dakota names its Year 1 Grant Recipients across 14 competitive programs, with no dollar amounts](https://www.ruralhealthtransformation.life/p/nevada-opens-its-workforce-recruitment#%C2%A7north-dakota-names-its-year-1-grant-recipients-across-14-competitive-programs-with-no-dollar-amounts)
 
@@ -221,7 +223,7 @@ Chronology of official activity compiled from automated monitoring of state sour
 [Methodology & sources →](/work/rht/states/methodology)
 [Newsletter analysis →](https://www.ruralhealthtransformation.life/)
 
-Independent reference profile compiled and maintained by **Civic Operator LLC** from primary sources (CMS, North Dakota .gov program and procurement pages, the Governor's newsroom) and the Rural Health Transformation Grant Tracker. Official-source data and dispatch links refresh nightly; profiles are regenerated weekly from the latest reporting and changes reviewed before publication. Last reviewed 2026-12-28. · [Methodology & sources](/work/rht/states/methodology) · [All states](/work/rht/states)
+Independent reference profile compiled and maintained by **Civic Operator LLC** from primary sources (CMS, North Dakota .gov program and procurement pages, the Governor's newsroom) and the Rural Health Transformation Grant Tracker. Official-source data and dispatch links refresh nightly; profiles are regenerated weekly from the latest reporting and changes reviewed before publication. Last reviewed 2026-12-29. · [Methodology & sources](/work/rht/states/methodology) · [All states](/work/rht/states)
 
 ---
 Source: https://www.civicoperator.com/work/rht/states/north-dakota/

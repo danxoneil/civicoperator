@@ -50,7 +50,7 @@ Federal award data
 
 Tracker dispatches
 
-9 dated briefs
+10 dated briefs
 
 ## What Delaware committed to measure
 
@@ -105,9 +105,11 @@ Eligibility runs on two tracks. **Direct-to-state contracts** go out as competit
 
 Track and respond to opportunities on the [Delaware bids portal](https://bids.delaware.gov) and follow the [RHTP hub](https://dhss.delaware.gov/dph/rural-health-transformation-program/).
 
-## Activity log · 9 dated briefs
+## Activity log · 10 dated briefs
 
 Chronology of official activity compiled from automated monitoring of state sources, with personal review and verification. Links to primary documents and related [Tracker analysis](https://www.ruralhealthtransformation.life/).
+
+2026-12-28[Delaware opens its RFI for Technology Supported Care Model Vendors for DE Hospital & Provider Partnerships, due February 5, to pick preferred vendors](https://www.ruralhealthtransformation.life/p/delaware-opens-its-rfi-for-technology#%C2%A7delaware-opens-its-rfi-for-technology-supported-care-model-vendors-for-de-hospital-and-provider-partnerships-due-february-5-to-pick-preferred-vendors)
 
 2026-12-03[Delaware Community Foundation opens about $13 million in Foundational Care Transformation Awards, and DHSS maps the value-based care RFPs coming in 2027](https://www.ruralhealthtransformation.life/p/delaware-community-foundation-opens#%C2%A7delaware-community-foundation-opens-about-13-million-in-foundational-care-transformation-awards-and-dhss-maps-the-value-based-care-rfps-coming-in-2027)
 
@@ -137,7 +139,7 @@ Chronology of official activity compiled from automated monitoring of state sour
 [Methodology & sources →](/work/rht/states/methodology)
 [Newsletter analysis →](https://www.ruralhealthtransformation.life/)
 
-Independent reference profile compiled and maintained by **Civic Operator LLC** from primary sources (CMS, Delaware .gov program and procurement pages, the Governor's newsroom) and the Rural Health Transformation Grant Tracker. Official-source data and dispatch links refresh nightly; profiles are regenerated weekly from the latest reporting and changes reviewed before publication. Last reviewed 2026-12-28. · [Methodology & sources](/work/rht/states/methodology) · [All states](/work/rht/states)
+Independent reference profile compiled and maintained by **Civic Operator LLC** from primary sources (CMS, Delaware .gov program and procurement pages, the Governor's newsroom) and the Rural Health Transformation Grant Tracker. Official-source data and dispatch links refresh nightly; profiles are regenerated weekly from the latest reporting and changes reviewed before publication. Last reviewed 2026-12-29. · [Methodology & sources](/work/rht/states/methodology) · [All states](/work/rht/states)
 
 ---
 Source: https://www.civicoperator.com/work/rht/states/delaware/
