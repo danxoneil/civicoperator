@@ -2,7 +2,7 @@
  "Alabama": {
   "name": "Alabama",
   "hub_url": "https://alabamarhtp.com/",
-  "rfp_link": "https://adeca.alabama.gov/about/funding-opportunities/",
+  "rfp_link": "https://alabamarhtp.com/resources/",
   "advisory": "https://governor.alabama.gov/newsroom/2025/12/gki-eo741/",
   "gov_news": "https://governor.alabama.gov/newsroom/category/press-releases/",
   "email": "Info@AlabamaRHTP.com",
@@ -16,7 +16,7 @@
  "Alaska": {
   "name": "Alaska",
   "hub_url": "https://health.alaska.gov/en/education/rural-health-transformation-program/",
-  "rfp_link": "https://alaskacf.org/grants/",
+  "rfp_link": "https://health.alaska.gov/en/education/rural-health-transformation-program/for-rhtp-applicants/",
   "advisory": "https://health.alaska.gov/en/education/rural-health-transformation-program/rhtp-advisory-council/",
   "gov_news": "https://gov.alaska.gov/newsroom/",
   "email": "RHTP@alaska.gov",
@@ -30,7 +30,7 @@
  "Arizona": {
   "name": "Arizona",
   "hub_url": "https://www.azahcccs.gov/AHCCCS/Initiatives/RHTP/",
-  "rfp_link": "https://www.azahcccs.gov/Resources/Grants/GrantsAdministration.html",
+  "rfp_link": "https://www.azahcccs.gov/Resources/OversightOfHealthPlans/SolicitationsAndContracts/open.html",
   "advisory": "https://www.azahcccs.gov/shared/News/GeneralNews/RHTP_Launch.html",
   "gov_news": "https://azgovernor.gov/news-releases",
   "email": "RHTP@azahcccs.gov",
@@ -86,7 +86,7 @@
  "Connecticut": {
   "name": "Connecticut",
   "hub_url": "https://portal.ct.gov/dss/rural-health-transformation-program",
-  "rfp_link": "https://portal.ct.gov/ohs/press-room/press-releases/2025-press-releases/notice-of-funding-opportunity-rural-health-transformation-program",
+  "rfp_link": "https://portal.ct.gov/OPM/Root/RFP/Request-For-Proposals",
   "advisory": "https://portal.ct.gov/dss/rural-health-transformation-program/public-engagement",
   "gov_news": "https://portal.ct.gov/governor/news/press-releases",
   "email": "RHTP-Questions@ct.gov",
@@ -100,7 +100,7 @@
  "Delaware": {
   "name": "Delaware",
   "hub_url": "https://dhss.delaware.gov/dph/rural-health-transformation-program/",
-  "rfp_link": "https://bids.delaware.gov.",
+  "rfp_link": "https://mmp.delaware.gov/Bids",
   "advisory": null,
   "gov_news": "https://governor.delaware.gov/press-releases/",
   "email": "dhssinfo@delaware.gov",
@@ -142,7 +142,7 @@
  "Hawaii": {
   "name": "Hawaii",
   "hub_url": "https://rhtp.hawaii.gov/home",
-  "rfp_link": "https://hands.ehawaii.gov/hands/opportunities",
+  "rfp_link": "https://rhtp.hawaii.gov/funding-opportunities",
   "advisory": null,
   "gov_news": "https://governor.hawaii.gov/category/newsroom/office-of-the-governor-press-releases/",
   "email": "doh.opcpdh@doh.hawaii.gov",
@@ -184,7 +184,7 @@
  "Indiana": {
   "name": "Indiana",
   "hub_url": "https://www.in.gov/grow-rural-health/",
-  "rfp_link": "https://www.in.gov/idoa/procurement/current-business-opportunities/",
+  "rfp_link": "https://www.in.gov/grow-rural-health/regional-grants",
   "advisory": "https://www.in.gov/grow-rural-health/regional-grants/",
   "gov_news": "https://www.in.gov/gov/newsroom/news-releases/",
   "email": "lbouza@health.in.gov",
@@ -310,7 +310,7 @@
  "Minnesota": {
   "name": "Minnesota",
   "hub_url": "https://www.health.state.mn.us/facilities/ruralhealth/ruraltrans/index.html",
-  "rfp_link": "https://www.health.state.mn.us/facilities/ruralhealth/funding/grants",
+  "rfp_link": "https://www.health.state.mn.us/facilities/ruralhealth/ruraltrans/grants.html",
   "advisory": null,
   "gov_news": "https://mn.gov/governor/newsroom/press-releases/",
   "email": "rural.transformation.mdh@state.mn.us",
@@ -338,7 +338,7 @@
  "Missouri": {
   "name": "Missouri",
   "hub_url": "https://mydss.mo.gov/mhd/rural-health",
-  "rfp_link": "https://dss.mo.gov/bids/",
+  "rfp_link": "https://dss.mo.gov/mhd/rhtp-providers",
   "advisory": null,
   "gov_news": "https://governor.mo.gov/media/press-releases",
   "email": "DSS.RHTP@dss.mo.gov",
@@ -366,7 +366,7 @@
  "Nebraska": {
   "name": "Nebraska",
   "hub_url": "https://dhhs.ne.gov/Pages/Rural-Health-Transformation.aspx",
-  "rfp_link": "https://dhhs.ne.gov/Pages/DHHS-Releases-RFAs-for-RHTP-Funding-Opportunities.aspx",
+  "rfp_link": "https://dhhs.ne.gov/Pages/Grant-Opportunities.aspx",
   "advisory": "https://dhhs.ne.gov/Pages/RHTP-Health-Care-Advisory-Regions.aspx",
   "gov_news": "https://governor.nebraska.gov/press-releases",
   "email": "DHHS.RHTP@nebraska.gov",
@@ -422,7 +422,7 @@
  "New Mexico": {
   "name": "New Mexico",
   "hub_url": "https://www.hca.nm.gov/about-us/news-updates",
-  "rfp_link": "https://www.hca.nm.gov/hca-partners/contracts-procurements/rfp",
+  "rfp_link": "https://www.hca.nm.gov/rht/",
   "advisory": null,
   "gov_news": "https://www.governor.state.nm.us/press-releases/",
   "email": "Wenona.padgett@hca.nm.gov",
@@ -506,7 +506,7 @@
  "Oregon": {
   "name": "Oregon",
   "hub_url": "https://www.oregon.gov/oha/hpa/hp/pages/rural-health-transformation.aspx",
-  "rfp_link": "https://oregonbuys.gov/bso/external/bidDetail.sdo?docId=S-44300-00001537&external=true&parentUrl=close",
+  "rfp_link": "https://www.oregon.gov/oha/HPA/HP/Pages/rhtp-awards.aspx",
   "advisory": "https://www.ohsu.edu/oregon-office-of-rural-health/rural-health-transformation-program",
   "gov_news": "https://www.oregon.gov/gov/news/pages/default.aspx",
   "email": "RHTP@oha.oregon.gov",
@@ -534,7 +534,7 @@
  "Rhode Island": {
   "name": "Rhode Island",
   "hub_url": "https://eohhs.ri.gov/initiatives/rural-health-transformation-program",
-  "rfp_link": "https://webprocure.proactiscloud.com/wp-web-public/en/#/bidboard/search?customerid=46",
+  "rfp_link": "https://eohhs.ri.gov/initiatives/rural-health-transformation-program/rural-health-funding-and-opportunities",
   "advisory": "https://eohhs.ri.gov/initiatives/rural-health-transformation-program/rural-stakeholder-advisory-council",
   "gov_news": "https://governor.ri.gov/press-releases",
   "email": "OHHS.RIRHTP@ohhs.ri.gov",
@@ -590,7 +590,7 @@
  "Texas": {
   "name": "Texas",
   "hub_url": "https://pfd.hhs.texas.gov/rural-health-transformation-program",
-  "rfp_link": "https://www.txsmartbuy.gov/esbd?page=1&keyword=rural%20health%20transformation",
+  "rfp_link": "https://resources.hhs.texas.gov/rfa",
   "advisory": null,
   "gov_news": "https://gov.texas.gov/news/category/press-release",
   "email": "RuralTexasStrong@hhs.texas.gov",
@@ -632,7 +632,7 @@
  "Virginia": {
   "name": "Virginia",
   "hub_url": "https://www.ruralhealthtransformationva.virginia.gov/",
-  "rfp_link": "https://dmas.virginia.gov/data-reporting/programs-services/rural-health-transformation/",
+  "rfp_link": "https://www.ruralhealthtransformationva.virginia.gov/ways-to-apply/",
   "advisory": null,
   "gov_news": "https://www.governor.virginia.gov/newsroom/news-releases/",
   "email": "ruralhealth@vdh.virginia.gov",
@@ -646,7 +646,7 @@
  "Washington": {
   "name": "Washington",
   "hub_url": "https://www.hca.wa.gov/about-hca/programs-and-initiatives/value-based-purchasing/rural-health-transformation-program",
-  "rfp_link": "https://www.hca.wa.gov/about-hca/bids-and-contracts",
+  "rfp_link": "https://waportal.org/health-initiatives/rural-health-transformation-program-doh/funding-opportunities",
   "advisory": "https://www.hca.wa.gov/assets/program/rht-webinar-20260414.pdf",
   "gov_news": "https://governor.wa.gov/news/news-releases",
   "email": "ruralhealth@doh.wa.gov",
