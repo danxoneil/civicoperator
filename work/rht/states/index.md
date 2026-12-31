@@ -59,7 +59,7 @@ $186.0M · 42 dispatches · Uses its own rural definition](/work/rht/states/idah
 
 $193.4M · 8 dispatches · Defined rural county list](/work/rht/states/illinois/)[Indiana
 
-$206.9M · 15 dispatches · Uses its own rural definition](/work/rht/states/indiana/)[Iowa
+$206.9M · 16 dispatches · Uses its own rural definition](/work/rht/states/indiana/)[Iowa
 
 $209.0M · 24 dispatches · Federal HRSA rural default](/work/rht/states/iowa/)[Kansas
 
@@ -69,7 +69,7 @@ $212.9M · 19 dispatches · Defined rural county list](/work/rht/states/kentucky
 
 $208.4M · 23 dispatches · Uses its own rural definition](/work/rht/states/louisiana/)[Maine
 
-$190.0M · 26 dispatches · Defined rural county list](/work/rht/states/maine/)[Maryland
+$190.0M · 27 dispatches · Defined rural county list](/work/rht/states/maine/)[Maryland
 
 $168.2M · 23 dispatches · Uses its own rural definition](/work/rht/states/maryland/)[Massachusetts
 
@@ -83,11 +83,11 @@ $205.9M · 35 dispatches · Federal HRSA rural default](/work/rht/states/mississ
 
 $216.3M · 32 dispatches · Uses its own rural definition](/work/rht/states/missouri/)[Montana
 
-$233.5M · 32 dispatches · Defined rural county list](/work/rht/states/montana/)[Nebraska
+$233.5M · 33 dispatches · Defined rural county list](/work/rht/states/montana/)[Nebraska
 
 $218.5M · 20 dispatches · Uses its own rural definition](/work/rht/states/nebraska/)[Nevada
 
-$179.9M · 26 dispatches · Federal HRSA rural default](/work/rht/states/nevada/)[New Hampshire
+$179.9M · 27 dispatches · Federal HRSA rural default](/work/rht/states/nevada/)[New Hampshire
 
 $204.0M · 29 dispatches · Uses its own rural definition](/work/rht/states/new-hampshire/)[New Jersey
 
@@ -133,7 +133,7 @@ $203.7M · 14 dispatches · Uses its own rural definition](/work/rht/states/wisc
 
 $205.0M · 15 dispatches · Federal HRSA rural default](/work/rht/states/wyoming/)
 
-Maintained by **Civic Operator LLC**. Official-source data and dispatch links refresh nightly; profiles are regenerated weekly and reviewed before publication. Last reviewed 2026-12-30. · [Methodology & sources](/work/rht/states/methodology) · [Quarterly reports](/work/rht/quarterly/)
+Maintained by **Civic Operator LLC**. Official-source data and dispatch links refresh nightly; profiles are regenerated weekly and reviewed before publication. Last reviewed 2026-12-31. · [Methodology & sources](/work/rht/states/methodology) · [Quarterly reports](/work/rht/quarterly/)
 
 ---
 Source: https://www.civicoperator.com/work/rht/states/
