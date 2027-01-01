@@ -35,7 +35,7 @@ Each card: state · exact CMS Year-1 award · dated dispatches · how it defines
 
 $203.4M · 18 dispatches · Uses its own rural definition](/work/rht/states/alabama/)[Alaska
 
-$272.2M · 43 dispatches · Federal HRSA rural default](/work/rht/states/alaska/)[Arizona
+$272.2M · 44 dispatches · Federal HRSA rural default](/work/rht/states/alaska/)[Arizona
 
 $167.0M · 11 dispatches · Uses its own rural definition](/work/rht/states/arizona/)[Arkansas
 
@@ -63,7 +63,7 @@ $206.9M · 16 dispatches · Uses its own rural definition](/work/rht/states/indi
 
 $209.0M · 24 dispatches · Federal HRSA rural default](/work/rht/states/iowa/)[Kansas
 
-$221.9M · 42 dispatches · Federal HRSA rural default](/work/rht/states/kansas/)[Kentucky
+$221.9M · 43 dispatches · Federal HRSA rural default](/work/rht/states/kansas/)[Kentucky
 
 $212.9M · 19 dispatches · Defined rural county list](/work/rht/states/kentucky/)[Louisiana
 
@@ -71,7 +71,7 @@ $208.4M · 23 dispatches · Uses its own rural definition](/work/rht/states/loui
 
 $190.0M · 27 dispatches · Defined rural county list](/work/rht/states/maine/)[Maryland
 
-$168.2M · 23 dispatches · Uses its own rural definition](/work/rht/states/maryland/)[Massachusetts
+$168.2M · 24 dispatches · Uses its own rural definition](/work/rht/states/maryland/)[Massachusetts
 
 $162.0M · 6 dispatches · Uses its own rural definition](/work/rht/states/massachusetts/)[Michigan
 
@@ -87,9 +87,9 @@ $233.5M · 33 dispatches · Defined rural county list](/work/rht/states/montana/
 
 $218.5M · 20 dispatches · Uses its own rural definition](/work/rht/states/nebraska/)[Nevada
 
-$179.9M · 27 dispatches · Federal HRSA rural default](/work/rht/states/nevada/)[New Hampshire
+$179.9M · 29 dispatches · Federal HRSA rural default](/work/rht/states/nevada/)[New Hampshire
 
-$204.0M · 29 dispatches · Uses its own rural definition](/work/rht/states/new-hampshire/)[New Jersey
+$204.0M · 30 dispatches · Uses its own rural definition](/work/rht/states/new-hampshire/)[New Jersey
 
 $147.3M · 6 dispatches · Defined rural county list](/work/rht/states/new-jersey/)[New Mexico
 
@@ -107,17 +107,17 @@ $223.5M · 43 dispatches · Defined rural county list](/work/rht/states/oklahoma
 
 $197.3M · 27 dispatches · Uses its own rural definition](/work/rht/states/oregon/)[Pennsylvania
 
-$193.3M · 22 dispatches · Defined rural county list](/work/rht/states/pennsylvania/)[Rhode Island
+$193.3M · 23 dispatches · Defined rural county list](/work/rht/states/pennsylvania/)[Rhode Island
 
-$156.2M · 25 dispatches · Defined rural county list](/work/rht/states/rhode-island/)[South Carolina
+$156.2M · 27 dispatches · Defined rural county list](/work/rht/states/rhode-island/)[South Carolina
 
 $200.0M · 13 dispatches · Federal HRSA rural default](/work/rht/states/south-carolina/)[South Dakota
 
-$189.5M · 19 dispatches · Federal HRSA rural default](/work/rht/states/south-dakota/)[Tennessee
+$189.5M · 20 dispatches · Federal HRSA rural default](/work/rht/states/south-dakota/)[Tennessee
 
 $206.9M · 30 dispatches · Federal HRSA rural default](/work/rht/states/tennessee/)[Texas
 
-$281.3M · 29 dispatches · Defined rural county list](/work/rht/states/texas/)[Utah
+$281.3M · 30 dispatches · Defined rural county list](/work/rht/states/texas/)[Utah
 
 $195.7M · 44 dispatches · Uses its own rural definition](/work/rht/states/utah/)[Vermont
 
@@ -133,7 +133,7 @@ $203.7M · 14 dispatches · Uses its own rural definition](/work/rht/states/wisc
 
 $205.0M · 15 dispatches · Federal HRSA rural default](/work/rht/states/wyoming/)
 
-Maintained by **Civic Operator LLC**. Official-source data and dispatch links refresh nightly; profiles are regenerated weekly and reviewed before publication. Last reviewed 2026-12-31. · [Methodology & sources](/work/rht/states/methodology) · [Quarterly reports](/work/rht/quarterly/)
+Maintained by **Civic Operator LLC**. Official-source data and dispatch links refresh nightly; profiles are regenerated weekly and reviewed before publication. Last reviewed 2027-01-01. · [Methodology & sources](/work/rht/states/methodology) · [Quarterly reports](/work/rht/quarterly/)
 
 ---
 Source: https://www.civicoperator.com/work/rht/states/

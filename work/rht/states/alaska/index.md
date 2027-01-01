@@ -58,7 +58,7 @@ Federal award data
 
 Tracker dispatches
 
-43 dated briefs
+44 dated briefs
 
 ## What Alaska committed to measure
 
@@ -106,9 +106,11 @@ Eligibility runs on two tracks. **Direct-to-state contracts** will go out as com
 
 Grant administration and applications run through the [Alaska Community Foundation grants portal](https://alaskacf.org/grants/); contribute ideas via the DOH Community Input Form and track updates on the [Alaska RHTP hub](https://health.alaska.gov/en/education/rural-health-transformation-program/).
 
-## Activity log · 43 dated briefs
+## Activity log · 44 dated briefs
 
 Chronology of official activity compiled from automated monitoring of state sources, with personal review and verification. Links to primary documents and related [Tracker analysis](https://www.ruralhealthtransformation.life/).
+
+2026-12-31[Alaska‘s RHTP Program Award Dashboard makes all 252 Year 1 projects sortable, $245.6 million](https://www.ruralhealthtransformation.life/p/nevada-opens-its-rural-health-innovation#%C2%A7alaska-s-rhtp-program-award-dashboard-makes-all-252-year-1-projects-sortable-245-6-million)
 
 2026-12-23[Alaska names 20 more projects in its Year 2 Fall Cycle Notices of Intent to Award, $7,270,933.41, led by OrthoAlaska’s $1.6 million EMR migration](https://www.ruralhealthtransformation.life/p/texas-opens-rural-texas-strong-initiative-a30#%C2%A7alaska-names-20-more-projects-in-its-year-2-fall-cycle-notices-of-intent-to-award-7-270-933-41-led-by-orthoalaska-s-1-6-million-emr-migration)
 
@@ -206,7 +208,7 @@ Chronology of official activity compiled from automated monitoring of state sour
 [Methodology & sources →](/work/rht/states/methodology)
 [Newsletter analysis →](https://www.ruralhealthtransformation.life/)
 
-Independent reference profile compiled and maintained by **Civic Operator LLC** from primary sources (CMS, Alaska .gov program and procurement pages, the Governor's newsroom) and the Rural Health Transformation Grant Tracker. Official-source data and dispatch links refresh nightly; profiles are regenerated weekly from the latest reporting and changes reviewed before publication. Last reviewed 2026-12-31. · [Methodology & sources](/work/rht/states/methodology) · [All states](/work/rht/states)
+Independent reference profile compiled and maintained by **Civic Operator LLC** from primary sources (CMS, Alaska .gov program and procurement pages, the Governor's newsroom) and the Rural Health Transformation Grant Tracker. Official-source data and dispatch links refresh nightly; profiles are regenerated weekly from the latest reporting and changes reviewed before publication. Last reviewed 2027-01-01. · [Methodology & sources](/work/rht/states/methodology) · [All states](/work/rht/states)
 
 ---
 Source: https://www.civicoperator.com/work/rht/states/alaska/
